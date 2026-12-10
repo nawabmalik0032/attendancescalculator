@@ -623,7 +623,7 @@ code {
 /* Single-Column Simple Sections */
 .simple-content-flow {
   padding: 20px 0 64px;
-  display: grid;
+  /*display: grid;*/
   gap: 44px;
 }
 
