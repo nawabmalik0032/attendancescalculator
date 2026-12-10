@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#00105B">
+  <title>How to Calculate Subject-Wise Attendance in College (With Examples) | Attendance Calculator</title>
+  <meta name="description" content="Learn how to calculate subject-wise attendance alongside true weighted overall attendance, avoid the unweighted-average trap, and spot hidden lab shortages early.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://attendancescalculator.in/blog/how-to-calculate-subject-wise-attendance-in-college.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="Attendance Calculator">
+  <meta property="og:title" content="How to Calculate Subject-Wise Attendance in College (With Examples) | Attendance Calculator">
+  <meta property="og:description" content="Learn how to calculate subject-wise attendance alongside true weighted overall attendance, avoid the unweighted-average trap, and spot hidden lab shortages early.">
+  <meta property="og:url" content="https://attendancescalculator.in/blog/how-to-calculate-subject-wise-attendance-in-college.html">
+  <meta property="og:image" content="https://attendancescalculator.in/assets/images/blog/subject-wise-attendance-college.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Calculate Subject-Wise Attendance in College (With Examples) | Attendance Calculator">
+  <meta name="twitter:description" content="Learn how to calculate subject-wise attendance alongside true weighted overall attendance, avoid the unweighted-average trap, and spot hidden lab shortages early.">
+  <meta name="twitter:image" content="https://attendancescalculator.in/assets/images/blog/subject-wise-attendance-college.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Calculate Subject-Wise Attendance in College","description":"Learn how to calculate subject-wise attendance alongside true weighted overall attendance, avoid the unweighted-average trap, and spot hidden lab shortages early.","image":"https://attendancescalculator.in/assets/images/blog/subject-wise-attendance-college.webp","datePublished":"2026-10-10","dateModified":"2026-11-26","author":{"@type":"Person","name":"Dr. Kavita Menon"},"publisher":{"@type":"Organization","name":"Attendance Calculator","logo":{"@type":"ImageObject","url":"https://attendancescalculator.in/assets/images/logo.svg"}},"mainEntityOfPage":"https://attendancescalculator.in/blog/how-to-calculate-subject-wise-attendance-in-college.html"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"If my overall attendance is 80% but one subject is 70%, am I safe?","acceptedAnswer":{"@type":"Answer","text":"Only if your institution enforces purely aggregate attendance with no per-subject minimum. Under subject-wise or hybrid rules, that 70% course can still trigger a shortage notice or exam hold."}},{"@type":"Question","name":"How do I calculate subject-wise attendance quickly without building a spreadsheet?","acceptedAnswer":{"@type":"Answer","text":"Open our Subject-Wise Attendance Calculator, add a row for each course and lab, set each row’s target, and click Calculate All Subjects for instant per-course and weighted overall results."}},{"@type":"Question","name":"Should tutorials be combined with lectures or tracked separately?","acceptedAnswer":{"@type":"Answer","text":"Mirror whatever your university ERP portal displays. If the portal lists \"Calculus Lecture\" and \"Calculus Tutorial\" on two separate rows, track them separately; if it merges them under one course code, combine their counts."}},{"@type":"Question","name":"Can a 1-credit lab really pull down my exam eligibility if my 4-credit lectures are all at 90%?","acceptedAnswer":{"@type":"Answer","text":"Yes—under subject-wise attendance policies, each course code is evaluated independently. Missing 4 sessions of a 12-session lab puts that lab at 66.67%, which can withhold practical exam clearance even while your lectures sit at 90%."}},{"@type":"Question","name":"How many subjects should I check in the Subject-Wise Attendance Calculator?","acceptedAnswer":{"@type":"Answer","text":"Enter every registered lecture, tutorial, practical lab, and mandatory zero-credit seminar that tracks attendance on your university portal—typically 5 to 8 rows per semester."}}]}</script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-link" aria-label="Attendance Calculator Home">
+        <img src="../assets/images/favicon.svg" alt="" width="36" height="36" class="brand-mark">
+        <span class="brand-wordmark"><span>Attendance</span> <span class="brand-accent">Calculator</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="../index.html" class="nav-link">Home</a>
+
+        <div class="nav-dropdown" data-dropdown>
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true" data-dropdown-toggle>
+            <span>Other Calculators</span>
+            <span class="caret" aria-hidden="true">&#9662;</span>
+          </button>
+          <div class="dropdown-panel" role="menu" data-dropdown-menu>
+            <a href="../75-percent-attendance-calculator.html" class="dropdown-item" role="menuitem">75% Attendance Calculator</a>
+          <a href="../80-percent-attendance-calculator.html" class="dropdown-item" role="menuitem">80% Attendance Calculator</a>
+          <a href="../attendance-bunk-calculator.html" class="dropdown-item" role="menuitem">Attendance Bunk Calculator</a>
+          <a href="../classes-needed-calculator.html" class="dropdown-item" role="menuitem">Classes Needed Calculator</a>
+          <a href="../attendance-shortage-calculator.html" class="dropdown-item" role="menuitem">Attendance Shortage Calculator</a>
+          <a href="../subject-wise-attendance-calculator.html" class="dropdown-item" role="menuitem">Subject-Wise Attendance Calculator</a>
+          <a href="../future-attendance-calculator.html" class="dropdown-item" role="menuitem">Future Attendance Calculator</a>
+          <a href="../attendance-percentage-converter.html" class="dropdown-item" role="menuitem">Attendance Percentage Converter</a>
+          </div>
+        </div>
+
+        <a href="index.html" class="nav-link is-active">Blog</a>
+        <a href="../about-us.html" class="nav-link">About</a>
+        <a href="../contact-us.html" class="nav-link">Contact</a>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" data-mobile-toggle>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" data-mobile-drawer hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="../index.html" class="mobile-link">Home</a>
+        <p class="mobile-section-label">Other Calculators</p>
+        <a href="../75-percent-attendance-calculator.html" class="mobile-sublink">75% Attendance Calculator</a>
+      <a href="../80-percent-attendance-calculator.html" class="mobile-sublink">80% Attendance Calculator</a>
+      <a href="../attendance-bunk-calculator.html" class="mobile-sublink">Attendance Bunk Calculator</a>
+      <a href="../classes-needed-calculator.html" class="mobile-sublink">Classes Needed Calculator</a>
+      <a href="../attendance-shortage-calculator.html" class="mobile-sublink">Attendance Shortage Calculator</a>
+      <a href="../subject-wise-attendance-calculator.html" class="mobile-sublink">Subject-Wise Attendance Calculator</a>
+      <a href="../future-attendance-calculator.html" class="mobile-sublink">Future Attendance Calculator</a>
+      <a href="../attendance-percentage-converter.html" class="mobile-sublink">Attendance Percentage Converter</a>
+        <p class="mobile-section-label">Guides &amp; Pages</p>
+        <a href="index.html" class="mobile-link">Blog (20 Guides)</a>
+        <a href="../about-us.html" class="mobile-link">About Us</a>
+        <a href="../contact-us.html" class="mobile-link">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+
+<div class="container page-pad narrow-container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="index.html">Guides</a></li>
+    <li aria-current="page">How to Calculate Subject-Wise Attendance in College</li>
+  </ol>
+</nav>
+
+  <article class="article-prose">
+    <header class="article-header">
+      <p class="post-meta">
+        <span class="post-meta-cat">Multi-Subject Tracking</span> &middot; 9 min read &middot; Published 2026-10-10 &middot; Updated 2026-11-26
+      </p>
+      <h1>How to Calculate Subject-Wise Attendance in College</h1>
+      <p class="muted-text">Written by <strong>Dr. Kavita Menon</strong> (Academic Quantitative Editor)</p>
+    </header>
+
+    <figure class="article-figure">
+      <img src="../assets/images/blog/subject-wise-attendance-college.webp" alt="Editorial illustration of organized university subject binders, laboratory flask, compass, and individual subject progress bars" width="1200" height="675">
+      <figcaption>Each course builds its own attendance fraction—combining them accurately requires summing raw counts rather than averaging percentages.</figcaption>
+    </figure>
+
+    <nav class="toc-box" aria-label="Table of contents">
+      <h2>In This Guide</h2>
+      <ol>
+        <li><a href="#per-subject-and-aggregate-formulas">Per-Subject Formula vs. True Aggregate Semester Formula</a></li>
+        <li><a href="#unweighted-average-trap-example">Worked Proof: Why Averaging Subject Percentages Is Wrong</a></li>
+        <li><a href="#analyzing-the-discrepancy">What That 8.31-Point Gap Means in Practice</a></li>
+        <li><a href="#prioritizing-recovery-across-subjects">How to Prioritize When Multiple Subjects Are Below Target</a></li>
+        <li><a href="#separate-targets-for-theory-and-labs">Setting Separate Targets for Theory, Tutorials, and Practicals</a></li>
+        <li><a href="#building-subject-wise-spreadsheet-and-routine">Setting Up a Reusable Subject-Wise Audit Sheet for Every Semester</a></li>
+        <li><a href="#diagnosing-borderline-subjects-early">Practical Guide: How to Spot and Fix a Hidden Single-Subject Shortage</a></li>
+        <li><a href="#key-takeaways">Key Takeaways</a></li>
+        <li><a href="#article-faqs">Frequently Asked Questions</a></li>
+      </ol>
+    </nav>
+
+    <p>Most college students juggle five to eight distinct courses every semester, spanning core theory lectures, problem-solving tutorials, electives, and practical laboratories. Calculating attendance for a single course takes ten seconds—but managing subject-wise attendance across an entire timetable introduces two pitfalls that routinely catch undergraduates off guard.</p>
+    <p>First, students frequently average their individual subject percentages to estimate overall attendance, producing an inaccurate figure whenever courses meet a different number of times per week. Second, a comfortable 82% overall average can completely conceal a single 68% laboratory course that triggers subject-wise exam detention.</p>
+    <p>This guide shows the exact formulas for both per-subject and combined overall attendance, proves why weighted sums beat simple averages, and outlines a clean weekly tracking workflow.</p>
+
+    <section id="per-subject-and-aggregate-formulas" class="article-section">
+      <h2>Per-Subject Formula vs. True Aggregate Semester Formula</h2>
+      <div class="formula-banner">Subject % = (A_i / T_i) × 100  |  True Overall % = (Σ A_i / Σ T_i) × 100</div>
+      <p>For each individual course i, divide the sessions you attended in that course (A_i) by the total sessions conducted in that course (T_i), then multiply by 100. Repeat this independently for every lecture, tutorial, and lab on your timetable.</p>
+      <p>To compute your true combined (aggregate) attendance across the entire semester, add every course’s attended sessions into one grand numerator (Σ A_i), add every course’s held sessions into one grand denominator (Σ T_i), and divide once. Do NOT add up the individual percentages and divide by the number of subjects!</p>
+      
+      
+      
+    </section>
+    <section id="unweighted-average-trap-example" class="article-section">
+      <h2>Worked Proof: Why Averaging Subject Percentages Is Wrong</h2>
+      
+      <p>Look closely at the four-course student record below. Notice how two high-credit lectures have met 45 times each, while a seminar and a practical lab have met only 10 times each. Look at the dramatic gap between the incorrect unweighted average and the true weighted overall percentage.</p>
+      
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead><tr><th>Course</th><th>Attended (A)</th><th>Held (T)</th><th>Subject %</th><th>75% Status</th></tr></thead>
+          <tbody><tr><td>Thermodynamics (4-Credit)</td><td>30</td><td>45</td><td>66.67%</td><td>Shortage (15 needed)</td></tr><tr><td>Fluid Mechanics (4-Credit)</td><td>32</td><td>45</td><td>71.11%</td><td>Shortage (7 needed)</td></tr><tr><td>Ethics Seminar (1-Credit)</td><td>10</td><td>10</td><td>100.00%</td><td>Safe (3 skips)</td></tr><tr><td>CAD Practical Lab (1-Credit)</td><td>9</td><td>10</td><td>90.00%</td><td>Safe (2 skips)</td></tr><tr><td>TRUE Overall (Sum A ÷ Sum T)</td><td>81</td><td>110</td><td>73.64%</td><td>OVERALL SHORTAGE!</td></tr><tr><td>WRONG Unweighted Average</td><td>—</td><td>—</td><td>81.95%</td><td>False sense of safety!</td></tr></tbody>
+        </table>
+      </div>
+      
+    </section>
+    <section id="analyzing-the-discrepancy" class="article-section">
+      <h2>What That 8.31-Point Gap Means in Practice</h2>
+      
+      <p>In the table above, averaging the four percentages (66.67 + 71.11 + 100.00 + 90.00) ÷ 4 gives 81.95%—making the student believe he is comfortably safe. Yet his true aggregate attendance is 81 ÷ 110 = 73.64%, which actually sits BELOW 75%!</p>
+      <p>Why did the error happen? Because averaging percentages gave the 10-session Ethics Seminar the exact same statistical weight as the 45-session Thermodynamics lecture, even though Thermodynamics represents 4.5 times as much instructional time. Always sum raw sessions first, then divide once—which our Subject-Wise Attendance Calculator does automatically for you.</p>
+      
+      
+      
+    </section>
+    <section id="prioritizing-recovery-across-subjects" class="article-section">
+      <h2>How to Prioritize When Multiple Subjects Are Below Target</h2>
+      
+      <p>When two or three subjects slip below their target simultaneously, your time and energy are finite—especially during exam-prep month. Rank your subjects by mathematical urgency using three clear criteria rather than guessing.</p>
+      <ul><li>Priority 1 — Low-Denominator Courses (Labs &amp; Once-a-Week Seminars): Because they have very few remaining sessions left in the term, missing even one more lab can make recovery mathematically impossible.</li><li>Priority 2 — Highest Target Thresholds (80% or 85% Courses): Under the 4:1 rule, an 80% course penalizes each absence more severely than a 75% lecture.</li><li>Priority 3 — Largest Class Deficit Relative to Remaining Sessions: Use our Attendance Shortage Calculator on each struggling subject to see which course has the tightest remaining-classes margin.</li></ul>
+      
+      
+    </section>
+    <section id="separate-targets-for-theory-and-labs" class="article-section">
+      <h2>Setting Separate Targets for Theory, Tutorials, and Practicals</h2>
+      
+      <p>Many institutions enforce 75% on theory lectures and 80% or 85% on practical laboratories. If you track everything under one blanket 75% goal, you might celebrate an 78% lab record that actually fails an 80% departmental cutoff. Record every course’s exact individual requirement alongside its name in your weekly attendance ledger.</p>
+      
+      
+      
+    </section>
+    <section id="building-subject-wise-spreadsheet-and-routine" class="article-section">
+      <h2>Setting Up a Reusable Subject-Wise Audit Sheet for Every Semester</h2>
+      
+      <p>Maintaining clean subject-wise records takes less than five minutes a week once your sheet is structured properly. Create six columns for your current term: Subject Name, Course Type (Lecture / Tutorial / Lab), Classes Attended, Total Classes Held, Required Target %, and Current Standing. At the bottom, add a single aggregate row using SUM(Attended) ÷ SUM(Held) × 100.</p>
+      <p>Whenever you prefer zero spreadsheet setup, open our interactive Subject-Wise Attendance Calculator directly in your browser. It lets you add rows for every lecture and lab, assign separate 75% or 80% targets per row, inspect exact safe skips or consecutive recovery classes for each individual subject, and print a clean audit report—all locally without creating an account.</p>
+      
+      
+      <h3>Reconciling Electives, Audit Courses, and Pass/Fail Seminars</h3>
+      <p>Students frequently overlook non-credit or pass/fail mandatory seminars (such as environmental studies, physical education, or professional ethics workshops) when auditing attendance. Even if a seminar carries 0 GPA credits, many universities still enforce a mandatory 75% attendance requirement to mark the course &quot;Satisfactory / Completed&quot; for graduation clearance. Include every mandatory registered course on your subject-wise ledger regardless of credit weight.</p>
+      <h3>Using Subject-Wise Numbers During Pre-Exam Review</h3>
+      <p>Four weeks before final exams, review every row of your subject-wise ledger alongside the remaining scheduled sessions for that specific course. If five of your six subjects sit comfortably above 82% while one tutorial sits at 71%, concentrating unbroken focus on that single tutorial ensures zero last-minute exam clearance surprises across your entire transcript.</p>
+    </section>
+    <section id="diagnosing-borderline-subjects-early" class="article-section">
+      <h2>Practical Guide: How to Spot and Fix a Hidden Single-Subject Shortage</h2>
+      
+      <p>One of the sharpest advantages of maintaining a subject-wise ledger is catching subtle divergences between courses before midterms even finish. Suppose you take five courses during a 16-week term. By Week 7, four of your courses sit nicely between 84% and 92%, lifting your aggregate attendance to 83.4%. Your fifth course—a Tuesday morning tutorial that meets only once a week—has met 7 times and you missed 2 Tuesdays due to morning transit delays, leaving that tutorial at 5 ÷ 7 = 71.43%.</p>
+      <p>Because you checked subject-wise in Week 7 instead of coasting on your 83.4% overall figure, fixing that tutorial takes just 1 single consecutive attendance (6 ÷ 8 = 75.00%)! Had you waited until Week 13 and missed two more Tuesdays along the way (9 ÷ 13 = 69.23%), fixing it would require 3 straight sessions when only 2 Tuesdays remained on the calendar—turning an effortless Week 7 fix into an unrecoverable Week 13 detention.</p>
+      <p>Make a habit of scanning the single lowest-percentage row in your Subject-Wise Attendance Calculator every Friday. Protecting your lowest course automatically keeps your entire semester safe.</p>
+      
+      
+      <h3>What to Do When Two Courses Share a Combined Portal Code</h3>
+      <p>Occasionally a university registers a lecture and its paired laboratory under a single unified course code (for example, PHYS-201 Theory + Lab), logging both into one combined denominator. Other times they split them into PHYS-201 and PHYS-201L. Always mirror the exact code structure shown on your official registration slip and portal dashboard so your calculator rows map one-to-one with how the examination controller computes clearance.</p>
+      <p>Whenever you print or save a mid-semester subject-wise audit, keep the printout alongside your syllabus so you can verify at a glance which individual courses need unbroken focus before the final teaching week.</p>
+    </section>
+
+    <section id="key-takeaways" class="article-section content-card" style="background:var(--cream)">
+      <h2>Key Takeaways</h2>
+      <ul>
+        <li>Always calculate every subject’s attendance independently AND compute true overall attendance via Sum(Attended) ÷ Sum(Held) × 100.</li>
+        <li>Never average individual subject percentages—it overweights short labs and hides shortages in heavy credit lectures.</li>
+        <li>Prioritize low-session labs and higher-threshold (80%+) subjects whenever margins get tight.</li>
+        <li>Assign each course its own specific target percentage (75%, 80%, or 85%) based on departmental policy.</li>
+      </ul>
+    </section>
+
+    <section id="article-faqs" class="article-section">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>If my overall attendance is 80% but one subject is 70%, am I safe?</summary>
+          <p>Only if your institution enforces purely aggregate attendance with no per-subject minimum. Under subject-wise or hybrid rules, that 70% course can still trigger a shortage notice or exam hold.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do I calculate subject-wise attendance quickly without building a spreadsheet?</summary>
+          <p>Open our Subject-Wise Attendance Calculator, add a row for each course and lab, set each row’s target, and click Calculate All Subjects for instant per-course and weighted overall results.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Should tutorials be combined with lectures or tracked separately?</summary>
+          <p>Mirror whatever your university ERP portal displays. If the portal lists &quot;Calculus Lecture&quot; and &quot;Calculus Tutorial&quot; on two separate rows, track them separately; if it merges them under one course code, combine their counts.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can a 1-credit lab really pull down my exam eligibility if my 4-credit lectures are all at 90%?</summary>
+          <p>Yes—under subject-wise attendance policies, each course code is evaluated independently. Missing 4 sessions of a 12-session lab puts that lab at 66.67%, which can withhold practical exam clearance even while your lectures sit at 90%.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How many subjects should I check in the Subject-Wise Attendance Calculator?</summary>
+          <p>Enter every registered lecture, tutorial, practical lab, and mandatory zero-credit seminar that tracks attendance on your university portal—typically 5 to 8 rows per semester.</p>
+        </details>
+      </div>
+    </section>
+
+    <aside class="author-review-box">
+      <p style="margin:0"><strong>Editorial Review &amp; Mathematical Accuracy:</strong> Written by Dr. Kavita Menon (Academic Quantitative Editor) and fact-checked under our <a href="../editorial-policy.html">Editorial Policy</a>. Attendance rules differ by university—always confirm final cutoffs in your official handbook.</p>
+    </aside>
+
+    <section class="content-card" style="margin-top:24px">
+      <h2>Recommended Student Attendance Tools</h2>
+      <div class="inline-links-row">
+        <a href="../index.html#calculator" class="btn btn-primary btn-sm">Main Attendance Calculator</a>
+        <a href="../subject-wise-attendance-calculator.html" class="btn btn-outline btn-sm">Subject-Wise Attendance Calculator</a>
+        <a href="../attendance-shortage-calculator.html" class="btn btn-outline btn-sm">Attendance Shortage Calculator</a>
+      </div>
+    </section>
+  </article>
+
+  <section style="margin-top:40px">
+    <h2>Related Attendance Guides</h2>
+    <div class="card-grid card-grid-3">
+      <article class="post-card">
+        <a href="how-to-calculate-attendance-for-different-subjects.html" class="post-card-img-link">
+          <img src="../assets/images/blog/calculate-attendance-different-subjects.webp" alt="Editorial isometric illustration of multi-colored university binders, scientific flask, and four distinct subject progress bars" width="1200" height="675" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <p class="post-meta"><span class="post-meta-cat">Multi-Subject Tracking</span> &middot; 9 min read</p>
+          <h3><a href="how-to-calculate-attendance-for-different-subjects.html">How to Calculate Attendance for Different Subjects</a></h3>
+          <a href="how-to-calculate-attendance-for-different-subjects.html" class="card-link-cta">Read guide &rarr;</a>
+        </div>
+      </article>
+      <article class="post-card">
+        <a href="how-to-calculate-attendance-in-college-a-students-guide.html" class="post-card-img-link">
+          <img src="../assets/images/blog/calculate-attendance-in-college.webp" alt="Editorial study desk illustration with circular attendance progress dial and semester calendar" width="1200" height="675" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <p class="post-meta"><span class="post-meta-cat">College Planning</span> &middot; 9 min read</p>
+          <h3><a href="how-to-calculate-attendance-in-college-a-students-guide.html">How to Calculate Attendance in College: A Student’s Guide</a></h3>
+          <a href="how-to-calculate-attendance-in-college-a-students-guide.html" class="card-link-cta">Read guide &rarr;</a>
+        </div>
+      </article>
+      <article class="post-card">
+        <a href="common-attendance-calculation-mistakes-students-should-avoid.html" class="post-card-img-link">
+          <img src="../assets/images/blog/common-attendance-calculation-mistakes.webp" alt="Editorial side-by-side comparison graphic contrasting flawed attendance assumptions with accurate verified calculation bars" width="1200" height="675" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <p class="post-meta"><span class="post-meta-cat">Calculation Fundamentals</span> &middot; 10 min read</p>
+          <h3><a href="common-attendance-calculation-mistakes-students-should-avoid.html">Common Attendance Calculation Mistakes Students Should Avoid</a></h3>
+          <a href="common-attendance-calculation-mistakes-students-should-avoid.html" class="card-link-cta">Read guide &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="brand-link" aria-label="Attendance Calculator Home">
+          <img src="../assets/images/favicon.svg" alt="" width="34" height="34" class="brand-mark">
+          <span class="brand-wordmark"><span>Attendance</span> <span class="brand-accent">Calculator</span></span>
+        </a>
+        <p class="footer-tagline">
+          Calculate your class attendance percentage instantly at attendancescalculator.in. Free student calculators and guides with zero login required.
+        </p>
+        <p class="footer-contact">Contact: <a href="mailto:contact@attendancescalculator.in">contact@attendancescalculator.in</a></p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Attendance Calculators</h2>
+        <ul class="footer-list">
+          <li><a href="../75-percent-attendance-calculator.html">75% Attendance Calculator</a></li>
+          <li><a href="../80-percent-attendance-calculator.html">80% Attendance Calculator</a></li>
+          <li><a href="../attendance-bunk-calculator.html">Attendance Bunk Calculator</a></li>
+          <li><a href="../classes-needed-calculator.html">Classes Needed Calculator</a></li>
+          <li><a href="../attendance-shortage-calculator.html">Attendance Shortage Calculator</a></li>
+          <li><a href="../subject-wise-attendance-calculator.html">Subject-Wise Attendance Calculator</a></li>
+          <li><a href="../future-attendance-calculator.html">Future Attendance Calculator</a></li>
+          <li><a href="../attendance-percentage-converter.html">Attendance Percentage Converter</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Guides &amp; Policies</h2>
+        <ul class="footer-list">
+          <li><a href="index.html" style="color:#FCF9EC;font-weight:700">All 20 Student Guides</a></li>
+          <li><a href="../about-us.html">About Us</a></li>
+          <li><a href="../contact-us.html">Contact Us</a></li>
+          <li><a href="../editorial-policy.html">Editorial Policy</a></li>
+          <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="../terms-and-conditions.html">Terms &amp; Conditions</a></li>
+          <li><a href="../disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Attendance Calculator (attendancescalculator.in). All rights reserved.</p>
+        <p><a href="../sitemap.xml" style="color:#FCF9EC">Sitemap</a> &middot; <a href="../privacy-policy.html" style="color:#FCF9EC">Privacy &amp; Consent</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="consent-bar" data-consent-bar hidden role="region" aria-label="Privacy and cookie preferences">
+    <p>
+      <strong>Privacy &amp; Cookie Preferences:</strong> All attendance calculations run locally in your browser. Essential storage saves your choice; optional cookies may support privacy-respecting analytics or advertising. Read our <a href="../privacy-policy.html">Privacy Policy</a>.
+    </p>
+    <div class="consent-actions">
+      <button type="button" class="btn btn-outline btn-sm" data-consent-choice="essential">Essential Only</button>
+      <button type="button" class="btn btn-primary btn-sm" data-consent-choice="all">Accept Optional</button>
+    </div>
+  </aside>
+
+  <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/calculator.js" defer></script>
+</body>
+</html>

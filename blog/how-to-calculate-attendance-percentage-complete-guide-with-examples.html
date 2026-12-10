@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#00105B">
+  <title>How to Calculate Attendance Percentage: Complete Guide &amp; Examples | Attendance Calculator</title>
+  <meta name="description" content="Learn the exact formula to calculate attendance percentage by hand or spreadsheet, with step-by-step college examples, rounding rules, and common edge cases.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://attendancescalculator.in/blog/how-to-calculate-attendance-percentage-complete-guide-with-examples.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="Attendance Calculator">
+  <meta property="og:title" content="How to Calculate Attendance Percentage: Complete Guide &amp; Examples | Attendance Calculator">
+  <meta property="og:description" content="Learn the exact formula to calculate attendance percentage by hand or spreadsheet, with step-by-step college examples, rounding rules, and common edge cases.">
+  <meta property="og:url" content="https://attendancescalculator.in/blog/how-to-calculate-attendance-percentage-complete-guide-with-examples.html">
+  <meta property="og:image" content="https://attendancescalculator.in/assets/images/blog/attendance-percentage-guide.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Calculate Attendance Percentage: Complete Guide &amp; Examples | Attendance Calculator">
+  <meta name="twitter:description" content="Learn the exact formula to calculate attendance percentage by hand or spreadsheet, with step-by-step college examples, rounding rules, and common edge cases.">
+  <meta name="twitter:image" content="https://attendancescalculator.in/assets/images/blog/attendance-percentage-guide.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Calculate Attendance Percentage: Complete Guide with Examples","description":"Learn the exact formula to calculate attendance percentage by hand or spreadsheet, with step-by-step college examples, rounding rules, and common edge cases.","image":"https://attendancescalculator.in/assets/images/blog/attendance-percentage-guide.webp","datePublished":"2026-09-04","dateModified":"2026-11-18","author":{"@type":"Person","name":"Dr. Kavita Menon"},"publisher":{"@type":"Organization","name":"Attendance Calculator","logo":{"@type":"ImageObject","url":"https://attendancescalculator.in/assets/images/logo.svg"}},"mainEntityOfPage":"https://attendancescalculator.in/blog/how-to-calculate-attendance-percentage-complete-guide-with-examples.html"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate attendance percentage if I attended 0 classes?","acceptedAnswer":{"@type":"Answer","text":"If Total Classes Held is greater than 0 and Classes Attended is 0, your attendance percentage is (0 / Total) × 100 = 0.00%. If Total Classes Held is 0 (before the semester begins), percentage is undefined because division by zero is not possible."}},{"@type":"Question","name":"Do cancelled classes increase or decrease my attendance percentage?","acceptedAnswer":{"@type":"Answer","text":"Cancelled classes should neither increase nor decrease your percentage because they are omitted from both Classes Attended and Total Classes Held."}},{"@type":"Question","name":"Is attendance percentage calculated per week or across the whole semester?","acceptedAnswer":{"@type":"Answer","text":"Official exam eligibility is almost always calculated cumulatively from the first day of instruction through the final attendance cutoff date of the semester, though calculating weekly snapshots helps you spot dips early."}},{"@type":"Question","name":"Can I calculate overall attendance by averaging each subject’s percentage?","acceptedAnswer":{"@type":"Answer","text":"Only if every single subject has the exact same number of held classes. Whenever subjects have different session counts, you must sum all attended classes across subjects and divide by the sum of all held classes."}}]}</script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-link" aria-label="Attendance Calculator Home">
+        <img src="../assets/images/favicon.svg" alt="" width="36" height="36" class="brand-mark">
+        <span class="brand-wordmark"><span>Attendance</span> <span class="brand-accent">Calculator</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="../index.html" class="nav-link">Home</a>
+
+        <div class="nav-dropdown" data-dropdown>
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true" data-dropdown-toggle>
+            <span>Other Calculators</span>
+            <span class="caret" aria-hidden="true">&#9662;</span>
+          </button>
+          <div class="dropdown-panel" role="menu" data-dropdown-menu>
+            <a href="../75-percent-attendance-calculator.html" class="dropdown-item" role="menuitem">75% Attendance Calculator</a>
+          <a href="../80-percent-attendance-calculator.html" class="dropdown-item" role="menuitem">80% Attendance Calculator</a>
+          <a href="../attendance-bunk-calculator.html" class="dropdown-item" role="menuitem">Attendance Bunk Calculator</a>
+          <a href="../classes-needed-calculator.html" class="dropdown-item" role="menuitem">Classes Needed Calculator</a>
+          <a href="../attendance-shortage-calculator.html" class="dropdown-item" role="menuitem">Attendance Shortage Calculator</a>
+          <a href="../subject-wise-attendance-calculator.html" class="dropdown-item" role="menuitem">Subject-Wise Attendance Calculator</a>
+          <a href="../future-attendance-calculator.html" class="dropdown-item" role="menuitem">Future Attendance Calculator</a>
+          <a href="../attendance-percentage-converter.html" class="dropdown-item" role="menuitem">Attendance Percentage Converter</a>
+          </div>
+        </div>
+
+        <a href="index.html" class="nav-link is-active">Blog</a>
+        <a href="../about-us.html" class="nav-link">About</a>
+        <a href="../contact-us.html" class="nav-link">Contact</a>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" data-mobile-toggle>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" data-mobile-drawer hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="../index.html" class="mobile-link">Home</a>
+        <p class="mobile-section-label">Other Calculators</p>
+        <a href="../75-percent-attendance-calculator.html" class="mobile-sublink">75% Attendance Calculator</a>
+      <a href="../80-percent-attendance-calculator.html" class="mobile-sublink">80% Attendance Calculator</a>
+      <a href="../attendance-bunk-calculator.html" class="mobile-sublink">Attendance Bunk Calculator</a>
+      <a href="../classes-needed-calculator.html" class="mobile-sublink">Classes Needed Calculator</a>
+      <a href="../attendance-shortage-calculator.html" class="mobile-sublink">Attendance Shortage Calculator</a>
+      <a href="../subject-wise-attendance-calculator.html" class="mobile-sublink">Subject-Wise Attendance Calculator</a>
+      <a href="../future-attendance-calculator.html" class="mobile-sublink">Future Attendance Calculator</a>
+      <a href="../attendance-percentage-converter.html" class="mobile-sublink">Attendance Percentage Converter</a>
+        <p class="mobile-section-label">Guides &amp; Pages</p>
+        <a href="index.html" class="mobile-link">Blog (20 Guides)</a>
+        <a href="../about-us.html" class="mobile-link">About Us</a>
+        <a href="../contact-us.html" class="mobile-link">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+
+<div class="container page-pad narrow-container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="index.html">Guides</a></li>
+    <li aria-current="page">How to Calculate Attendance Percentage: Complete Guide with Examples</li>
+  </ol>
+</nav>
+
+  <article class="article-prose">
+    <header class="article-header">
+      <p class="post-meta">
+        <span class="post-meta-cat">Calculation Fundamentals</span> &middot; 9 min read &middot; Published 2026-09-04 &middot; Updated 2026-11-18
+      </p>
+      <h1>How to Calculate Attendance Percentage: Complete Guide with Examples</h1>
+      <p class="muted-text">Written by <strong>Dr. Kavita Menon</strong> (Academic Quantitative Editor)</p>
+    </header>
+
+    <figure class="article-figure">
+      <img src="../assets/images/blog/attendance-percentage-guide.webp" alt="Editorial illustration of calculator keys, balance scale, and percentage bar graph showing attendance math fundamentals" width="1200" height="675">
+      <figcaption>Understanding the exact ratio between sessions attended and total sessions held prevents end-of-term surprises.</figcaption>
+    </figure>
+
+    <nav class="toc-box" aria-label="Table of contents">
+      <h2>In This Guide</h2>
+      <ol>
+        <li><a href="#standard-attendance-formula">The Standard Attendance Percentage Formula Explained</a></li>
+        <li><a href="#step-by-step-calculation-process">Step-by-Step Process to Calculate Your Attendance Accurately</a></li>
+        <li><a href="#worked-examples-different-scenarios">Practical Worked Examples Across Common Student Scenarios</a></li>
+        <li><a href="#weighted-hours-and-special-cases">Handling Weighted Contact Hours, Labs, and Excused Absences</a></li>
+        <li><a href="#rounding-and-precision-rules">Why Decimal Rounding Policies Can Make or Break Eligibility</a></li>
+        <li><a href="#key-takeaways">Key Takeaways</a></li>
+        <li><a href="#article-faqs">Frequently Asked Questions</a></li>
+      </ol>
+    </nav>
+
+    <p>Checking your attendance standing should never feel like guesswork. Whether you are tracking a single university lecture, auditing a multi-lab semester timetable, or reconciling a sudden drop on your student portal, every institutional attendance figure comes back to one straightforward mathematical ratio: the number of classes you actually attended divided by the total number of classes conducted, multiplied by one hundred.</p>
+    <p>Even though the core equation is short, students routinely run into confusion around cancelled lectures, double-period laboratory sessions, excused duty leave, and portal rounding policies. A small misunderstanding early in the term—such as counting total scheduled classes in the syllabus instead of classes actually held so far—can skew your perceived safety margin by five to ten percentage points.</p>
+    <p>This guide walks through every step of calculating attendance percentage accurately by hand, in a spreadsheet, or with our homepage Attendance Calculator. You will see realistic multi-scenario worked examples, reference tables across common semester lengths, and clear rules for handling edge cases without inventing assumptions about your university handbook.</p>
+
+    <section id="standard-attendance-formula" class="article-section">
+      <h2>The Standard Attendance Percentage Formula Explained</h2>
+      <div class="formula-banner">Attendance Percentage = (Classes Attended / Total Classes Held) × 100</div>
+      <p>Every attendance report measures a proportion of completed instructional time. The numerator—Classes Attended—represents every session in which your instructor or biometric system officially marked you present. The denominator—Total Classes Held—represents every session that actually took place up to the date of calculation.</p>
+      <p>Crucially, Total Classes Held is not the total number of sessions printed in your semester brochure. If a course is scheduled for 48 lectures across a sixteen-week term, and you are checking your standing in Week 8 after 24 lectures have occurred, your denominator is 24. Using 48 before those sessions happen artificially depresses your current percentage and makes progress tracking meaningless.</p>
+      <p>Similarly, cancelled classes generally do not enter either the numerator or the denominator. When a faculty member cancels a lecture due to a public holiday, weather closure, or conference travel, neither your attended count nor total classes held changes. Confirming this detail against your department’s attendance register keeps your personal log aligned with official portal records.</p>
+      
+      
+      <h3>What Counts as a Single Class Unit?</h3>
+      <p>Most lecture courses count one 50- or 60-minute lecture as a single attendance unit. However, two-hour seminars, studio critiques, and three-hour laboratory blocks are frequently recorded as either two/three separate hourly units or one weighted lab session. Before performing any calculation, check whether your institution logs attendance by session count or by contact hours.</p>
+      <p>If your timetable logs contact hours, treat each hour as one unit across both the numerator and denominator. Mixing hourly units for labs with session units for lectures distorts combined semester totals and produces inaccurate eligibility estimates.</p>
+    </section>
+    <section id="step-by-step-calculation-process" class="article-section">
+      <h2>Step-by-Step Process to Calculate Your Attendance Accurately</h2>
+      
+      <p>Following a repeatable five-step checklist removes arithmetic errors and catches clerical mistakes on university portals weeks before final examination lists are published. Keep a small digital note or spreadsheet updated every Friday afternoon while the week’s schedule is still fresh in your memory.</p>
+      <p>Always compare your own tally with your institution’s Learning Management System (LMS) or ERP portal at least twice a month. Faculty marking sheets occasionally suffer from accidental wrong-row marks, delayed uploads for substitute instructors, or unapplied medical duty updates. Catching a discrepancy within seven days is far easier to resolve than raising it two months later.</p>
+      <ul><li>Step 1 — Gather your exact numerator: Count every lecture, tutorial, or lab session where you were officially marked present, including approved duty leave only after it appears as credited in your portal.</li><li>Step 2 — Verify your exact denominator: Count all sessions actually conducted to date, excluding cancelled classes, campus holidays, and unscheduled exam weeks.</li><li>Step 3 — Divide attended by total held: Perform the division first to get a decimal between 0.0000 and 1.0000 (for example, 34 ÷ 42 = 0.8095).</li><li>Step 4 — Multiply by 100: Shift the decimal point two places right to express the figure as a percentage (0.8095 × 100 = 80.95%).</li><li>Step 5 — Apply conservative rounding: Keep at least two decimal places and avoid assuming your institution rounds 74.6% up to 75% unless its written academic ordinance explicitly says so.</li></ul>
+      
+      
+    </section>
+    <section id="worked-examples-different-scenarios" class="article-section">
+      <h2>Practical Worked Examples Across Common Student Scenarios</h2>
+      
+      <p>Working through concrete numbers builds intuition for how rapidly attendance moves early in a semester versus late in a semester. Notice in the examples below how identical numbers of missed classes produce dramatically different percentages depending on the denominator size.</p>
+      <p>In Example 1, suppose you are taking an introductory Economics lecture that has met 20 times so far, and you attended 16 sessions while missing 4. Dividing 16 by 20 gives 0.80, and multiplying by 100 yields exactly 80.00%. You sit five percentage points above a 75% minimum cutoff and right on an 80% cutoff.</p>
+      <p>In Example 2, consider a mid-semester Biochemistry course with 47 sessions held and 35 sessions attended. Dividing 35 by 47 gives 0.74468, or 74.47%. Even though 35 looks close to three-quarters of 47 (which is 35.25), that fractional quarter-class shortfall places you strictly below 75.00%. Attending just 1 additional class moves you to 36 ÷ 48 = 75.00% exactly.</p>
+      <p>In Example 3, imagine a student tracking a full semester load across five courses totaling 215 conducted sessions, with 178 sessions attended. Dividing 178 by 215 gives 0.8279, or 82.79% aggregate attendance. However, aggregate figures can mask an individual subject shortage—a risk explored closely in our guide on subject-wise attendance.</p>
+      
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead><tr><th>Scenario</th><th>Classes Attended</th><th>Total Classes Held</th><th>Classes Missed</th><th>Exact Percentage</th><th>Standing at 75%</th></tr></thead>
+          <tbody><tr><td>Early Semester Check</td><td>16</td><td>20</td><td>4</td><td>80.00%</td><td>Eligible (+5.00%)</td></tr><tr><td>Borderline Mid-Term</td><td>35</td><td>47</td><td>12</td><td>74.47%</td><td>Shortage (−0.53%)</td></tr><tr><td>Post-Illness Check</td><td>28</td><td>42</td><td>14</td><td>66.67%</td><td>Shortage (−8.33%)</td></tr><tr><td>Full Course Completion</td><td>62</td><td>80</td><td>18</td><td>77.50%</td><td>Eligible (+2.50%)</td></tr><tr><td>High-Consistency Term</td><td>86</td><td>95</td><td>9</td><td>90.53%</td><td>Eligible (+15.53%)</td></tr><tr><td>Lab Module (Short)</td><td>9</td><td>12</td><td>3</td><td>75.00%</td><td>Exact Cutoff (0% Margin)</td></tr></tbody>
+        </table>
+      </div>
+      
+    </section>
+    <section id="weighted-hours-and-special-cases" class="article-section">
+      <h2>Handling Weighted Contact Hours, Labs, and Excused Absences</h2>
+      
+      <p>Not every classroom hour carries the same administrative structure. Engineering, nursing, architecture, and science programs often combine three-hour weekly theory lectures with a single three-hour afternoon laboratory block. If the portal assigns 3 attendance units to the lab and 1 unit to each lecture, skipping a single lab afternoon creates the same numerical impact as skipping three separate lectures.</p>
+      <p>Excused absences—such as documented hospitalization, official inter-university sports representation, or approved academic conferences—are handled in two distinct ways depending on institutional rules. Under an exclusion model, excused sessions are removed from Total Classes Held so your denominator shrinks while your attended count stays unchanged. Under a credit model, excused sessions are added to both Classes Attended and Total Classes Held, effectively marking you present.</p>
+      <p>The mathematical difference between those two models matters when your attendance is below 100%. Suppose you attended 30 out of 40 classes (75.00%) and have 4 approved medical sessions. Under the exclusion model (removing 4 absences from total held), your record becomes 30 ÷ 36 = 83.33%. Under the credit model (adding 4 to attended while keeping total at 40), your record becomes 34 ÷ 40 = 85.00%. Always check your student handbook to confirm which convention your registrar applies.</p>
+      
+      
+      <h3>Spreadsheet Formula for Ongoing Tracking</h3>
+      <p>If you keep a personal attendance sheet in Excel or Google Sheets, place Course Name in Column A, Classes Attended in Column B, Total Held in Column C, and enter =IF(C2&gt;0, (B2/C2)*100, 0) in Column D formatted to two decimal places. Add a summary row at the bottom using =SUM(B2:B7)/SUM(C2:C7)*100 rather than =AVERAGE(D2:D7), because a simple average of percentages ignores differences in how many sessions each course has met.</p>
+    </section>
+    <section id="rounding-and-precision-rules" class="article-section">
+      <h2>Why Decimal Rounding Policies Can Make or Break Eligibility</h2>
+      
+      <p>Students frequently ask whether 74.6% or 74.8% automatically rounds up to 75%. There is no universal academic standard for rounding attendance. Some universities round to the nearest whole integer (turning 74.50% into 75%), some round strictly up only when a dean reviews borderline cases, and many automated enterprise student systems enforce strict truncation or exact decimal comparisons where 74.99% triggers an automated shortage flag.</p>
+      <p>The safest habit is to treat any institutional cutoff as a strict lower bound with zero rounding generosity and build a personal target buffer of at least two to three percentage points above the published rule. Aiming for 78% when the requirement is 75% absorbs unexpected transit disruptions, sudden flu days, or a clerical entry error without putting exam hall tickets at risk.</p>
+      <p>Whenever you want to convert a syllabus percentage into whole class counts—or convert raw portal numbers into exact percentages and simplified ratios—try our dedicated Attendance Percentage Converter alongside the main calculator on our homepage.</p>
+      
+      
+      
+    </section>
+
+    <section id="key-takeaways" class="article-section content-card" style="background:var(--cream)">
+      <h2>Key Takeaways</h2>
+      <ul>
+        <li>Always divide Classes Attended by Total Classes Actually Held to date—never by the full planned semester total before those sessions occur.</li>
+        <li>Check whether double-period labs and tutorials count as 1 session or multiple contact hours in your university portal.</li>
+        <li>Never rely on assumed upward rounding from 74.5% to 75%; maintain a 2% to 4% safety cushion above your required threshold.</li>
+        <li>Audit your personal tally against official ERP attendance logs every two weeks so clerical errors can be corrected promptly.</li>
+      </ul>
+    </section>
+
+    <section id="article-faqs" class="article-section">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How do I calculate attendance percentage if I attended 0 classes?</summary>
+          <p>If Total Classes Held is greater than 0 and Classes Attended is 0, your attendance percentage is (0 / Total) × 100 = 0.00%. If Total Classes Held is 0 (before the semester begins), percentage is undefined because division by zero is not possible.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do cancelled classes increase or decrease my attendance percentage?</summary>
+          <p>Cancelled classes should neither increase nor decrease your percentage because they are omitted from both Classes Attended and Total Classes Held.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is attendance percentage calculated per week or across the whole semester?</summary>
+          <p>Official exam eligibility is almost always calculated cumulatively from the first day of instruction through the final attendance cutoff date of the semester, though calculating weekly snapshots helps you spot dips early.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I calculate overall attendance by averaging each subject’s percentage?</summary>
+          <p>Only if every single subject has the exact same number of held classes. Whenever subjects have different session counts, you must sum all attended classes across subjects and divide by the sum of all held classes.</p>
+        </details>
+      </div>
+    </section>
+
+    <aside class="author-review-box">
+      <p style="margin:0"><strong>Editorial Review &amp; Mathematical Accuracy:</strong> Written by Dr. Kavita Menon (Academic Quantitative Editor) and fact-checked under our <a href="../editorial-policy.html">Editorial Policy</a>. Attendance rules differ by university—always confirm final cutoffs in your official handbook.</p>
+    </aside>
+
+    <section class="content-card" style="margin-top:24px">
+      <h2>Recommended Student Attendance Tools</h2>
+      <div class="inline-links-row">
+        <a href="../index.html#calculator" class="btn btn-primary btn-sm">Main Attendance Calculator</a>
+        <a href="../attendance-percentage-converter.html" class="btn btn-outline btn-sm">Attendance Percentage Converter</a>
+        <a href="../subject-wise-attendance-calculator.html" class="btn btn-outline btn-sm">Subject-Wise Attendance Calculator</a>
+      </div>
+    </section>
+  </article>
+
+  <section style="margin-top:40px">
+    <h2>Related Attendance Guides</h2>
+    <div class="card-grid card-grid-3">
+      <article class="post-card">
+        <a href="attendance-percentage-examples-50-60-70-75-80-and-90.html" class="post-card-img-link">
+          <img src="../assets/images/blog/attendance-percentage-examples-chart.webp" alt="Editorial stepped bar chart comparing six landmark attendance tiers at 50, 60, 70, 75, 80, and 90 percent" width="1200" height="675" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <p class="post-meta"><span class="post-meta-cat">Calculation Fundamentals</span> &middot; 9 min read</p>
+          <h3><a href="attendance-percentage-examples-50-60-70-75-80-and-90.html">Attendance Percentage Examples: 50%, 60%, 70%, 75%, 80% and 90%</a></h3>
+          <a href="attendance-percentage-examples-50-60-70-75-80-and-90.html" class="card-link-cta">Read guide &rarr;</a>
+        </div>
+      </article>
+      <article class="post-card">
+        <a href="difference-between-attendance-percentage-and-attendance-rate.html" class="post-card-img-link">
+          <img src="../assets/images/blog/attendance-percentage-vs-rate.webp" alt="Editorial side-by-side comparison bar illustration distinguishing attendance percentage from institutional attendance rate" width="1200" height="675" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <p class="post-meta"><span class="post-meta-cat">Calculation Fundamentals</span> &middot; 8 min read</p>
+          <h3><a href="difference-between-attendance-percentage-and-attendance-rate.html">Difference Between Attendance Percentage and Attendance Rate</a></h3>
+          <a href="difference-between-attendance-percentage-and-attendance-rate.html" class="card-link-cta">Read guide &rarr;</a>
+        </div>
+      </article>
+      <article class="post-card">
+        <a href="common-attendance-calculation-mistakes-students-should-avoid.html" class="post-card-img-link">
+          <img src="../assets/images/blog/common-attendance-calculation-mistakes.webp" alt="Editorial side-by-side comparison graphic contrasting flawed attendance assumptions with accurate verified calculation bars" width="1200" height="675" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <p class="post-meta"><span class="post-meta-cat">Calculation Fundamentals</span> &middot; 10 min read</p>
+          <h3><a href="common-attendance-calculation-mistakes-students-should-avoid.html">Common Attendance Calculation Mistakes Students Should Avoid</a></h3>
+          <a href="common-attendance-calculation-mistakes-students-should-avoid.html" class="card-link-cta">Read guide &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="brand-link" aria-label="Attendance Calculator Home">
+          <img src="../assets/images/favicon.svg" alt="" width="34" height="34" class="brand-mark">
+          <span class="brand-wordmark"><span>Attendance</span> <span class="brand-accent">Calculator</span></span>
+        </a>
+        <p class="footer-tagline">
+          Calculate your class attendance percentage instantly at attendancescalculator.in. Free student calculators and guides with zero login required.
+        </p>
+        <p class="footer-contact">Contact: <a href="mailto:contact@attendancescalculator.in">contact@attendancescalculator.in</a></p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Attendance Calculators</h2>
+        <ul class="footer-list">
+          <li><a href="../75-percent-attendance-calculator.html">75% Attendance Calculator</a></li>
+          <li><a href="../80-percent-attendance-calculator.html">80% Attendance Calculator</a></li>
+          <li><a href="../attendance-bunk-calculator.html">Attendance Bunk Calculator</a></li>
+          <li><a href="../classes-needed-calculator.html">Classes Needed Calculator</a></li>
+          <li><a href="../attendance-shortage-calculator.html">Attendance Shortage Calculator</a></li>
+          <li><a href="../subject-wise-attendance-calculator.html">Subject-Wise Attendance Calculator</a></li>
+          <li><a href="../future-attendance-calculator.html">Future Attendance Calculator</a></li>
+          <li><a href="../attendance-percentage-converter.html">Attendance Percentage Converter</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Guides &amp; Policies</h2>
+        <ul class="footer-list">
+          <li><a href="index.html" style="color:#FCF9EC;font-weight:700">All 20 Student Guides</a></li>
+          <li><a href="../about-us.html">About Us</a></li>
+          <li><a href="../contact-us.html">Contact Us</a></li>
+          <li><a href="../editorial-policy.html">Editorial Policy</a></li>
+          <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="../terms-and-conditions.html">Terms &amp; Conditions</a></li>
+          <li><a href="../disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Attendance Calculator (attendancescalculator.in). All rights reserved.</p>
+        <p><a href="../sitemap.xml" style="color:#FCF9EC">Sitemap</a> &middot; <a href="../privacy-policy.html" style="color:#FCF9EC">Privacy &amp; Consent</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="consent-bar" data-consent-bar hidden role="region" aria-label="Privacy and cookie preferences">
+    <p>
+      <strong>Privacy &amp; Cookie Preferences:</strong> All attendance calculations run locally in your browser. Essential storage saves your choice; optional cookies may support privacy-respecting analytics or advertising. Read our <a href="../privacy-policy.html">Privacy Policy</a>.
+    </p>
+    <div class="consent-actions">
+      <button type="button" class="btn btn-outline btn-sm" data-consent-choice="essential">Essential Only</button>
+      <button type="button" class="btn btn-primary btn-sm" data-consent-choice="all">Accept Optional</button>
+    </div>
+  </aside>
+
+  <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/calculator.js" defer></script>
+</body>
+</html>

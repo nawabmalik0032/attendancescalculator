@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#00105B">
+  <title>Future Attendance Calculator – Forecast Your Semester Percentage | Attendance Calculator</title>
+  <meta name="description" content="Project your future attendance percentage based on upcoming scheduled classes and how many you expect to attend or miss before semester exams.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://attendancescalculator.in/future-attendance-calculator.html">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="Attendance Calculator">
+  <meta property="og:title" content="Future Attendance Calculator – Forecast Your Semester Percentage | Attendance Calculator">
+  <meta property="og:description" content="Project your future attendance percentage based on upcoming scheduled classes and how many you expect to attend or miss before semester exams.">
+  <meta property="og:url" content="https://attendancescalculator.in/future-attendance-calculator.html">
+  <meta property="og:image" content="https://attendancescalculator.in/assets/images/og-image.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Future Attendance Calculator – Forecast Your Semester Percentage | Attendance Calculator">
+  <meta name="twitter:description" content="Project your future attendance percentage based on upcoming scheduled classes and how many you expect to attend or miss before semester exams.">
+  <meta name="twitter:image" content="https://attendancescalculator.in/assets/images/og-image.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Future Attendance Calculator","url":"https://attendancescalculator.in/future-attendance-calculator.html","applicationCategory":"EducationalApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is the Future Attendance Calculator different from the Bunk Calculator?","acceptedAnswer":{"@type":"Answer","text":"The Bunk Calculator assumes you miss a block of consecutive classes without attending any in between. The Future Attendance Calculator lets you model mixed plans—such as attending 16 out of the next 20 sessions."}},{"@type":"Question","name":"Can I use this for semester-long planning on day one?","acceptedAnswer":{"@type":"Answer","text":"Yes. If you know a course meets 3 times a week for 15 weeks (45 classes), you can enter your first week’s actual record and model different attendance habits for the remaining classes."}},{"@type":"Question","name":"What does the Percentage Change (Delta) mean?","acceptedAnswer":{"@type":"Answer","text":"Delta shows how many percentage points your projected attendance rises (+) or drops (−) relative to your current attendance percentage."}}]}</script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Attendance Calculator Home">
+        <img src="assets/images/favicon.svg" alt="" width="36" height="36" class="brand-mark">
+        <span class="brand-wordmark"><span>Attendance</span> <span class="brand-accent">Calculator</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+
+        <div class="nav-dropdown" data-dropdown>
+          <button type="button" class="nav-link nav-dropdown-trigger is-active" aria-expanded="false" aria-haspopup="true" data-dropdown-toggle>
+            <span>Other Calculators</span>
+            <span class="caret" aria-hidden="true">&#9662;</span>
+          </button>
+          <div class="dropdown-panel" role="menu" data-dropdown-menu>
+            <a href="75-percent-attendance-calculator.html" class="dropdown-item" role="menuitem">75% Attendance Calculator</a>
+          <a href="80-percent-attendance-calculator.html" class="dropdown-item" role="menuitem">80% Attendance Calculator</a>
+          <a href="attendance-bunk-calculator.html" class="dropdown-item" role="menuitem">Attendance Bunk Calculator</a>
+          <a href="classes-needed-calculator.html" class="dropdown-item" role="menuitem">Classes Needed Calculator</a>
+          <a href="attendance-shortage-calculator.html" class="dropdown-item" role="menuitem">Attendance Shortage Calculator</a>
+          <a href="subject-wise-attendance-calculator.html" class="dropdown-item" role="menuitem">Subject-Wise Attendance Calculator</a>
+          <a href="future-attendance-calculator.html" class="dropdown-item" role="menuitem">Future Attendance Calculator</a>
+          <a href="attendance-percentage-converter.html" class="dropdown-item" role="menuitem">Attendance Percentage Converter</a>
+          </div>
+        </div>
+
+        <a href="blog/index.html" class="nav-link">Blog</a>
+        <a href="about-us.html" class="nav-link">About</a>
+        <a href="contact-us.html" class="nav-link">Contact</a>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" data-mobile-toggle>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" data-mobile-drawer hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="index.html" class="mobile-link">Home</a>
+        <p class="mobile-section-label">Other Calculators</p>
+        <a href="75-percent-attendance-calculator.html" class="mobile-sublink">75% Attendance Calculator</a>
+      <a href="80-percent-attendance-calculator.html" class="mobile-sublink">80% Attendance Calculator</a>
+      <a href="attendance-bunk-calculator.html" class="mobile-sublink">Attendance Bunk Calculator</a>
+      <a href="classes-needed-calculator.html" class="mobile-sublink">Classes Needed Calculator</a>
+      <a href="attendance-shortage-calculator.html" class="mobile-sublink">Attendance Shortage Calculator</a>
+      <a href="subject-wise-attendance-calculator.html" class="mobile-sublink">Subject-Wise Attendance Calculator</a>
+      <a href="future-attendance-calculator.html" class="mobile-sublink">Future Attendance Calculator</a>
+      <a href="attendance-percentage-converter.html" class="mobile-sublink">Attendance Percentage Converter</a>
+        <p class="mobile-section-label">Guides &amp; Pages</p>
+        <a href="blog/index.html" class="mobile-link">Blog (20 Guides)</a>
+        <a href="about-us.html" class="mobile-link">About Us</a>
+        <a href="contact-us.html" class="mobile-link">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+
+<div class="container page-pad">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li aria-current="page">Future Attendance Calculator</li>
+  </ol>
+</nav>
+
+  <header class="article-header">
+    <p class="eyebrow-warm">Specialized Attendance Utility</p>
+    <h1>Future Attendance Calculator</h1>
+    <p class="muted-text" style="max-width:780px">Look ahead before midterms, internships, or holiday breaks. Enter your current record alongside upcoming scheduled classes and the number of those classes you expect to attend to forecast your exact future attendance percentage and target standing.</p>
+  </header>
+
+  <section class="calc-card" data-tool-calculator="future-attendance-calculator" style="margin-bottom:32px">
+    <div class="calc-card-header">
+      <div>
+        <h2>Future Attendance Calculator</h2>
+        <p class="muted-text">Model what-if attendance scenarios across upcoming weeks.</p>
+      </div>
+      <div class="calc-actions-top">
+        <button type="button" class="btn btn-outline btn-sm" data-action="reset">Reset</button>
+        <button type="button" class="btn btn-outline btn-sm" data-action="print">Print</button>
+      </div>
+    </div>
+    <div class="calc-card-body">
+      <div data-tool-mount></div>
+    </div>
+  </section>
+
+  <div class="content-card" style="margin-bottom:24px">
+    <h2>Future Attendance Projection Formula</h2>
+    <div class="formula-banner">Projected % = ((Current Attended + Planned Attended) / (Current Total + Upcoming Total)) × 100</div>
+    <p class="muted-text">This forward-looking calculation combines your historical record with any planned mix of upcoming presences and absences, showing the net percentage change (delta) compared to where you stand today.</p>
+  </div>
+
+  <div class="content-card" style="margin-bottom:24px">
+    <h2>How This Calculator Works</h2>
+    <ul>
+      <li>Enter your Current Classes Held and Current Classes Attended.</li>
+      <li>Enter how many Upcoming Classes are scheduled over the next week, month, or remainder of the semester.</li>
+      <li>Enter how many of those upcoming classes you realistically plan to attend.</li>
+      <li>Set your Target % and click Project Future Attendance to view your forecasted standing and percentage change.</li>
+    </ul>
+  </div>
+
+  <div class="content-card" style="margin-bottom:24px">
+    <h2>Worked Student Examples</h2>
+    <div class="example-grid">
+      <div class="content-card" style="background:var(--bg)">
+        <p class="eyebrow-warm">Example 1</p>
+        <h3>Forecasting a busy month with 2 planned absences</h3>
+        <p><strong>Inputs:</strong> Current 28/40 (70%), Upcoming = 20 classes, Plan to Attend = 18, Target = 75%</p>
+        <p><strong>Result:</strong> Projected = 46/60 = 76.67% (+6.67% gain — Meets 75% Target)</p>
+        <p class="muted-text">Even with two planned absences out of the next twenty sessions, attending 18 lifts attendance from 70.00% to 76.67%.</p>
+      </div>
+      <div class="content-card" style="background:var(--bg)">
+        <p class="eyebrow-warm">Example 2</p>
+        <h3>Checking impact of a light attendance week</h3>
+        <p><strong>Inputs:</strong> Current 38/45 (84.44%), Upcoming = 10 classes, Plan to Attend = 5, Target = 75%</p>
+        <p><strong>Result:</strong> Projected = 43/55 = 78.18% (-6.26% drop — Still Eligible)</p>
+        <p class="muted-text">Attending half of the next 10 classes lowers your percentage by 6.26 points while still keeping you above 75%.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-card" style="margin-bottom:24px">
+    <h2>Common Mistakes to Avoid</h2>
+    <ul>
+      <li>Entering total classes for the entire term in the Upcoming field instead of only the additional classes yet to be held.</li>
+      <li>Forgetting to account for unexpected cancellations or extra makeup sessions when projecting far ahead.</li>
+      <li>Assuming a positive percentage gain automatically satisfies the target without checking whether the projected number crosses the threshold.</li>
+    </ul>
+  </div>
+
+  <section style="margin-bottom:32px">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>How is the Future Attendance Calculator different from the Bunk Calculator?</summary>
+        <p>The Bunk Calculator assumes you miss a block of consecutive classes without attending any in between. The Future Attendance Calculator lets you model mixed plans—such as attending 16 out of the next 20 sessions.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I use this for semester-long planning on day one?</summary>
+        <p>Yes. If you know a course meets 3 times a week for 15 weeks (45 classes), you can enter your first week’s actual record and model different attendance habits for the remaining classes.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What does the Percentage Change (Delta) mean?</summary>
+        <p>Delta shows how many percentage points your projected attendance rises (+) or drops (−) relative to your current attendance percentage.</p>
+      </details>
+    </div>
+  </section>
+
+  <div class="content-card" style="margin-bottom:24px">
+    <h2>Explore Related Calculators</h2>
+    <div class="inline-links-row">
+      <a href="index.html#calculator" class="btn btn-primary btn-sm">Main Attendance Calculator</a>
+      <a href="attendance-bunk-calculator.html" class="btn btn-outline btn-sm">Attendance Bunk Calculator</a>
+      <a href="attendance-shortage-calculator.html" class="btn btn-outline btn-sm">Attendance Shortage Calculator</a>
+      <a href="attendance-percentage-converter.html" class="btn btn-outline btn-sm">Attendance Percentage Converter</a>
+    </div>
+  </div>
+
+  <section>
+    <h2>Related Student Attendance Guides</h2>
+    <div class="card-grid card-grid-3">
+      <article class="post-card">
+        <a href="blog/how-to-plan-your-college-attendance-for-the-entire-semester.html" class="post-card-img-link">
+          <img src="assets/images/blog/plan-college-attendance-entire-semester.webp" alt="Editorial semester wall calendar illustration with balanced green attended blocks and planned milestone checkpoints" width="1200" height="675" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <p class="post-meta"><span class="post-meta-cat">College Planning</span> &middot; 9 min read</p>
+          <h3><a href="blog/how-to-plan-your-college-attendance-for-the-entire-semester.html">How to Plan Your College Attendance for the Entire Semester</a></h3>
+          <a href="blog/how-to-plan-your-college-attendance-for-the-entire-semester.html" class="card-link-cta">Read guide &rarr;</a>
+        </div>
+      </article>
+      <article class="post-card">
+        <a href="blog/how-to-calculate-attendance-after-missing-classes.html" class="post-card-img-link">
+          <img src="assets/images/blog/calculate-attendance-after-missing-classes.webp" alt="Editorial trend line illustration displaying attendance drop after missed sessions followed by steady upward recovery" width="1200" height="675" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <p class="post-meta"><span class="post-meta-cat">Calculation Fundamentals</span> &middot; 9 min read</p>
+          <h3><a href="blog/how-to-calculate-attendance-after-missing-classes.html">How to Calculate Attendance After Missing Classes</a></h3>
+          <a href="blog/how-to-calculate-attendance-after-missing-classes.html" class="card-link-cta">Read guide &rarr;</a>
+        </div>
+      </article>
+      <article class="post-card">
+        <a href="blog/how-to-improve-your-attendance-before-semester-exams.html" class="post-card-img-link">
+          <img src="assets/images/blog/improve-attendance-before-semester-exams.webp" alt="Editorial ascending staircase illustration showing focused pre-exam attendance improvement toward exam eligibility" width="1200" height="675" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <p class="post-meta"><span class="post-meta-cat">Attendance Recovery</span> &middot; 9 min read</p>
+          <h3><a href="blog/how-to-improve-your-attendance-before-semester-exams.html">How to Improve Your Attendance Before Semester Exams</a></h3>
+          <a href="blog/how-to-improve-your-attendance-before-semester-exams.html" class="card-link-cta">Read guide &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-link" aria-label="Attendance Calculator Home">
+          <img src="assets/images/favicon.svg" alt="" width="34" height="34" class="brand-mark">
+          <span class="brand-wordmark"><span>Attendance</span> <span class="brand-accent">Calculator</span></span>
+        </a>
+        <p class="footer-tagline">
+          Calculate your class attendance percentage instantly at attendancescalculator.in. Free student calculators and guides with zero login required.
+        </p>
+        <p class="footer-contact">Contact: <a href="mailto:contact@attendancescalculator.in">contact@attendancescalculator.in</a></p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Attendance Calculators</h2>
+        <ul class="footer-list">
+          <li><a href="75-percent-attendance-calculator.html">75% Attendance Calculator</a></li>
+          <li><a href="80-percent-attendance-calculator.html">80% Attendance Calculator</a></li>
+          <li><a href="attendance-bunk-calculator.html">Attendance Bunk Calculator</a></li>
+          <li><a href="classes-needed-calculator.html">Classes Needed Calculator</a></li>
+          <li><a href="attendance-shortage-calculator.html">Attendance Shortage Calculator</a></li>
+          <li><a href="subject-wise-attendance-calculator.html">Subject-Wise Attendance Calculator</a></li>
+          <li><a href="future-attendance-calculator.html">Future Attendance Calculator</a></li>
+          <li><a href="attendance-percentage-converter.html">Attendance Percentage Converter</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Guides &amp; Policies</h2>
+        <ul class="footer-list">
+          <li><a href="blog/index.html" style="color:#FCF9EC;font-weight:700">All 20 Student Guides</a></li>
+          <li><a href="about-us.html">About Us</a></li>
+          <li><a href="contact-us.html">Contact Us</a></li>
+          <li><a href="editorial-policy.html">Editorial Policy</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Attendance Calculator (attendancescalculator.in). All rights reserved.</p>
+        <p><a href="sitemap.xml" style="color:#FCF9EC">Sitemap</a> &middot; <a href="privacy-policy.html" style="color:#FCF9EC">Privacy &amp; Consent</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="consent-bar" data-consent-bar hidden role="region" aria-label="Privacy and cookie preferences">
+    <p>
+      <strong>Privacy &amp; Cookie Preferences:</strong> All attendance calculations run locally in your browser. Essential storage saves your choice; optional cookies may support privacy-respecting analytics or advertising. Read our <a href="privacy-policy.html">Privacy Policy</a>.
+    </p>
+    <div class="consent-actions">
+      <button type="button" class="btn btn-outline btn-sm" data-consent-choice="essential">Essential Only</button>
+      <button type="button" class="btn btn-primary btn-sm" data-consent-choice="all">Accept Optional</button>
+    </div>
+  </aside>
+
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/calculator.js" defer></script>
+</body>
+</html>

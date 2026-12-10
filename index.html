@@ -1,1 +1,579 @@
-hello
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#00105B">
+  <title>Attendance Calculator – Calculate Your Attendance Percentage</title>
+  <meta name="description" content="Free Attendance Calculator to calculate your class attendance percentage, safe classes you can miss, and exact classes needed to reach 75%, 80%, or 85%.">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="Vng87w4pVmoYWGOBugtAO0oCxYnnucc6W1AOpzetC_k" />
+  <meta name="msvalidate.01" content="4E4329B3F4C2D7C63181AA8919E71250" />
+  <link rel="canonical" href="https://attendancescalculator.in/">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="Attendance Calculator">
+  <meta property="og:title" content="Attendance Calculator – Free Class Percentage Calculator">
+  <meta property="og:description" content="Free Attendance Calculator to calculate your class attendance percentage, safe classes you can miss, and exact classes needed to reach 75%, 80%, or 85%.">
+  <meta property="og:url" content="https://attendancescalculator.in/">
+  <meta property="og:image" content="https://attendancescalculator.in/assets/images/og-image.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Attendance Calculator – Free Class Percentage Calculator">
+  <meta name="twitter:description" content="Free Attendance Calculator to calculate your class attendance percentage, safe classes you can miss, and exact classes needed to reach 75%, 80%, or 85%.">
+  <meta name="twitter:image" content="https://attendancescalculator.in/assets/images/og-image.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Attendance Calculator","url":"https://attendancescalculator.in/","logo":"https://attendancescalculator.in/assets/images/logo.svg","email":"contact@attendancescalculator.in"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Attendance Calculator","url":"https://attendancescalculator.in/","description":"Free online Attendance Calculator and student attendance guides for 75%, 80%, 85%, and 90% academic attendance rules."}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Attendance Calculator","url":"https://attendancescalculator.in/","applicationCategory":"EducationalApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Instant attendance percentage calculation","Safe classes you can miss calculator","Consecutive classes needed for 75%, 80%, 85%, and 90% targets","Live circular attendance progress ring","Private browser-side calculation with zero login"],"description":"Free online Attendance Calculator to compute your current attendance percentage, safe upcoming absences, and consecutive classes needed to hit 75%, 80%, 85%, or custom thresholds."}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to Use the Attendance Calculator","description":"Calculate your exact class attendance percentage, safe leave limit, or consecutive recovery classes in four quick steps.","image":"https://attendancescalculator.in/assets/images/illustrations/home-how-to-use.webp","step":[{"@type":"HowToStep","name":"Enter Total Classes Held","text":"Type the total number of classes conducted so far (excluding cancelled sessions or holidays)."},{"@type":"HowToStep","name":"Enter Classes Attended","text":"Enter the exact number of lectures or labs marked present on your student portal."},{"@type":"HowToStep","name":"Select Required Attendance Percentage","text":"Choose 75%, 80%, 85%, or 90%, or enter your institution custom percentage target."},{"@type":"HowToStep","name":"Read Your Percentage & Action Plan","text":"View your live percentage gauge, total classes missed, safe classes you can miss, or exact consecutive classes needed to reach your goal."}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does this Attendance Calculator calculate my attendance percentage?","acceptedAnswer":{"@type":"Answer","text":"The Attendance Calculator divides your Classes Attended by Total Classes Held and multiplies the result by 100. For example, if you attended 48 out of 60 classes, your attendance percentage is (48 ÷ 60) × 100 = 80.00%."}},{"@type":"Question","name":"How do I calculate how many classes I need to reach 75% attendance?","acceptedAnswer":{"@type":"Answer","text":"When your attendance is below 75%, attending future classes increases both your attended count and total classes held. The exact shortcut for a 75% target is Needed = 3 × Total − 4 × Attended. For 40 attended out of 60 held, 3(60) − 4(40) = 20 consecutive classes."}},{"@type":"Question","name":"How many classes can I safely miss while keeping 75% or 80% attendance?","acceptedAnswer":{"@type":"Answer","text":"Use floor(Attended ÷ Target) − Total Held. At a 75% (0.75) requirement with 48 attended out of 60 held, floor(48 ÷ 0.75) − 60 = 4 upcoming classes you can safely skip without dropping below 75%."}},{"@type":"Question","name":"Does Attendance Calculator save my numbers or require an account?","acceptedAnswer":{"@type":"Answer","text":"No. Every calculation on attendancescalculator.in runs privately inside your browser with zero sign-up, zero login, and no personal attendance data stored on any server."}},{"@type":"Question","name":"Should I check attendance subject-wise or only as an overall percentage?","acceptedAnswer":{"@type":"Answer","text":"Check your college handbook. Most engineering, medical, and university programs require 75% or 80% in each individual subject and laboratory course in addition to overall semester attendance. Use our Subject-Wise Attendance Calculator to monitor every course separately."}},{"@type":"Question","name":"Does 74.6% or 74.8% automatically round up to 75% in college?","acceptedAnswer":{"@type":"Answer","text":"Do not rely on automatic rounding. Many automated university ERP portals enforce strict >= 75.00% checks without rounding up. Keeping a 3% to 5% cushion (78%–80%) protects your exam eligibility against unexpected illness or portal entry errors."}},{"@type":"Question","name":"Should cancelled classes or public holidays be included in Total Classes?","acceptedAnswer":{"@type":"Answer","text":"No. Only enter classes that were officially conducted and marked in the attendance register. Cancelled lectures, faculty holidays, and unscheduled sessions should be excluded from Total Classes Held."}},{"@type":"Question","name":"Can I use this Attendance Calculator for 80%, 85%, or custom attendance rules?","acceptedAnswer":{"@type":"Answer","text":"Yes. Select the 75%, 80%, 85%, or 90% preset buttons, or type any custom percentage between 1% and 100% into the Required Attendance (%) field to get instant recovery and safe-leave numbers."}}]}</script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Attendance Calculator Home">
+        <img src="assets/images/favicon.svg" alt="" width="36" height="36" class="brand-mark">
+        <span class="brand-wordmark"><span>Attendance</span> <span class="brand-accent">Calculator</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-link is-active">Home</a>
+
+        <div class="nav-dropdown" data-dropdown>
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true" data-dropdown-toggle>
+            <span>Other Calculators</span>
+            <span class="caret" aria-hidden="true">&#9662;</span>
+          </button>
+          <div class="dropdown-panel" role="menu" data-dropdown-menu>
+            <a href="75-percent-attendance-calculator.html" class="dropdown-item" role="menuitem">75% Attendance Calculator</a>
+          <a href="80-percent-attendance-calculator.html" class="dropdown-item" role="menuitem">80% Attendance Calculator</a>
+          <a href="attendance-bunk-calculator.html" class="dropdown-item" role="menuitem">Attendance Bunk Calculator</a>
+          <a href="classes-needed-calculator.html" class="dropdown-item" role="menuitem">Classes Needed Calculator</a>
+          <a href="attendance-shortage-calculator.html" class="dropdown-item" role="menuitem">Attendance Shortage Calculator</a>
+          <a href="subject-wise-attendance-calculator.html" class="dropdown-item" role="menuitem">Subject-Wise Attendance Calculator</a>
+          <a href="future-attendance-calculator.html" class="dropdown-item" role="menuitem">Future Attendance Calculator</a>
+          <a href="attendance-percentage-converter.html" class="dropdown-item" role="menuitem">Attendance Percentage Converter</a>
+          </div>
+        </div>
+
+        <a href="blog/index.html" class="nav-link">Blog</a>
+        <a href="about-us.html" class="nav-link">About</a>
+        <a href="contact-us.html" class="nav-link">Contact</a>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" data-mobile-toggle>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" data-mobile-drawer hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="index.html" class="mobile-link">Home</a>
+        <p class="mobile-section-label">Other Calculators</p>
+        <a href="75-percent-attendance-calculator.html" class="mobile-sublink">75% Attendance Calculator</a>
+      <a href="80-percent-attendance-calculator.html" class="mobile-sublink">80% Attendance Calculator</a>
+      <a href="attendance-bunk-calculator.html" class="mobile-sublink">Attendance Bunk Calculator</a>
+      <a href="classes-needed-calculator.html" class="mobile-sublink">Classes Needed Calculator</a>
+      <a href="attendance-shortage-calculator.html" class="mobile-sublink">Attendance Shortage Calculator</a>
+      <a href="subject-wise-attendance-calculator.html" class="mobile-sublink">Subject-Wise Attendance Calculator</a>
+      <a href="future-attendance-calculator.html" class="mobile-sublink">Future Attendance Calculator</a>
+      <a href="attendance-percentage-converter.html" class="mobile-sublink">Attendance Percentage Converter</a>
+        <p class="mobile-section-label">Guides &amp; Pages</p>
+        <a href="blog/index.html" class="mobile-link">Blog (20 Guides)</a>
+        <a href="about-us.html" class="mobile-link">About Us</a>
+        <a href="contact-us.html" class="mobile-link">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+
+<section class="hero-simple">
+  <div class="container-calc">
+    <h1 class="hero-simple-title">Attendance Calculator &ndash; Calculate Your Attendance Percentage</h1>
+
+    <div id="calculator" class="simple-calc-grid" data-main-calculator>
+      <!-- Left Card: Simple Inputs -->
+      <form class="calc-panel-card" data-main-form novalidate>
+        <div>
+          <div class="field-group">
+            <label for="main-total">Total Classes</label>
+            <div class="stepper-box">
+              <button type="button" class="stepper-btn" data-step-target="total" data-step-delta="-1" aria-label="Decrease total classes">&minus;</button>
+              <input id="main-total" class="stepper-input" name="total" type="number" inputmode="numeric" min="1" step="1" value="60" placeholder="e.g., 60" required>
+              <button type="button" class="stepper-btn" data-step-target="total" data-step-delta="1" aria-label="Increase total classes">+</button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="main-attended">Classes Attended</label>
+            <div class="stepper-box">
+              <button type="button" class="stepper-btn" data-step-target="attended" data-step-delta="-1" aria-label="Decrease attended classes">&minus;</button>
+              <input id="main-attended" class="stepper-input" name="attended" type="number" inputmode="numeric" min="0" step="1" value="48" placeholder="e.g., 48" required>
+              <button type="button" class="stepper-btn" data-step-target="attended" data-step-delta="1" aria-label="Increase attended classes">+</button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="main-target">Required Attendance (%)</label>
+            <div class="stepper-box">
+              <button type="button" class="stepper-btn" data-step-target="target" data-step-delta="-1" aria-label="Decrease required attendance percentage">&minus;</button>
+              <input id="main-target" class="stepper-input" name="target" type="number" inputmode="decimal" min="1" max="100" step="0.5" value="75" placeholder="75" required>
+              <button type="button" class="stepper-btn" data-step-target="target" data-step-delta="1" aria-label="Increase required attendance percentage">+</button>
+            </div>
+            <div class="quick-target-row" role="group" aria-label="Quick attendance targets">
+              <button type="button" class="quick-btn is-active" data-quick-target="75">75%</button>
+              <button type="button" class="quick-btn" data-quick-target="80">80%</button>
+              <button type="button" class="quick-btn" data-quick-target="85">85%</button>
+              <button type="button" class="quick-btn" data-quick-target="90">90%</button>
+            </div>
+          </div>
+
+          <div class="error-box" data-main-error hidden role="alert"></div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Calculate Attendance</button>
+      </form>
+
+      <!-- Right Card: Live Circular Ring & Summary -->
+      <div class="calc-panel-card">
+        <div data-main-output aria-live="polite" style="display:flex;flex-direction:column;gap:20px;flex:1;justify-content:space-between"></div>
+        <button type="button" class="btn btn-outline btn-block" data-main-reset>Reset Calculator</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container-narrow simple-content-flow">
+  <section>
+    <h2>What Is an Attendance Calculator and Why Students Need One?</h2>
+    <p>
+      An <strong>Attendance Calculator</strong> is a fast academic planning tool that converts your conducted and attended class counts into an exact attendance percentage&mdash;and tells you what to do next. Most universities, engineering colleges, medical institutes, and high schools mandate <strong>75% or 80% minimum attendance</strong> to sit for semester examinations or maintain scholarship eligibility.
+    </p>
+    <img src="assets/images/illustrations/home-how-to-use.webp" alt="Student using the online Attendance Calculator on a laptop with a live percentage ring and semester calendar" width="100%" loading="lazy">
+    <p style="margin-top: 15px;">
+      Working out attendance math by hand often leads to a common trap: students forget that attending future classes increases <em>both</em> Classes Attended and Total Classes Held. Our free online <strong>Attendance Calculator</strong> at <strong>attendancescalculator.in</strong> solves the dynamic equation instantly&mdash;showing your current percentage, total classes missed so far, how many upcoming lectures you can safely skip, or the exact consecutive streak needed to clear an attendance shortage.
+    </p>
+  </section>
+
+  <section class="content-card">
+    <h2>How to Use Our Online Attendance Calculator</h2>
+    <p>Follow these four simple steps to check your exact college or school attendance standing in seconds:</p>
+    <ol style="padding-left:22px;margin:0;display:grid;gap:10px">
+      <li><strong>Enter Total Classes Held:</strong> Type the total number of lectures, tutorials, or lab sessions conducted so far. Exclude cancelled classes and public holidays.</li>
+      <li><strong>Enter Classes Attended:</strong> Type the exact number of sessions marked present on your college ERP or teacher register (use the <code>&minus;</code> and <code>+</code> buttons to test what-if changes quickly).</li>
+      <li><strong>Choose Your Required Percentage:</strong> Tap <strong>75%</strong>, <strong>80%</strong>, <strong>85%</strong>, or <strong>90%</strong>&mdash;or enter any custom institutional requirement between 1% and 100%.</li>
+      <li><strong>Review Your Result &amp; Action Plan:</strong> Check the circular attendance gauge, classes missed so far, how many upcoming classes you can safely miss, or how many consecutive classes you need to attend to recover.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Attendance Percentage Formula &amp; Worked Examples</h2>
+    <p>Every school and university portal calculates your current attendance percentage by dividing attended sessions by total conducted sessions and multiplying by 100:</p>
+    <div class="formula-banner">Attendance % = (Classes Attended &divide; Total Classes Held) &times; 100</div>
+    <img src="assets/images/illustrations/home-formula-guide.webp" alt="Visual breakdown of the Attendance Calculator percentage formula balancing attended classes against total held classes" width="100%" loading="lazy">
+    <div class="content-card" style="margin-bottom:20px; margin-top: 22px;">
+      <h3>Exact Formulas Used by This Attendance Calculator</h3>
+      <ul style="padding-left:22px;margin:0;display:grid;gap:8px">
+        <li><strong>Classes Needed to Reach Target (P):</strong> <code>ceil((P &times; Total &minus; Attended) &divide; (1 &minus; P))</code> &mdash; for a 75% goal (<code>P = 0.75</code>), this simplifies neatly to <strong>3 &times; Total &minus; 4 &times; Attended</strong>.</li>
+        <li><strong>Safe Classes You Can Miss:</strong> <code>floor((Attended &divide; P) &minus; Total)</code> &mdash; flooring guarantees you never dip even 0.01% below your required threshold.</li>
+      </ul>
+    </div>
+    <div class="three-col-grid">
+      <div class="content-card">
+        <p class="eyebrow-warm">Example 1 &middot; Below 75%</p>
+        <h3>40 Attended of 60 Held</h3>
+        <p><strong>(40 &divide; 60) &times; 100 = 66.67%</strong></p>
+        <p style="margin:0">Using <code>3(60) &minus; 4(40) = 20</code>, attending the next <strong>20 consecutive classes</strong> lifts you to 60/80 = 75.00%.</p>
+      </div>
+      <div class="content-card">
+        <p class="eyebrow-warm">Example 2 &middot; Above 75%</p>
+        <h3>45 Attended of 50 Held</h3>
+        <p><strong>(45 &divide; 50) &times; 100 = 90.00%</strong></p>
+        <p style="margin:0">Using <code>floor(45 &divide; 0.75) &minus; 50 = 10</code>, you can safely miss up to <strong>10 upcoming classes</strong> and stay at 75.00%.</p>
+      </div>
+      <div class="content-card">
+        <p class="eyebrow-warm">Example 3 &middot; 80% Mandate</p>
+        <h3>36 Attended of 50 Held</h3>
+        <p><strong>(36 &divide; 50) &times; 100 = 72.00%</strong></p>
+        <p style="margin:0">Using <code>4(50) &minus; 5(36) = 20</code>, attending the next <strong>20 consecutive classes</strong> brings you to 56/70 = 80.00%.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>75%, 80% &amp; 85% Attendance Quick-Lookup Table</h2>
+    <p>Use this semester reference chart to see the exact whole-class minimum required and maximum allowed absences for common total class counts:</p>
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Total</th>
+            <th>Min 75%</th>
+            <th>Miss (75%)</th>
+            <th>Min 80%</th>
+            <th>Miss (80%)</th>
+            <th>Min 85%</th>
+            <th>Miss (85%)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>20</strong></td>
+            <td style="color:var(--indigo);font-weight:700">15</td>
+            <td>5</td>
+            <td style="color:var(--navy);font-weight:700">16</td>
+            <td>4</td>
+            <td style="color:var(--indigo);font-weight:700">17</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td><strong>30</strong></td>
+            <td style="color:var(--indigo);font-weight:700">23</td>
+            <td>7</td>
+            <td style="color:var(--navy);font-weight:700">24</td>
+            <td>6</td>
+            <td style="color:var(--indigo);font-weight:700">26</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td><strong>40</strong></td>
+            <td style="color:var(--indigo);font-weight:700">30</td>
+            <td>10</td>
+            <td style="color:var(--navy);font-weight:700">32</td>
+            <td>8</td>
+            <td style="color:var(--indigo);font-weight:700">34</td>
+            <td>6</td>
+          </tr>
+          <tr>
+            <td><strong>50</strong></td>
+            <td style="color:var(--indigo);font-weight:700">38</td>
+            <td>12</td>
+            <td style="color:var(--navy);font-weight:700">40</td>
+            <td>10</td>
+            <td style="color:var(--indigo);font-weight:700">43</td>
+            <td>7</td>
+          </tr>
+          <tr>
+            <td><strong>60</strong></td>
+            <td style="color:var(--indigo);font-weight:700">45</td>
+            <td>15</td>
+            <td style="color:var(--navy);font-weight:700">48</td>
+            <td>12</td>
+            <td style="color:var(--indigo);font-weight:700">51</td>
+            <td>9</td>
+          </tr>
+          <tr>
+            <td><strong>80</strong></td>
+            <td style="color:var(--indigo);font-weight:700">60</td>
+            <td>20</td>
+            <td style="color:var(--navy);font-weight:700">64</td>
+            <td>16</td>
+            <td style="color:var(--indigo);font-weight:700">68</td>
+            <td>12</td>
+          </tr>
+          <tr>
+            <td><strong>100</strong></td>
+            <td style="color:var(--indigo);font-weight:700">75</td>
+            <td>25</td>
+            <td style="color:var(--navy);font-weight:700">80</td>
+            <td>20</td>
+            <td style="color:var(--indigo);font-weight:700">85</td>
+            <td>15</td>
+          </tr>
+          <tr>
+            <td><strong>120</strong></td>
+            <td style="color:var(--indigo);font-weight:700">90</td>
+            <td>30</td>
+            <td style="color:var(--navy);font-weight:700">96</td>
+            <td>24</td>
+            <td style="color:var(--indigo);font-weight:700">102</td>
+            <td>18</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Who Can Use This Free Attendance Calculator?</h2>
+    <p>Whether you are checking university eligibility, lab sessions, or school board cutoffs, this <strong>Attendance Calculator</strong> adapts to any percentage rule and timetable structure:</p>
+    <div class="two-col-grid">
+      <div class="content-card">
+        <h3>College &amp; University Students</h3>
+        <p style="margin:0;font-size:0.9rem;color:var(--muted)">Track semester-wide 75% attendance mandates across B.Tech, B.Sc, B.Com, BA, MBA, and honours degree programs without manual spreadsheet errors.</p>
+      </div>
+      <div class="content-card">
+        <h3>Medical, Nursing &amp; Lab Courses</h3>
+        <p style="margin:0;font-size:0.9rem;color:var(--muted)">Switch to 80% or 85% presets for clinical postings, anatomy labs, practical workshops, and professional regulatory boards that apply strict cutoffs.</p>
+      </div>
+      <div class="content-card">
+        <h3>High School &amp; Board Exam Students</h3>
+        <p style="margin:0;font-size:0.9rem;color:var(--muted)">Check cumulative term attendance early so Class 10 and Class 12 candidates meet board examination eligibility well before final admit cards are issued.</p>
+      </div>
+      <div class="content-card">
+        <h3>Coaching, Training &amp; Subject Tracking</h3>
+        <p style="margin:0;font-size:0.9rem;color:var(--muted)">Monitor individual lectures, tutorials, and certification batches side by side so one low-attendance subject never jeopardizes an otherwise strong semester.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Other Specialized Attendance Calculators</h2>
+    <p>Choose a dedicated attendance tool for subject-wise tracking, planned absences, or shortage recovery:</p>
+    <div class="two-col-grid">
+      <a href="75-percent-attendance-calculator.html" class="simple-link-card">
+        <div>
+          <h3>75% Attendance Calculator</h3>
+          <p>Analyze the 3:1 attended-to-missed rule for 75% exam eligibility.</p>
+        </div>
+        <span style="color:var(--indigo);font-weight:700">&rarr;</span>
+      </a>
+      <a href="80-percent-attendance-calculator.html" class="simple-link-card">
+        <div>
+          <h3>80% Attendance Calculator</h3>
+          <p>Built for stricter 80% clinical, lab, and honors attendance mandates.</p>
+        </div>
+        <span style="color:var(--indigo);font-weight:700">&rarr;</span>
+      </a>
+      <a href="attendance-bunk-calculator.html" class="simple-link-card">
+        <div>
+          <h3>Attendance Bunk Calculator</h3>
+          <p>Simulate planned absences and see your exact safe skip limit.</p>
+        </div>
+        <span style="color:var(--indigo);font-weight:700">&rarr;</span>
+      </a>
+      <a href="classes-needed-calculator.html" class="simple-link-card">
+        <div>
+          <h3>Classes Needed Calculator</h3>
+          <p>Generate a recovery streak count and weekly calendar estimate.</p>
+        </div>
+        <span style="color:var(--indigo);font-weight:700">&rarr;</span>
+      </a>
+      <a href="attendance-shortage-calculator.html" class="simple-link-card">
+        <div>
+          <h3>Attendance Shortage Calculator</h3>
+          <p>Check if remaining semester classes are enough to clear your shortage.</p>
+        </div>
+        <span style="color:var(--indigo);font-weight:700">&rarr;</span>
+      </a>
+      <a href="subject-wise-attendance-calculator.html" class="simple-link-card">
+        <div>
+          <h3>Subject-Wise Attendance Calculator</h3>
+          <p>Monitor every subject, lab, and overall semester percentage side by side.</p>
+        </div>
+        <span style="color:var(--indigo);font-weight:700">&rarr;</span>
+      </a>
+      <a href="future-attendance-calculator.html" class="simple-link-card">
+        <div>
+          <h3>Future Attendance Calculator</h3>
+          <p>Model what-if attendance scenarios across upcoming weeks.</p>
+        </div>
+        <span style="color:var(--indigo);font-weight:700">&rarr;</span>
+      </a>
+      <a href="attendance-percentage-converter.html" class="simple-link-card">
+        <div>
+          <h3>Attendance Percentage Converter</h3>
+          <p>Convert percentages to exact class counts and ratios instantly.</p>
+        </div>
+        <span style="color:var(--indigo);font-weight:700">&rarr;</span>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-header-row" style="margin-bottom:14px">
+      <div>
+        <h2 style="margin-bottom:4px">Video Guide: How to Use the Calculator</h2>
+        <p class="muted-text" style="margin:0">Watch this quick 25-second walkthrough with captions.</p>
+      </div>
+      <button type="button" class="btn btn-outline btn-sm" data-transcript-toggle aria-expanded="false">Read Transcript</button>
+    </div>
+    <figure class="video-figure">
+      <video controls preload="none" poster="assets/images/video-poster.webp" width="1280" height="720">
+        <source src="assets/videos/attendance-calculator-tutorial.mp4" type="video/mp4">
+        <track kind="captions" src="assets/videos/attendance-calculator-tutorial.vtt" srclang="en" label="English captions" default>
+      </video>
+      <figcaption>Attendance Calculator Video Tutorial (0:25) &mdash; Self-hosted MP4 with English captions.</figcaption>
+    </figure>
+    <div class="transcript-box" data-transcript-panel hidden>
+      <p><strong>0:00&ndash;0:05:</strong> Enter Total Classes Held and Classes Attended from your student portal.</p>
+      <p><strong>0:05&ndash;0:10:</strong> Choose 75%, 80%, 85%, 90%, or enter a custom target percentage.</p>
+      <p><strong>0:10&ndash;0:25:</strong> Read your live circular attendance percentage, safe skips, and consecutive recovery classes.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-header-row" style="margin-bottom:18px">
+      <div>
+        <h2 style="margin-bottom:4px">Helpful Attendance Guides</h2>
+        <p class="muted-text" style="margin:0">In-depth student guides on 75% rules, recovery plans, and exam eligibility.</p>
+      </div>
+      <a href="blog/index.html" style="font-weight:700">View all 20 guides &rarr;</a>
+    </div>
+    <div class="two-col-grid">
+      <article class="simple-guide-card">
+        <div>
+          <p class="guide-kicker">Calculation Fundamentals &middot; 9 min read</p>
+          <h3><a href="blog/how-to-calculate-attendance-percentage-complete-guide-with-examples.html" style="color:var(--navy)">How to Calculate Attendance Percentage: Complete Guide with Examples</a></h3>
+          <p style="font-size:0.88rem;color:var(--muted);margin:6px 0 0">Master the core attendance percentage formula with worked classroom examples, credit-hour weighting tips, and rounding conventions used on campus portals.</p>
+        </div>
+        <a href="blog/how-to-calculate-attendance-percentage-complete-guide-with-examples.html" class="card-link-cta">Read guide &rarr;</a>
+      </article>
+      <article class="simple-guide-card">
+        <div>
+          <p class="guide-kicker">75% Attendance Rules &middot; 9 min read</p>
+          <h3><a href="blog/how-many-classes-can-i-miss-with-75-attendance.html" style="color:var(--navy)">How Many Classes Can I Miss with 75% Attendance?</a></h3>
+          <p style="font-size:0.88rem;color:var(--muted);margin:6px 0 0">Learn how the 25% absence ceiling works at 75% attendance, why current safe skips differ from full-semester skips, and how to preserve an emergency buffer.</p>
+        </div>
+        <a href="blog/how-many-classes-can-i-miss-with-75-attendance.html" class="card-link-cta">Read guide &rarr;</a>
+      </article>
+      <article class="simple-guide-card">
+        <div>
+          <p class="guide-kicker">Attendance Recovery &middot; 9 min read</p>
+          <h3><a href="blog/how-to-increase-attendance-from-60-to-75-step-by-step-guide.html" style="color:var(--navy)">How to Increase Attendance from 60% to 75%: Step-by-Step Guide</a></h3>
+          <p style="font-size:0.88rem;color:var(--muted);margin:6px 0 0">A complete mathematical and practical recovery roadmap for lifting a 60% attendance record back to 75% before semester cutoff dates.</p>
+        </div>
+        <a href="blog/how-to-increase-attendance-from-60-to-75-step-by-step-guide.html" class="card-link-cta">Read guide &rarr;</a>
+      </article>
+      <article class="simple-guide-card">
+        <div>
+          <p class="guide-kicker">Policies &amp; Eligibility &middot; 9 min read</p>
+          <h3><a href="blog/what-happens-if-your-college-attendance-is-below-75.html" style="color:var(--navy)">What Happens If Your College Attendance Is Below 75%?</a></h3>
+          <p style="font-size:0.88rem;color:var(--muted);margin:6px 0 0">An objective look at academic consequences of falling under a 75% threshold—from warning notices to exam eligibility holds—and how to respond constructively.</p>
+        </div>
+        <a href="blog/what-happens-if-your-college-attendance-is-below-75.html" class="card-link-cta">Read guide &rarr;</a>
+      </article>
+      <article class="simple-guide-card">
+        <div>
+          <p class="guide-kicker">75% Attendance Rules &middot; 8 min read</p>
+          <h3><a href="blog/how-many-classes-do-i-need-to-attend-to-reach-75-attendance.html" style="color:var(--navy)">How Many Classes Do I Need to Attend to Reach 75% Attendance?</a></h3>
+          <p style="font-size:0.88rem;color:var(--muted);margin:6px 0 0">Discover the fast mental formula (3 × Total − 4 × Attended) that calculates exact consecutive recovery classes for 75% attendance without errors.</p>
+        </div>
+        <a href="blog/how-many-classes-do-i-need-to-attend-to-reach-75-attendance.html" class="card-link-cta">Read guide &rarr;</a>
+      </article>
+      <article class="simple-guide-card">
+        <div>
+          <p class="guide-kicker">Calculation Fundamentals &middot; 8 min read</p>
+          <h3><a href="blog/difference-between-attendance-percentage-and-attendance-rate.html" style="color:var(--navy)">Difference Between Attendance Percentage and Attendance Rate</a></h3>
+          <p style="font-size:0.88rem;color:var(--muted);margin:6px 0 0">Clarify when academic transcripts use attendance percentage versus institutional attendance rate—and why confusing the two skews group and personal reports.</p>
+        </div>
+        <a href="blog/difference-between-attendance-percentage-and-attendance-rate.html" class="card-link-cta">Read guide &rarr;</a>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Frequently Asked Questions About Attendance Calculator</h2>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>How does this Attendance Calculator calculate my attendance percentage?</summary>
+        <p>The Attendance Calculator divides your Classes Attended by Total Classes Held and multiplies the result by 100. For example, if you attended 48 out of 60 classes, your attendance percentage is (48 ÷ 60) × 100 = 80.00%.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How do I calculate how many classes I need to reach 75% attendance?</summary>
+        <p>When your attendance is below 75%, attending future classes increases both your attended count and total classes held. The exact shortcut for a 75% target is Needed = 3 × Total − 4 × Attended. For 40 attended out of 60 held, 3(60) − 4(40) = 20 consecutive classes.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How many classes can I safely miss while keeping 75% or 80% attendance?</summary>
+        <p>Use floor(Attended ÷ Target) − Total Held. At a 75% (0.75) requirement with 48 attended out of 60 held, floor(48 ÷ 0.75) − 60 = 4 upcoming classes you can safely skip without dropping below 75%.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Does Attendance Calculator save my numbers or require an account?</summary>
+        <p>No. Every calculation on attendancescalculator.in runs privately inside your browser with zero sign-up, zero login, and no personal attendance data stored on any server.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Should I check attendance subject-wise or only as an overall percentage?</summary>
+        <p>Check your college handbook. Most engineering, medical, and university programs require 75% or 80% in each individual subject and laboratory course in addition to overall semester attendance. Use our Subject-Wise Attendance Calculator to monitor every course separately.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Does 74.6% or 74.8% automatically round up to 75% in college?</summary>
+        <p>Do not rely on automatic rounding. Many automated university ERP portals enforce strict &gt;= 75.00% checks without rounding up. Keeping a 3% to 5% cushion (78%–80%) protects your exam eligibility against unexpected illness or portal entry errors.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Should cancelled classes or public holidays be included in Total Classes?</summary>
+        <p>No. Only enter classes that were officially conducted and marked in the attendance register. Cancelled lectures, faculty holidays, and unscheduled sessions should be excluded from Total Classes Held.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I use this Attendance Calculator for 80%, 85%, or custom attendance rules?</summary>
+        <p>Yes. Select the 75%, 80%, 85%, or 90% preset buttons, or type any custom percentage between 1% and 100% into the Required Attendance (%) field to get instant recovery and safe-leave numbers.</p>
+      </details>
+    </div>
+  </section>
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-link" aria-label="Attendance Calculator Home">
+          <img src="assets/images/favicon.svg" alt="" width="34" height="34" class="brand-mark">
+          <span class="brand-wordmark"><span>Attendance</span> <span class="brand-accent">Calculator</span></span>
+        </a>
+        <p class="footer-tagline">
+          Calculate your class attendance percentage instantly at attendancescalculator.in. Free student calculators and guides with zero login required.
+        </p>
+        <p class="footer-contact">Contact: <a href="mailto:contact@attendancescalculator.in">contact@attendancescalculator.in</a></p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Attendance Calculators</h2>
+        <ul class="footer-list">
+          <li><a href="75-percent-attendance-calculator.html">75% Attendance Calculator</a></li>
+          <li><a href="80-percent-attendance-calculator.html">80% Attendance Calculator</a></li>
+          <li><a href="attendance-bunk-calculator.html">Attendance Bunk Calculator</a></li>
+          <li><a href="classes-needed-calculator.html">Classes Needed Calculator</a></li>
+          <li><a href="attendance-shortage-calculator.html">Attendance Shortage Calculator</a></li>
+          <li><a href="subject-wise-attendance-calculator.html">Subject-Wise Attendance Calculator</a></li>
+          <li><a href="future-attendance-calculator.html">Future Attendance Calculator</a></li>
+          <li><a href="attendance-percentage-converter.html">Attendance Percentage Converter</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Guides &amp; Policies</h2>
+        <ul class="footer-list">
+          <li><a href="blog/index.html" style="color:#FCF9EC;font-weight:700">All 20 Student Guides</a></li>
+          <li><a href="about-us.html">About Us</a></li>
+          <li><a href="contact-us.html">Contact Us</a></li>
+          <li><a href="editorial-policy.html">Editorial Policy</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Attendance Calculator (attendancescalculator.in). All rights reserved.</p>
+        <p><a href="sitemap.xml" style="color:#FCF9EC">Sitemap</a> &middot; <a href="privacy-policy.html" style="color:#FCF9EC">Privacy &amp; Consent</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="consent-bar" data-consent-bar hidden role="region" aria-label="Privacy and cookie preferences">
+    <p>
+      <strong>Privacy &amp; Cookie Preferences:</strong> All attendance calculations run locally in your browser. Essential storage saves your choice; optional cookies may support privacy-respecting analytics or advertising. Read our <a href="privacy-policy.html">Privacy Policy</a>.
+    </p>
+    <div class="consent-actions">
+      <button type="button" class="btn btn-outline btn-sm" data-consent-choice="essential">Essential Only</button>
+      <button type="button" class="btn btn-primary btn-sm" data-consent-choice="all">Accept Optional</button>
+    </div>
+  </aside>
+
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/calculator.js" defer></script>
+</body>
+</html>

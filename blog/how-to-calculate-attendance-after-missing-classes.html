@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#00105B">
+  <title>How to Calculate Attendance After Missing Classes: Exact Impact Formula | Attendance Calculator</title>
+  <meta name="description" content="Learn how to calculate your updated attendance percentage after missing one or more classes, why percentage drops vary by semester timing, and how to plan recovery.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://attendancescalculator.in/blog/how-to-calculate-attendance-after-missing-classes.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="Attendance Calculator">
+  <meta property="og:title" content="How to Calculate Attendance After Missing Classes: Exact Impact Formula | Attendance Calculator">
+  <meta property="og:description" content="Learn how to calculate your updated attendance percentage after missing one or more classes, why percentage drops vary by semester timing, and how to plan recovery.">
+  <meta property="og:url" content="https://attendancescalculator.in/blog/how-to-calculate-attendance-after-missing-classes.html">
+  <meta property="og:image" content="https://attendancescalculator.in/assets/images/blog/calculate-attendance-after-missing-classes.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Calculate Attendance After Missing Classes: Exact Impact Formula | Attendance Calculator">
+  <meta name="twitter:description" content="Learn how to calculate your updated attendance percentage after missing one or more classes, why percentage drops vary by semester timing, and how to plan recovery.">
+  <meta name="twitter:image" content="https://attendancescalculator.in/assets/images/blog/calculate-attendance-after-missing-classes.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Calculate Attendance After Missing Classes","description":"Learn how to calculate your updated attendance percentage after missing one or more classes, why percentage drops vary by semester timing, and how to plan recovery.","image":"https://attendancescalculator.in/assets/images/blog/calculate-attendance-after-missing-classes.webp","datePublished":"2026-10-22","dateModified":"2026-11-27","author":{"@type":"Person","name":"Dr. Kavita Menon"},"publisher":{"@type":"Organization","name":"Attendance Calculator","logo":{"@type":"ImageObject","url":"https://attendancescalculator.in/assets/images/logo.svg"}},"mainEntityOfPage":"https://attendancescalculator.in/blog/how-to-calculate-attendance-after-missing-classes.html"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does missing 1 class reduce my attendance percentage?","acceptedAnswer":{"@type":"Answer","text":"It depends on your current total held and current percentage. The exact drop equals Current% − (Attended / (Total + 1)) × 100. For example, at 80% after 20 classes (16/20), missing 1 class drops you to 16/21 = 76.19% (−3.81%). After 80 classes (64/80), missing 1 class drops you to 64/81 = 79.01% (−0.99%)."}},{"@type":"Question","name":"Does missing a class reduce my \"Classes Attended\" count?","acceptedAnswer":{"@type":"Answer","text":"No. Classes Attended never goes down. Missing a class only increases Total Classes Held (the denominator) by 1."}},{"@type":"Question","name":"Can I calculate how my attendance will look if I attend 15 of the next 18 classes?","acceptedAnswer":{"@type":"Answer","text":"Yes—enter your current counts alongside Upcoming Total = 18 and Plan to Attend = 15 in our Future Attendance Calculator."}},{"@type":"Question","name":"If I attend 10 classes after missing 3 classes, does my percentage always return to where it started?","acceptedAnswer":{"@type":"Answer","text":"Not necessarily—it depends on your starting percentage! If you started at 90%, missing 3 classes requires 27 attended classes (9:1 ratio) to climb all the way back to 90%, even though you may remain well above a 75% requirement the entire time."}},{"@type":"Question","name":"What if I missed 5 classes in a row while already below 75%?","acceptedAnswer":{"@type":"Answer","text":"Add those 5 classes to Total Classes Held, keep Classes Attended unchanged, and enter the updated numbers plus your Remaining Scheduled Classes into our Attendance Shortage Calculator to verify your exact recovery plan."}}]}</script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-link" aria-label="Attendance Calculator Home">
+        <img src="../assets/images/favicon.svg" alt="" width="36" height="36" class="brand-mark">
+        <span class="brand-wordmark"><span>Attendance</span> <span class="brand-accent">Calculator</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="../index.html" class="nav-link">Home</a>
+
+        <div class="nav-dropdown" data-dropdown>
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true" data-dropdown-toggle>
+            <span>Other Calculators</span>
+            <span class="caret" aria-hidden="true">&#9662;</span>
+          </button>
+          <div class="dropdown-panel" role="menu" data-dropdown-menu>
+            <a href="../75-percent-attendance-calculator.html" class="dropdown-item" role="menuitem">75% Attendance Calculator</a>
+          <a href="../80-percent-attendance-calculator.html" class="dropdown-item" role="menuitem">80% Attendance Calculator</a>
+          <a href="../attendance-bunk-calculator.html" class="dropdown-item" role="menuitem">Attendance Bunk Calculator</a>
+          <a href="../classes-needed-calculator.html" class="dropdown-item" role="menuitem">Classes Needed Calculator</a>
+          <a href="../attendance-shortage-calculator.html" class="dropdown-item" role="menuitem">Attendance Shortage Calculator</a>
+          <a href="../subject-wise-attendance-calculator.html" class="dropdown-item" role="menuitem">Subject-Wise Attendance Calculator</a>
+          <a href="../future-attendance-calculator.html" class="dropdown-item" role="menuitem">Future Attendance Calculator</a>
+          <a href="../attendance-percentage-converter.html" class="dropdown-item" role="menuitem">Attendance Percentage Converter</a>
+          </div>
+        </div>
+
+        <a href="index.html" class="nav-link is-active">Blog</a>
+        <a href="../about-us.html" class="nav-link">About</a>
+        <a href="../contact-us.html" class="nav-link">Contact</a>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" data-mobile-toggle>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" data-mobile-drawer hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="../index.html" class="mobile-link">Home</a>
+        <p class="mobile-section-label">Other Calculators</p>
+        <a href="../75-percent-attendance-calculator.html" class="mobile-sublink">75% Attendance Calculator</a>
+      <a href="../80-percent-attendance-calculator.html" class="mobile-sublink">80% Attendance Calculator</a>
+      <a href="../attendance-bunk-calculator.html" class="mobile-sublink">Attendance Bunk Calculator</a>
+      <a href="../classes-needed-calculator.html" class="mobile-sublink">Classes Needed Calculator</a>
+      <a href="../attendance-shortage-calculator.html" class="mobile-sublink">Attendance Shortage Calculator</a>
+      <a href="../subject-wise-attendance-calculator.html" class="mobile-sublink">Subject-Wise Attendance Calculator</a>
+      <a href="../future-attendance-calculator.html" class="mobile-sublink">Future Attendance Calculator</a>
+      <a href="../attendance-percentage-converter.html" class="mobile-sublink">Attendance Percentage Converter</a>
+        <p class="mobile-section-label">Guides &amp; Pages</p>
+        <a href="index.html" class="mobile-link">Blog (20 Guides)</a>
+        <a href="../about-us.html" class="mobile-link">About Us</a>
+        <a href="../contact-us.html" class="mobile-link">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+
+<div class="container page-pad narrow-container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="index.html">Guides</a></li>
+    <li aria-current="page">How to Calculate Attendance After Missing Classes</li>
+  </ol>
+</nav>
+
+  <article class="article-prose">
+    <header class="article-header">
+      <p class="post-meta">
+        <span class="post-meta-cat">Calculation Fundamentals</span> &middot; 9 min read &middot; Published 2026-10-22 &middot; Updated 2026-11-27
+      </p>
+      <h1>How to Calculate Attendance After Missing Classes</h1>
+      <p class="muted-text">Written by <strong>Dr. Kavita Menon</strong> (Academic Quantitative Editor)</p>
+    </header>
+
+    <figure class="article-figure">
+      <img src="../assets/images/blog/calculate-attendance-after-missing-classes.webp" alt="Editorial trend line illustration displaying attendance drop after missed sessions followed by steady upward recovery" width="1200" height="675">
+      <figcaption>Every missed class holds your attended count flat while expanding the denominator—causing sharper drops early in the term than late in the term.</figcaption>
+    </figure>
+
+    <nav class="toc-box" aria-label="Table of contents">
+      <h2>In This Guide</h2>
+      <ol>
+        <li><a href="#exact-post-absence-formula">The Exact Formula for Attendance After Missing Classes</a></li>
+        <li><a href="#why-same-absence-hurts-differently-by-timing">Why Missing 3 Classes Drops Attendance by 18% Early vs. 2.5% Late</a></li>
+        <li><a href="#surprising-constant-recovery-insight">The Hidden Insight in the Last Column: Constant Recovery Effort</a></li>
+        <li><a href="#handling-mixed-partial-absence-weeks">Calculating Attendance After a Mixed Week (Attended Some, Missed Some)</a></li>
+        <li><a href="#what-to-do-immediately-after-returning">Your Return-to-Campus Checklist After Any Multi-Day Absence</a></li>
+        <li><a href="#worked-multi-absence-scenarios-comparison">Comparing 1-Day, 3-Day, and 1-Week Absence Impacts Across a Term</a></li>
+        <li><a href="#double-checking-absence-math-summary">Quick Verification Formula Before You Trust Any Mental Estimate</a></li>
+        <li><a href="#key-takeaways">Key Takeaways</a></li>
+        <li><a href="#article-faqs">Frequently Asked Questions</a></li>
+      </ol>
+    </nav>
+
+    <p>After missing a few lectures due to illness, transit delays, or family travel, almost every student pulls out a phone to calculate the damage before checking the official portal. Yet a surprisingly common mistake happens right here: students sometimes subtract the missed classes from their previous attended count instead of adding them to Total Classes Held!</p>
+    <p>Understanding precisely how absences alter your fraction—and why missing three classes in Week 3 causes a vastly larger percentage swing than missing three classes in Week 13—makes attendance math crystal clear. This guide walks through the exact post-absence formula, illustrates how drop size shrinks as total classes grow, and shows how to project mixed upcoming weeks accurately.</p>
+
+    <section id="exact-post-absence-formula" class="article-section">
+      <h2>The Exact Formula for Attendance After Missing Classes</h2>
+      <div class="formula-banner">New Attendance % = (Previous Attended / (Previous Total + Newly Missed Classes)) × 100</div>
+      <p>When you miss M new classes, your past attended sessions do not disappear! Your numerator (Classes Attended) remains completely unchanged. What changes is your denominator (Total Classes Held), which grows by M because those classes were conducted while you were absent.</p>
+      <p>For example, suppose your portal showed 32 attended out of 40 held (80.00%) on Friday. Over Monday and Tuesday, you catch a flu and miss 4 lectures. Your attended count stays 32, while total classes held rises from 40 to 44. Dividing 32 by 44 gives 0.7273, or 72.73%—a drop of 7.27 percentage points.</p>
+      <p>By contrast, if you accidentally subtracted 4 from 32 (calculating 28 ÷ 40 = 70.00%), you would both understate your true current standing AND miscalculate how many classes remain in your semester. Always add newly missed classes strictly to the denominator.</p>
+      
+      
+      
+    </section>
+    <section id="why-same-absence-hurts-differently-by-timing" class="article-section">
+      <h2>Why Missing 3 Classes Drops Attendance by 18% Early vs. 2.5% Late</h2>
+      
+      <p>One of the most eye-opening properties of fraction math is denominator inertia. Early in the semester, when Total Classes Held is small, every single absence causes a dramatic percentage drop. Late in the semester, when 80 or 100 classes are already on the books, each individual absence shifts your percentage far more slowly.</p>
+      <p>Look at the table below, where every row starts at exactly 80.00% attendance and then misses 3 consecutive classes. Even though the starting percentage and number of missed classes are identical in every row, the resulting drop ranges from more than 18 percentage points down to under 2.4 percentage points!</p>
+      
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead><tr><th>Semester Stage</th><th>Starting Record (80%)</th><th>After Missing 3 Classes</th><th>New Percentage</th><th>Percentage Point Drop</th><th>Classes Needed to Regain 80%</th></tr></thead>
+          <tbody><tr><td>Week 2 (Early)</td><td>8 / 10</td><td>8 / 13</td><td>61.54%</td><td>−18.46 pts</td><td>12 classes</td></tr><tr><td>Week 4</td><td>16 / 20</td><td>16 / 23</td><td>69.57%</td><td>−10.43 pts</td><td>12 classes</td></tr><tr><td>Week 6</td><td>24 / 30</td><td>24 / 33</td><td>72.73%</td><td>−7.27 pts</td><td>12 classes</td></tr><tr><td>Week 8 (Midterm)</td><td>32 / 40</td><td>32 / 43</td><td>74.42%</td><td>−5.58 pts</td><td>12 classes</td></tr><tr><td>Week 10</td><td>48 / 60</td><td>48 / 63</td><td>76.19%</td><td>−3.81 pts</td><td>12 classes</td></tr><tr><td>Week 13 (Late)</td><td>80 / 100</td><td>80 / 103</td><td>77.67%</td><td>−2.33 pts</td><td>12 classes</td></tr></tbody>
+        </table>
+      </div>
+      
+    </section>
+    <section id="surprising-constant-recovery-insight" class="article-section">
+      <h2>The Hidden Insight in the Last Column: Constant Recovery Effort</h2>
+      
+      <p>Pause and stare at the rightmost column of that table! Even though missing 3 classes at Week 2 dropped attendance by 18.46 points while missing 3 classes at Week 13 dropped it by only 2.33 points, BOTH scenarios require the EXACT SAME 12 consecutive classes to climb back to 80.00%!</p>
+      <p>Why? Because under an 80% rule (4:1 ratio), every missed class costs exactly 4 recovery classes regardless of when it happens (3 missed × 4 = 12). The real danger late in the semester is not that the math gets worse per absence—it is that fewer calendar weeks remain on the timetable to fit those 12 recovery classes before exams begin!</p>
+      <p>That insight explains why early-semester percentage drops look scarier than they really are (you have months left to attend 12 classes), while late-semester dips look small on paper (77.67% looks close to 80%) yet can be fatal if only 8 classes remain in the term.</p>
+      
+      
+      
+    </section>
+    <section id="handling-mixed-partial-absence-weeks" class="article-section">
+      <h2>Calculating Attendance After a Mixed Week (Attended Some, Missed Some)</h2>
+      
+      <p>Often you do not miss an entire week cleanly—perhaps you attended Monday and Wednesday lectures (3 classes) and missed Tuesday and Thursday due to an appointment (4 classes). To calculate your updated attendance, add the attended sessions (+3) to your previous numerator AND add total conducted sessions (3 + 4 = +7) to your previous denominator.</p>
+      <p>Suppose you began the week at 26/32 (81.25%). Adding +3 to the numerator gives 29, and adding +7 to the denominator gives 39. Your updated standing is 29 ÷ 39 = 74.36%. To model any combination of upcoming attended and missed sessions effortlessly, enter your plan directly into our Future Attendance Calculator.</p>
+      
+      
+      
+    </section>
+    <section id="what-to-do-immediately-after-returning" class="article-section">
+      <h2>Your Return-to-Campus Checklist After Any Multi-Day Absence</h2>
+      
+      <p>Returning after missed classes feels much lighter when you replace vague worry with three quick checks:</p>
+      <ul><li>Recalculate every affected subject separately—especially single-session weekly labs that may have fallen during your absence.</li><li>Check whether any missed dates qualify for documented medical or official university duty review and submit paperwork before departmental deadlines expire.</li><li>Plug your new counts and remaining semester classes into our Attendance Shortage Calculator so you know your exact recovery runway.</li></ul>
+      
+      
+    </section>
+    <section id="worked-multi-absence-scenarios-comparison" class="article-section">
+      <h2>Comparing 1-Day, 3-Day, and 1-Week Absence Impacts Across a Term</h2>
+      
+      <p>Students returning from an unexpected fever or family emergency want to see immediately how badly a block of missed sessions shifted their standing—and how fast steady attendance restores it. Consider a standard 4-class-per-week lecture course where you begin Week 8 with 24 attended out of 28 held (85.71%) under a 75% policy.</p>
+      <p>If you miss 1 class (quarter-week), your standing moves to 24 ÷ 29 = 82.76% (−2.95 points; still 3 safe skips remaining). If you miss 4 classes (one full week), your standing moves to 24 ÷ 32 = 75.00% (−10.71 points; zero margin left). If you miss 6 classes (one and a half weeks), your standing moves to 24 ÷ 34 = 70.59% (−15.12 points; now requiring 3(34) − 4(24) = 6 consecutive classes to climb back to 75.00%).</p>
+      <p>Notice how straightforward recovery remains once you calculate exact numbers rather than worrying in the dark: even a full week-and-a-half illness in this example requires just 6 straight classes—one and a half weeks of normal attendance—to clear 75.00% again.</p>
+      
+      
+      <h3>When Portal Updates Lag Behind Your Actual Absences</h3>
+      <p>Many college portals take three to seven days to reflect absences taken during the current week. Never rely on an un-updated portal screenshot to decide whether you can skip another class! Always add any recent unposted absences manually into the denominator (Total Held) before calculating your true live standing.</p>
+      <h3>Catching Up Academically After Missed Classes</h3>
+      <p>Beyond repairing your attendance percentage, closing the conceptual gap quickly keeps missed classes from snow-balling into exam stress. Within 48 hours of returning to campus, borrow clean notes from a reliable peer, review the lecture slides posted on your LMS, and spend ten minutes during instructor office hours clarifying any derivation or lab step you missed.</p>
+    </section>
+    <section id="double-checking-absence-math-summary" class="article-section">
+      <h2>Quick Verification Formula Before You Trust Any Mental Estimate</h2>
+      
+      <p>Whenever you return from missed classes, run one fast sanity check: your new percentage MUST be strictly lower than your old percentage, and your numerator MUST equal your old attended count (unchanged). If you ever see your attended count drop or your percentage drop more sharply than expected late in a 90-class semester, recheck whether you accidentally entered missed classes into the wrong box or missed a double-hour lab weight.</p>
+      
+      
+      
+    </section>
+
+    <section id="key-takeaways" class="article-section content-card" style="background:var(--cream)">
+      <h2>Key Takeaways</h2>
+      <ul>
+        <li>Always add newly missed classes to the denominator (Total Held) while keeping Classes Attended unchanged.</li>
+        <li>Early absences cause huge visual percentage drops; late absences cause small visual drops—but both cost the exact same number of recovery classes.</li>
+        <li>Late-semester absences are riskier strictly because fewer scheduled sessions remain before exams.</li>
+        <li>For mixed weeks where you attended some classes and missed others, use the Future Attendance Calculator to project accurately.</li>
+      </ul>
+    </section>
+
+    <section id="article-faqs" class="article-section">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How much does missing 1 class reduce my attendance percentage?</summary>
+          <p>It depends on your current total held and current percentage. The exact drop equals Current% − (Attended / (Total + 1)) × 100. For example, at 80% after 20 classes (16/20), missing 1 class drops you to 16/21 = 76.19% (−3.81%). After 80 classes (64/80), missing 1 class drops you to 64/81 = 79.01% (−0.99%).</p>
+        </details>
+        <details class="faq-item">
+          <summary>Does missing a class reduce my &quot;Classes Attended&quot; count?</summary>
+          <p>No. Classes Attended never goes down. Missing a class only increases Total Classes Held (the denominator) by 1.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I calculate how my attendance will look if I attend 15 of the next 18 classes?</summary>
+          <p>Yes—enter your current counts alongside Upcoming Total = 18 and Plan to Attend = 15 in our Future Attendance Calculator.</p>
+        </details>
+        <details class="faq-item">
+          <summary>If I attend 10 classes after missing 3 classes, does my percentage always return to where it started?</summary>
+          <p>Not necessarily—it depends on your starting percentage! If you started at 90%, missing 3 classes requires 27 attended classes (9:1 ratio) to climb all the way back to 90%, even though you may remain well above a 75% requirement the entire time.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What if I missed 5 classes in a row while already below 75%?</summary>
+          <p>Add those 5 classes to Total Classes Held, keep Classes Attended unchanged, and enter the updated numbers plus your Remaining Scheduled Classes into our Attendance Shortage Calculator to verify your exact recovery plan.</p>
+        </details>
+      </div>
+    </section>
+
+    <aside class="author-review-box">
+      <p style="margin:0"><strong>Editorial Review &amp; Mathematical Accuracy:</strong> Written by Dr. Kavita Menon (Academic Quantitative Editor) and fact-checked under our <a href="../editorial-policy.html">Editorial Policy</a>. Attendance rules differ by university—always confirm final cutoffs in your official handbook.</p>
+    </aside>
+
+    <section class="content-card" style="margin-top:24px">
+      <h2>Recommended Student Attendance Tools</h2>
+      <div class="inline-links-row">
+        <a href="../index.html#calculator" class="btn btn-primary btn-sm">Main Attendance Calculator</a>
+        <a href="../future-attendance-calculator.html" class="btn btn-outline btn-sm">Future Attendance Calculator</a>
+        <a href="../attendance-bunk-calculator.html" class="btn btn-outline btn-sm">Attendance Bunk Calculator</a>
+      </div>
+    </section>
+  </article>
+
+  <section style="margin-top:40px">
+    <h2>Related Attendance Guides</h2>
+    <div class="card-grid card-grid-3">
+      <article class="post-card">
+        <a href="how-many-classes-can-i-miss-with-75-attendance.html" class="post-card-img-link">
+          <img src="../assets/images/blog/classes-can-miss-75-attendance.webp" alt="Editorial calendar grid illustration showing 75 percent attended blocks and 25 percent safe leave allowance" width="1200" height="675" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <p class="post-meta"><span class="post-meta-cat">75% Attendance Rules</span> &middot; 9 min read</p>
+          <h3><a href="how-many-classes-can-i-miss-with-75-attendance.html">How Many Classes Can I Miss with 75% Attendance?</a></h3>
+          <a href="how-many-classes-can-i-miss-with-75-attendance.html" class="card-link-cta">Read guide &rarr;</a>
+        </div>
+      </article>
+      <article class="post-card">
+        <a href="how-many-classes-can-you-bunk-with-80-attendance.html" class="post-card-img-link">
+          <img src="../assets/images/blog/classes-can-bunk-80-attendance.webp" alt="Editorial 20-block attendance grid illustration visualizing 80 percent required attendance and 20 percent maximum skip limit" width="1200" height="675" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <p class="post-meta"><span class="post-meta-cat">80% Attendance Rules</span> &middot; 9 min read</p>
+          <h3><a href="how-many-classes-can-you-bunk-with-80-attendance.html">How Many Classes Can You Bunk with 80% Attendance?</a></h3>
+          <a href="how-many-classes-can-you-bunk-with-80-attendance.html" class="card-link-cta">Read guide &rarr;</a>
+        </div>
+      </article>
+      <article class="post-card">
+        <a href="attendance-shortage-meaning-calculation-and-solutions.html" class="post-card-img-link">
+          <img src="../assets/images/blog/attendance-shortage-explained.webp" alt="Editorial threshold diagram highlighting an attendance shortage deficit below the minimum eligibility line" width="1200" height="675" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <p class="post-meta"><span class="post-meta-cat">Attendance Recovery</span> &middot; 10 min read</p>
+          <h3><a href="attendance-shortage-meaning-calculation-and-solutions.html">Attendance Shortage: Meaning, Calculation and Solutions</a></h3>
+          <a href="attendance-shortage-meaning-calculation-and-solutions.html" class="card-link-cta">Read guide &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="brand-link" aria-label="Attendance Calculator Home">
+          <img src="../assets/images/favicon.svg" alt="" width="34" height="34" class="brand-mark">
+          <span class="brand-wordmark"><span>Attendance</span> <span class="brand-accent">Calculator</span></span>
+        </a>
+        <p class="footer-tagline">
+          Calculate your class attendance percentage instantly at attendancescalculator.in. Free student calculators and guides with zero login required.
+        </p>
+        <p class="footer-contact">Contact: <a href="mailto:contact@attendancescalculator.in">contact@attendancescalculator.in</a></p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Attendance Calculators</h2>
+        <ul class="footer-list">
+          <li><a href="../75-percent-attendance-calculator.html">75% Attendance Calculator</a></li>
+          <li><a href="../80-percent-attendance-calculator.html">80% Attendance Calculator</a></li>
+          <li><a href="../attendance-bunk-calculator.html">Attendance Bunk Calculator</a></li>
+          <li><a href="../classes-needed-calculator.html">Classes Needed Calculator</a></li>
+          <li><a href="../attendance-shortage-calculator.html">Attendance Shortage Calculator</a></li>
+          <li><a href="../subject-wise-attendance-calculator.html">Subject-Wise Attendance Calculator</a></li>
+          <li><a href="../future-attendance-calculator.html">Future Attendance Calculator</a></li>
+          <li><a href="../attendance-percentage-converter.html">Attendance Percentage Converter</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Guides &amp; Policies</h2>
+        <ul class="footer-list">
+          <li><a href="index.html" style="color:#FCF9EC;font-weight:700">All 20 Student Guides</a></li>
+          <li><a href="../about-us.html">About Us</a></li>
+          <li><a href="../contact-us.html">Contact Us</a></li>
+          <li><a href="../editorial-policy.html">Editorial Policy</a></li>
+          <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="../terms-and-conditions.html">Terms &amp; Conditions</a></li>
+          <li><a href="../disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Attendance Calculator (attendancescalculator.in). All rights reserved.</p>
+        <p><a href="../sitemap.xml" style="color:#FCF9EC">Sitemap</a> &middot; <a href="../privacy-policy.html" style="color:#FCF9EC">Privacy &amp; Consent</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="consent-bar" data-consent-bar hidden role="region" aria-label="Privacy and cookie preferences">
+    <p>
+      <strong>Privacy &amp; Cookie Preferences:</strong> All attendance calculations run locally in your browser. Essential storage saves your choice; optional cookies may support privacy-respecting analytics or advertising. Read our <a href="../privacy-policy.html">Privacy Policy</a>.
+    </p>
+    <div class="consent-actions">
+      <button type="button" class="btn btn-outline btn-sm" data-consent-choice="essential">Essential Only</button>
+      <button type="button" class="btn btn-primary btn-sm" data-consent-choice="all">Accept Optional</button>
+    </div>
+  </aside>
+
+  <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/calculator.js" defer></script>
+</body>
+</html>

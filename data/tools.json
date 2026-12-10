@@ -1,0 +1,497 @@
+[
+  {
+    "slug": "75-percent-attendance-calculator",
+    "name": "75% Attendance Calculator",
+    "shortName": "75% Calculator",
+    "seoTitle": "75% Attendance Calculator – Check Exam Eligibility & Recovery | Attendance Calculator",
+    "metaDescription": "Check whether your attendance meets the 75% requirement, see how many classes you must attend in a row, or calculate your safe leave margin under the 3:1 rule.",
+    "h1": "75% Attendance Calculator",
+    "intro": "Many undergraduate colleges, engineering departments, and university faculties set 75% as the baseline threshold for semester exam eligibility. This dedicated tool locks the target at 75% and reveals the exact 3-to-1 ratio mechanics behind recovering from a shortage or protecting your margin.",
+    "tagline": "Analyze the 3:1 attended-to-missed rule for 75% exam eligibility.",
+    "formulaTitle": "The 75% Threshold & 3:1 Ratio Formula",
+    "formulaEquation": "Needed = ceil((0.75 × Total − Attended) / 0.25) = ceil(3 × Total − 4 × Attended)",
+    "formulaExplanation": "Because 75% equals three-quarters (3/4), every single missed class requires three additional attended classes just to maintain a 75% average. Mathematically, simplifying (0.75 × T − A) / (1 − 0.75) yields 3T − 4A, making 75% recovery easy to verify by hand.",
+    "howItWorks": [
+      "Enter the exact number of classes held so far in the semester for your course or combined timetable.",
+      "Enter how many of those sessions you have officially been marked present for.",
+      "Click Calculate 75% Standing to view your current percentage, exact class deficit or surplus, and a step-by-step milestone projection.",
+      "Review the recovery table to see how attending consecutive sessions lifts your percentage back to 75.00%."
+    ],
+    "examples": [
+      {
+        "scenario": "Mid-semester deficit in a core lecture course",
+        "inputs": "Total Held = 40, Attended = 27, Target = 75%",
+        "outcome": "67.50% current — 12 consecutive classes needed",
+        "explanation": "Using 3(40) − 4(27) = 120 − 108 = 12. Attending the next 12 classes brings your record to 39 out of 52, which equals exactly 75.00%."
+      },
+      {
+        "scenario": "Strong early start with a safe leave buffer",
+        "inputs": "Total Held = 36, Attended = 32, Target = 75%",
+        "outcome": "88.89% current — Up to 6 future classes can be missed",
+        "explanation": "Dividing 32 by 0.75 gives 42.67, floored to 42 total classes. Subtracting 36 leaves 6 safe absences (32 / 42 = 76.19%)."
+      }
+    ],
+    "commonMistakes": [
+      "Assuming missing one class can be offset by attending one extra class—at 75%, one absence requires three attended classes to neutralize.",
+      "Forgetting that tutorials, laboratory sessions, and theory lectures may be evaluated separately at 75% each.",
+      "Rounding 74.6% up to 75% without verifying whether your university portal truncates or rounds attendance figures."
+    ],
+    "faqs": [
+      {
+        "question": "If my attendance is 74.5%, does it count as 75%?",
+        "answer": "That depends strictly on institutional policy. Many automated university ERP portals enforce strict >= 75.00% cutoffs without rounding, so always aim for at least 75.5% to stay safely eligible."
+      },
+      {
+        "question": "Why does missing 1 class hurt more early in the semester?",
+        "answer": "When total classes held is small (for example, 8 classes), each session carries 12.5% weight. Later in the semester (after 60 classes), a single session shifts your percentage by less than 1.7%."
+      },
+      {
+        "question": "How many classes can I miss out of 80 total classes for 75%?",
+        "answer": "Out of 80 total classes, 75% requires attending at least 60 sessions, leaving a maximum of 20 absences across the entire term."
+      }
+    ],
+    "relatedTools": [
+      "attendance-bunk-calculator",
+      "classes-needed-calculator",
+      "attendance-shortage-calculator"
+    ],
+    "relatedPostSlugs": [
+      "how-many-classes-can-i-miss-with-75-attendance",
+      "how-many-classes-do-i-need-to-attend-to-reach-75-attendance",
+      "what-happens-if-your-college-attendance-is-below-75"
+    ]
+  },
+  {
+    "slug": "80-percent-attendance-calculator",
+    "name": "80% Attendance Calculator",
+    "shortName": "80% Calculator",
+    "seoTitle": "80% Attendance Calculator – 4:1 Rule & Margin Planner | Attendance Calculator",
+    "metaDescription": "Calculate your 80% attendance requirement for nursing, medical, laboratory, and honors programs. Find exact classes needed or safe leave allowance under the 4:1 rule.",
+    "h1": "80% Attendance Calculator",
+    "intro": "Professional degrees such as medicine, nursing, pharmacy, law, clinical labs, and scholarship-funded honors tracks frequently enforce an 80% minimum attendance threshold. This calculator applies the exact 4-to-1 ratio so you can track tight margins without miscalculating recovery time.",
+    "tagline": "Built for stricter 80% clinical, lab, and honors attendance mandates.",
+    "formulaTitle": "The 80% Threshold & 4:1 Ratio Formula",
+    "formulaEquation": "Needed = ceil((0.80 × Total − Attended) / 0.20) = ceil(4 × Total − 5 × Attended)",
+    "formulaExplanation": "Because 80% is four-fifths (4/5), every single absence requires four attended classes to restore balance. Even a short three-day illness can create a 12-class recovery climb, making proactive weekly tracking essential.",
+    "howItWorks": [
+      "Input total sessions conducted in your course, clinical rotation, or lab module.",
+      "Input the exact number of sessions you attended and signed in for.",
+      "Click Calculate 80% Standing to inspect your exact percentage, 4:1 recovery count, or safe leave buffer.",
+      "Use the generated milestone table to plan attendance across upcoming weeks."
+    ],
+    "examples": [
+      {
+        "scenario": "Lab course sitting slightly below 80%",
+        "inputs": "Total Held = 50, Attended = 37, Target = 80%",
+        "outcome": "74.00% current — 15 consecutive classes needed",
+        "explanation": "Using 4(50) − 5(37) = 200 − 185 = 15. Attending 15 straight sessions brings you to 52 / 65 = 80.00%."
+      },
+      {
+        "scenario": "Honors seminar with strong consistency",
+        "inputs": "Total Held = 40, Attended = 36, Target = 80%",
+        "outcome": "90.00% current — Up to 5 future classes can be missed",
+        "explanation": "At 36 attended classes, floor(36 / 0.80) − 40 = 45 − 40 = 5 safe future absences (36 / 45 = 80.00%)."
+      }
+    ],
+    "commonMistakes": [
+      "Using a 75% mental rule of thumb for an 80% course—recovering to 80% takes 33% more consecutive classes per absence than recovering to 75%.",
+      "Counting excused medical days as present before submitting official documentation and confirming portal approval.",
+      "Ignoring double-period practical labs that count as two or three attendance hours per session."
+    ],
+    "faqs": [
+      {
+        "question": "How many absences are allowed in a 100-class semester at 80%?",
+        "answer": "You must attend at least 80 of the 100 classes, which caps total absences at 20 across the entire term."
+      },
+      {
+        "question": "Why is 80% so much harder to recover than 75%?",
+        "answer": "Every missed class at 75% costs 3 future recovery classes, whereas every missed class at 80% costs 4 future recovery classes. A 5-class absence streak creates a 20-class recovery requirement at 80%."
+      },
+      {
+        "question": "Should I track labs and theory separately at 80%?",
+        "answer": "Yes. Many institutions require 75% in theory lectures and 80% in practical labs individually. Use our Subject-Wise Attendance Calculator to track both side by side."
+      }
+    ],
+    "relatedTools": [
+      "75-percent-attendance-calculator",
+      "subject-wise-attendance-calculator",
+      "classes-needed-calculator"
+    ],
+    "relatedPostSlugs": [
+      "how-to-maintain-80-attendance-throughout-the-semester",
+      "how-many-classes-can-you-bunk-with-80-attendance",
+      "what-is-the-minimum-attendance-required-in-college"
+    ]
+  },
+  {
+    "slug": "attendance-bunk-calculator",
+    "name": "Attendance Bunk Calculator",
+    "shortName": "Bunk Calculator",
+    "seoTitle": "Attendance Bunk Calculator – How Many Classes Can I Safely Miss? | Attendance Calculator",
+    "metaDescription": "Find out how many classes you can safely skip without dropping below your target percentage, and simulate how a planned absence impacts your eligibility.",
+    "h1": "Attendance Bunk Calculator",
+    "intro": "Planning time off for family travel, campus competitions, job interviews, or rest? This leave-allowance calculator computes your maximum safe skips AND simulates what happens to your attendance percentage if you miss a specific number of upcoming classes.",
+    "tagline": "Simulate planned absences and see your exact safe skip limit.",
+    "formulaTitle": "Safe Leave & Post-Absence Simulation Formula",
+    "formulaEquation": "Max Safe Misses = floor((Attended / Target) − Total)  |  Post-Skip % = Attended / (Total + Planned) × 100",
+    "formulaExplanation": "When you miss upcoming sessions, your attended numerator stays unchanged while the total classes held denominator increases. The formula finds the largest whole number of added absences that keeps your ratio at or above your target.",
+    "howItWorks": [
+      "Enter your Total Classes Held and Classes Attended so far.",
+      "Select your required attendance threshold (such as 75%, 80%, or 85%).",
+      "Optionally enter how many upcoming classes you plan to miss (for example, 3 classes for a Friday trip).",
+      "Review both your maximum safe allowance and the exact impact of your planned absences, including any recovery required afterward."
+    ],
+    "examples": [
+      {
+        "scenario": "Checking a 4-class travel absence against a 75% requirement",
+        "inputs": "Total = 48, Attended = 40, Target = 75%, Planned Misses = 4",
+        "outcome": "Max Safe = 5 classes; Post-trip = 76.92% (Remains Eligible)",
+        "explanation": "Attending 40 out of 52 classes leaves you at 76.92%, keeping a 1-class buffer above 75%."
+      },
+      {
+        "scenario": "Testing an over-limit skip before taking it",
+        "inputs": "Total = 40, Attended = 32, Target = 75%, Planned Misses = 5",
+        "outcome": "Max Safe = 2 classes; Post-skip = 71.11% (Needs 7 recovery classes)",
+        "explanation": "Missing 5 classes drops you to 32 / 45 = 71.11%, requiring 7 unbroken classes afterward to return to 75%."
+      }
+    ],
+    "commonMistakes": [
+      "Using up 100% of your safe skip margin in the first month and leaving zero buffer for unexpected illness before finals.",
+      "Forgetting that a single full day off might represent 5 or 6 individual lecture sessions on your timetable.",
+      "Assuming cancelled classes count toward your attended total—cancelled lectures generally reduce total classes held rather than adding present marks."
+    ],
+    "faqs": [
+      {
+        "question": "Does missing a whole day count as 1 class or multiple classes?",
+        "answer": "Most colleges mark attendance per lecture period or credit hour. If you have 5 lectures on Tuesday, skipping Tuesday adds 5 missed classes, not 1."
+      },
+      {
+        "question": "Should I leave an emergency buffer instead of skipping to the exact limit?",
+        "answer": "Yes. Academic advisors generally recommend keeping at least 3% to 5% above the official cutoff to absorb unexpected illness, transit delays, or clerical marking errors."
+      },
+      {
+        "question": "What if my planned absences drop me below the target?",
+        "answer": "The calculator immediately warns you and shows the exact number of consecutive recovery classes you will have to attend afterward to regain eligibility."
+      }
+    ],
+    "relatedTools": [
+      "75-percent-attendance-calculator",
+      "future-attendance-calculator",
+      "attendance-shortage-calculator"
+    ],
+    "relatedPostSlugs": [
+      "how-many-classes-can-i-miss-with-75-attendance",
+      "how-many-days-can-i-be-absent-without-falling-below-75-attendance",
+      "how-to-calculate-attendance-after-missing-classes"
+    ]
+  },
+  {
+    "slug": "classes-needed-calculator",
+    "name": "Classes Needed Calculator",
+    "shortName": "Classes Needed",
+    "seoTitle": "Classes Needed Calculator – Consecutive Classes to Reach Target | Attendance Calculator",
+    "metaDescription": "Calculate the exact number of consecutive classes you need to attend to reach 75%, 80%, or any target attendance, plus estimated recovery weeks and milestones.",
+    "h1": "Classes Needed Calculator",
+    "intro": "When your attendance dips below the required threshold, guessing how long recovery will take leads to exam-week surprises. Enter your current attendance and weekly class frequency to generate an exact consecutive attendance count, week-by-week timeline, and step milestones.",
+    "tagline": "Generate a recovery streak count and weekly calendar estimate.",
+    "formulaTitle": "Consecutive Recovery & Calendar Weeks Formula",
+    "formulaEquation": "Classes Needed = ceil((T × Total − Attended) / (1 − T))  |  Weeks = Classes Needed / Classes Per Week",
+    "formulaExplanation": "Each attended recovery session adds +1 to both your numerator (Attended) and denominator (Total). Because both rise simultaneously, closing a large percentage gap late in the term takes noticeably more classes than closing the same gap early on.",
+    "howItWorks": [
+      "Enter Total Classes Held and Classes Attended from your latest attendance record.",
+      "Choose your target percentage (75%, 80%, 85%, 90%, or custom).",
+      "Optionally enter how many classes are held per week for this subject or timetable to translate classes into calendar weeks.",
+      "Inspect the milestone progression table to track your recovery checkpoints."
+    ],
+    "examples": [
+      {
+        "scenario": "Recovering from 60% to 75% in a 4-classes-per-week course",
+        "inputs": "Total = 40, Attended = 24, Target = 75%, Classes/Week = 4",
+        "outcome": "24 consecutive classes needed (~6.0 weeks)",
+        "explanation": "At 24/40 (60%), attending 24 straight classes reaches 48/64 = 75.00%. At 4 sessions per week, recovery takes exactly 6 full weeks."
+      },
+      {
+        "scenario": "Small deficit close to an 80% threshold",
+        "inputs": "Total = 30, Attended = 23, Target = 80%, Classes/Week = 5",
+        "outcome": "5 consecutive classes needed (1.0 week)",
+        "explanation": "Attending 5 consecutive classes shifts your record from 23/30 (76.67%) to 28/35 (80.00%)."
+      }
+    ],
+    "commonMistakes": [
+      "Computing recovery based only on today’s denominator (e.g., thinking 75% of 40 is 30 so you only need 6 classes from 24—forgetting those 6 classes also raise the denominator to 46!).",
+      "Setting a 100% target after already missing a class—once even 1 session is missed, 100% is mathematically unreachable.",
+      "Ignoring upcoming holidays or mid-term exam weeks that reduce the number of remaining lecture days."
+    ],
+    "faqs": [
+      {
+        "question": "Why does going from 60% to 75% require so many classes?",
+        "answer": "Every class you attend raises both your attended count and total classes held. At 75% target, each attended class only reduces your deficit by 0.25 of a class, so a 6-class raw deficit at 40 sessions requires 6 / 0.25 = 24 consecutive classes."
+      },
+      {
+        "question": "Can I reach 100% attendance if I missed just one class?",
+        "answer": "No. Because (Total − 1 + x) / (Total + x) is always strictly less than 1 for any finite x, once a single unexcused absence is recorded, 100% cannot be achieved without an administrative correction."
+      },
+      {
+        "question": "What if I do not have enough weeks left before exams?",
+        "answer": "Switch to our Attendance Shortage Calculator and enter your remaining scheduled classes to verify whether recovery is mathematically possible and what maximum percentage you can still reach."
+      }
+    ],
+    "relatedTools": [
+      "attendance-shortage-calculator",
+      "75-percent-attendance-calculator",
+      "future-attendance-calculator"
+    ],
+    "relatedPostSlugs": [
+      "how-to-increase-attendance-from-60-to-75-step-by-step-guide",
+      "how-many-classes-do-i-need-to-attend-to-reach-75-attendance",
+      "how-to-improve-your-attendance-before-semester-exams"
+    ]
+  },
+  {
+    "slug": "attendance-shortage-calculator",
+    "name": "Attendance Shortage Calculator",
+    "shortName": "Shortage Calculator",
+    "seoTitle": "Attendance Shortage Calculator – Check End-of-Term Feasibility | Attendance Calculator",
+    "metaDescription": "Analyze your attendance shortage, check if remaining semester classes are enough to reach your target, and find your maximum achievable final percentage.",
+    "h1": "Attendance Shortage Calculator",
+    "intro": "Knowing you need 18 more classes only helps if at least 18 classes actually remain before final exams. This feasibility tool compares your current attendance record against the remaining classes on your semester calendar to tell you whether recovery is mathematically possible.",
+    "tagline": "Check if remaining semester classes are enough to clear your shortage.",
+    "formulaTitle": "Semester Feasibility & Max Achievable Formula",
+    "formulaEquation": "Max Final % = ((Attended + Remaining) / (Total + Remaining)) × 100  |  Min Needed = ceil(T × Final Total) − Attended",
+    "formulaExplanation": "By adding your remaining scheduled classes to your current total, the tool determines the exact final class count for the term. If the minimum classes required exceeds what remains, full recovery through regular lectures alone is mathematically impossible.",
+    "howItWorks": [
+      "Enter your Total Classes Held and Classes Attended up to today.",
+      "Enter the number of Remaining Scheduled Classes before attendance closes for exams.",
+      "Set your required threshold (for example, 75% or 80%).",
+      "See instantly whether recovery is feasible, the minimum remaining classes you must attend, and your maximum achievable end-of-semester percentage."
+    ],
+    "examples": [
+      {
+        "scenario": "Feasible late-semester recovery with zero room for error",
+        "inputs": "Held = 40, Attended = 24, Remaining = 24, Target = 75%",
+        "outcome": "Feasible — Must attend 24 of 24 remaining (0 misses allowed; Max = 75.00%)",
+        "explanation": "Final total will be 64 classes; 75% of 64 is 48. With 24 already attended, you must attend all 24 remaining sessions."
+      },
+      {
+        "scenario": "Mathematically unreachable threshold requiring academic advising",
+        "inputs": "Held = 50, Attended = 30, Remaining = 15, Target = 75%",
+        "outcome": "Not Feasible — Max Achievable = 69.23% (Short by 4 classes)",
+        "explanation": "Even with 100% attendance across all 15 remaining sessions, 45 / 65 = 69.23%. Seeing this early lets you speak with your advisor about medical documentation or institutional condonation rules."
+      }
+    ],
+    "commonMistakes": [
+      "Overestimating remaining classes by counting exam prep week, public holidays, or study days as regular teaching sessions.",
+      "Waiting until admit cards are issued to check whether remaining classes can mathematically close the gap.",
+      "Confusing institutional condonation allowances (which vary widely and require formal approval) with automatic eligibility."
+    ],
+    "faqs": [
+      {
+        "question": "What should I do if the calculator says recovery is not feasible?",
+        "answer": "Meet your faculty advisor or registrar immediately rather than waiting for exam week. Bring verifiable records (such as medical certificates or official university event duty letters) and ask about your institution’s published shortage policy."
+      },
+      {
+        "question": "How do I count remaining scheduled classes accurately?",
+        "answer": "Check your official academic calendar for the last teaching day, count the remaining weekdays for each class, and subtract official campus holidays."
+      },
+      {
+        "question": "Does attending extra tutorial or makeup classes help?",
+        "answer": "If your department conducts officially logged makeup or extra lectures before the attendance cutoff, add those confirmed sessions to the Remaining Scheduled Classes field."
+      }
+    ],
+    "relatedTools": [
+      "classes-needed-calculator",
+      "future-attendance-calculator",
+      "75-percent-attendance-calculator"
+    ],
+    "relatedPostSlugs": [
+      "attendance-shortage-meaning-calculation-and-solutions",
+      "what-happens-if-your-college-attendance-is-below-75",
+      "how-does-attendance-affect-college-exams-and-eligibility"
+    ]
+  },
+  {
+    "slug": "subject-wise-attendance-calculator",
+    "name": "Subject-Wise Attendance Calculator",
+    "shortName": "Subject-Wise",
+    "seoTitle": "Subject-Wise Attendance Calculator – Track All Courses Together | Attendance Calculator",
+    "metaDescription": "Track attendance across every college subject and lab simultaneously. Compare individual subject thresholds with your aggregate semester attendance percentage.",
+    "h1": "Subject-Wise Attendance Calculator",
+    "intro": "Having an 80% overall semester average does not protect you if a single laboratory or core lecture course sits at 68% under a subject-wise attendance rule. Add all your courses below to compute per-subject eligibility, individual recovery needs, and combined aggregate attendance in one clean ledger.",
+    "tagline": "Monitor every subject, lab, and overall semester percentage side by side.",
+    "formulaTitle": "Per-Subject vs. Aggregate Attendance Formula",
+    "formulaEquation": "Subject % = (Sub Attended / Sub Total) × 100  |  Overall % = (Σ Attended / Σ Total) × 100",
+    "formulaExplanation": "Notice that true overall attendance is the sum of all attended classes divided by the sum of all held classes—NOT the simple unweighted average of individual subject percentages, because a 4-credit lecture has far more sessions than a 1-credit lab.",
+    "howItWorks": [
+      "Rename or add rows for every lecture, tutorial, and practical lab in your current semester.",
+      "Enter Classes Held, Classes Attended, and the required Target % for each course (for instance, 75% for theory and 80% for labs).",
+      "Click Calculate All Subjects to view an instant per-subject status table alongside your true weighted overall attendance.",
+      "Use Add Subject or Remove to customize your timetable, and Print Summary to keep a record."
+    ],
+    "examples": [
+      {
+        "scenario": "Hidden single-subject shortage behind a safe overall average",
+        "inputs": "Math 36/40 (90%), Physics 30/40 (75%), Lab 10/15 (66.67%)",
+        "outcome": "Overall = 76/95 (80.00%), but Lab is below 75% (needs 5 straight labs)",
+        "explanation": "Even though aggregate attendance is a healthy 80%, the practical lab has fewer total classes and triggers a subject-wise shortage."
+      },
+      {
+        "scenario": "Balancing different targets across theory and clinical modules",
+        "inputs": "Anatomy 42/50 (Target 75%), Clinical Lab 22/30 (Target 80%)",
+        "outcome": "Anatomy Safe (6 skips), Clinical Lab Shortage (10 needed)",
+        "explanation": "Setting separate target percentages per row prevents applying a lenient lecture cutoff to a stricter practical requirement."
+      }
+    ],
+    "commonMistakes": [
+      "Averaging subject percentages directly ((90% + 66.7%) / 2 = 78.35%) instead of dividing summed attended sessions by summed held sessions.",
+      "Overlooking 1-credit lab courses where missing just 2 sessions out of 12 immediately drops attendance to 83.3% or below 75% after 3 misses.",
+      "Combining theory and practical attendance when your university issues separate exam clearances for each."
+    ],
+    "faqs": [
+      {
+        "question": "Why does overall percentage differ from the average of subject percentages?",
+        "answer": "Subjects have different numbers of held classes. A subject with 50 classes carries five times the weight of a lab with 10 classes in the true overall ratio (Sum of Attended / Sum of Held)."
+      },
+      {
+        "question": "Can I set different target percentages for labs and lectures?",
+        "answer": "Yes. Every row has its own Target % input so you can track 75% theory courses alongside 80% or 85% laboratory modules."
+      },
+      {
+        "question": "Does this tool save my subject data to a server?",
+        "answer": "No. Every calculation runs locally in your browser without accounts, logins, or server storage."
+      }
+    ],
+    "relatedTools": [
+      "75-percent-attendance-calculator",
+      "80-percent-attendance-calculator",
+      "future-attendance-calculator"
+    ],
+    "relatedPostSlugs": [
+      "how-to-calculate-subject-wise-attendance-in-college",
+      "how-to-calculate-attendance-for-different-subjects",
+      "common-attendance-calculation-mistakes-students-should-avoid"
+    ]
+  },
+  {
+    "slug": "future-attendance-calculator",
+    "name": "Future Attendance Calculator",
+    "shortName": "Future Projection",
+    "seoTitle": "Future Attendance Calculator – Forecast Your Semester Percentage | Attendance Calculator",
+    "metaDescription": "Project your future attendance percentage based on upcoming scheduled classes and how many you expect to attend or miss before semester exams.",
+    "h1": "Future Attendance Calculator",
+    "intro": "Look ahead before midterms, internships, or holiday breaks. Enter your current record alongside upcoming scheduled classes and the number of those classes you expect to attend to forecast your exact future attendance percentage and target standing.",
+    "tagline": "Model what-if attendance scenarios across upcoming weeks.",
+    "formulaTitle": "Future Attendance Projection Formula",
+    "formulaEquation": "Projected % = ((Current Attended + Planned Attended) / (Current Total + Upcoming Total)) × 100",
+    "formulaExplanation": "This forward-looking calculation combines your historical record with any planned mix of upcoming presences and absences, showing the net percentage change (delta) compared to where you stand today.",
+    "howItWorks": [
+      "Enter your Current Classes Held and Current Classes Attended.",
+      "Enter how many Upcoming Classes are scheduled over the next week, month, or remainder of the semester.",
+      "Enter how many of those upcoming classes you realistically plan to attend.",
+      "Set your Target % and click Project Future Attendance to view your forecasted standing and percentage change."
+    ],
+    "examples": [
+      {
+        "scenario": "Forecasting a busy month with 2 planned absences",
+        "inputs": "Current 28/40 (70%), Upcoming = 20 classes, Plan to Attend = 18, Target = 75%",
+        "outcome": "Projected = 46/60 = 76.67% (+6.67% gain — Meets 75% Target)",
+        "explanation": "Even with two planned absences out of the next twenty sessions, attending 18 lifts attendance from 70.00% to 76.67%."
+      },
+      {
+        "scenario": "Checking impact of a light attendance week",
+        "inputs": "Current 38/45 (84.44%), Upcoming = 10 classes, Plan to Attend = 5, Target = 75%",
+        "outcome": "Projected = 43/55 = 78.18% (-6.26% drop — Still Eligible)",
+        "explanation": "Attending half of the next 10 classes lowers your percentage by 6.26 points while still keeping you above 75%."
+      }
+    ],
+    "commonMistakes": [
+      "Entering total classes for the entire term in the Upcoming field instead of only the additional classes yet to be held.",
+      "Forgetting to account for unexpected cancellations or extra makeup sessions when projecting far ahead.",
+      "Assuming a positive percentage gain automatically satisfies the target without checking whether the projected number crosses the threshold."
+    ],
+    "faqs": [
+      {
+        "question": "How is the Future Attendance Calculator different from the Bunk Calculator?",
+        "answer": "The Bunk Calculator assumes you miss a block of consecutive classes without attending any in between. The Future Attendance Calculator lets you model mixed plans—such as attending 16 out of the next 20 sessions."
+      },
+      {
+        "question": "Can I use this for semester-long planning on day one?",
+        "answer": "Yes. If you know a course meets 3 times a week for 15 weeks (45 classes), you can enter your first week’s actual record and model different attendance habits for the remaining classes."
+      },
+      {
+        "question": "What does the Percentage Change (Delta) mean?",
+        "answer": "Delta shows how many percentage points your projected attendance rises (+) or drops (−) relative to your current attendance percentage."
+      }
+    ],
+    "relatedTools": [
+      "attendance-bunk-calculator",
+      "attendance-shortage-calculator",
+      "attendance-percentage-converter"
+    ],
+    "relatedPostSlugs": [
+      "how-to-plan-your-college-attendance-for-the-entire-semester",
+      "how-to-calculate-attendance-after-missing-classes",
+      "how-to-improve-your-attendance-before-semester-exams"
+    ]
+  },
+  {
+    "slug": "attendance-percentage-converter",
+    "name": "Attendance Percentage Converter",
+    "shortName": "Percentage Converter",
+    "seoTitle": "Attendance Percentage Converter – Convert % to Classes & Back | Attendance Calculator",
+    "metaDescription": "Convert an attendance percentage target into exact required class counts and allowed absences, or convert attended classes into percentage and simplified ratio.",
+    "h1": "Attendance Percentage Converter",
+    "intro": "Syllabi state rules in percentages (like 75% or 80%), while students live in class counts and calendar days. Switch between two clean conversion modes to turn any target percentage into exact required classes and maximum allowed absences—or convert raw class counts into exact percentages and simplified ratios.",
+    "tagline": "Convert percentages to exact class counts and ratios instantly.",
+    "formulaTitle": "Bidirectional Conversion Formulas",
+    "formulaEquation": "Required Classes = ceil((Target % / 100) × Total)  |  Percentage = (Attended / Total) × 100",
+    "formulaExplanation": "When converting a percentage into whole classes, we round up (ceiling) so that your actual attended ratio is guaranteed to meet or exceed the policy cutoff, never falling fractionally short.",
+    "howItWorks": [
+      "Choose Mode 1 (Percentage → Classes) to translate a required percentage and total semester classes into exact attendance numbers.",
+      "Or choose Mode 2 (Classes → Percentage) to convert raw Attended and Total counts into a percentage, simplified ratio, and 75%/80% eligibility check.",
+      "Inspect the automatic 65%–95% reference table generated for your exact total class count."
+    ],
+    "examples": [
+      {
+        "scenario": "Converting a 75% policy for a 45-lecture semester syllabus",
+        "inputs": "Mode: % → Classes | Total = 45, Target = 75%",
+        "outcome": "Minimum Required = 34 classes (75.56%) | Max Absences = 11 classes",
+        "explanation": "75% of 45 is 33.75. Because you cannot attend 0.75 of a lecture, you must attend 34 classes, leaving 11 allowed absences."
+      },
+      {
+        "scenario": "Converting raw class logs into a simplified ratio and percentage",
+        "inputs": "Mode: Classes → % | Total = 64, Attended = 48",
+        "outcome": "75.00% | Simplified Ratio 3:4 | Eligible at 75%, Below 80%",
+        "explanation": "Dividing both 48 and 64 by their greatest common divisor (16) yields a 3:4 ratio, equal to 75.00%."
+      }
+    ],
+    "commonMistakes": [
+      "Rounding required classes down instead of up—for example, 75% of 45 is 33.75, and attending 33 classes gives only 73.33% (a shortage!).",
+      "Applying a 100-class rule of thumb to shorter 30-class or 42-class courses without recalculating.",
+      "Confusing attendance percentage with weighted participation grades in courses where attendance also carries syllabus points."
+    ],
+    "faqs": [
+      {
+        "question": "Why does the converter always round required classes up?",
+        "answer": "If a required percentage lands on a decimal like 33.75 classes, attending 33 classes falls below the cutoff (73.33%). Rounding up to 34 guarantees you satisfy the threshold."
+      },
+      {
+        "question": "What is a simplified attendance ratio?",
+        "answer": "A simplified ratio reduces your Attended-to-Total fraction to lowest terms (such as 3:4 for 75% or 4:5 for 80%), making it easy to remember how many sessions you must attend per block of classes."
+      },
+      {
+        "question": "Can I compare 70%, 75%, 80%, and 85% for my exact course length?",
+        "answer": "Yes. In Percentage-to-Classes mode, the converter automatically builds a complete reference table from 65% through 95% tailored to your entered total class count."
+      }
+    ],
+    "relatedTools": [
+      "75-percent-attendance-calculator",
+      "80-percent-attendance-calculator",
+      "subject-wise-attendance-calculator"
+    ],
+    "relatedPostSlugs": [
+      "how-to-calculate-attendance-percentage-complete-guide-with-examples",
+      "attendance-percentage-examples-50-60-70-75-80-and-90",
+      "difference-between-attendance-percentage-and-attendance-rate"
+    ]
+  }
+]

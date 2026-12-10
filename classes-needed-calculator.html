@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#00105B">
+  <title>Classes Needed Calculator – Consecutive Classes to Reach Target | Attendance Calculator</title>
+  <meta name="description" content="Calculate the exact number of consecutive classes you need to attend to reach 75%, 80%, or any target attendance, plus estimated recovery weeks and milestones.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://attendancescalculator.in/classes-needed-calculator.html">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="Attendance Calculator">
+  <meta property="og:title" content="Classes Needed Calculator – Consecutive Classes to Reach Target | Attendance Calculator">
+  <meta property="og:description" content="Calculate the exact number of consecutive classes you need to attend to reach 75%, 80%, or any target attendance, plus estimated recovery weeks and milestones.">
+  <meta property="og:url" content="https://attendancescalculator.in/classes-needed-calculator.html">
+  <meta property="og:image" content="https://attendancescalculator.in/assets/images/og-image.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Classes Needed Calculator – Consecutive Classes to Reach Target | Attendance Calculator">
+  <meta name="twitter:description" content="Calculate the exact number of consecutive classes you need to attend to reach 75%, 80%, or any target attendance, plus estimated recovery weeks and milestones.">
+  <meta name="twitter:image" content="https://attendancescalculator.in/assets/images/og-image.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Classes Needed Calculator","url":"https://attendancescalculator.in/classes-needed-calculator.html","applicationCategory":"EducationalApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does going from 60% to 75% require so many classes?","acceptedAnswer":{"@type":"Answer","text":"Every class you attend raises both your attended count and total classes held. At 75% target, each attended class only reduces your deficit by 0.25 of a class, so a 6-class raw deficit at 40 sessions requires 6 / 0.25 = 24 consecutive classes."}},{"@type":"Question","name":"Can I reach 100% attendance if I missed just one class?","acceptedAnswer":{"@type":"Answer","text":"No. Because (Total − 1 + x) / (Total + x) is always strictly less than 1 for any finite x, once a single unexcused absence is recorded, 100% cannot be achieved without an administrative correction."}},{"@type":"Question","name":"What if I do not have enough weeks left before exams?","acceptedAnswer":{"@type":"Answer","text":"Switch to our Attendance Shortage Calculator and enter your remaining scheduled classes to verify whether recovery is mathematically possible and what maximum percentage you can still reach."}}]}</script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Attendance Calculator Home">
+        <img src="assets/images/favicon.svg" alt="" width="36" height="36" class="brand-mark">
+        <span class="brand-wordmark"><span>Attendance</span> <span class="brand-accent">Calculator</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+
+        <div class="nav-dropdown" data-dropdown>
+          <button type="button" class="nav-link nav-dropdown-trigger is-active" aria-expanded="false" aria-haspopup="true" data-dropdown-toggle>
+            <span>Other Calculators</span>
+            <span class="caret" aria-hidden="true">&#9662;</span>
+          </button>
+          <div class="dropdown-panel" role="menu" data-dropdown-menu>
+            <a href="75-percent-attendance-calculator.html" class="dropdown-item" role="menuitem">75% Attendance Calculator</a>
+          <a href="80-percent-attendance-calculator.html" class="dropdown-item" role="menuitem">80% Attendance Calculator</a>
+          <a href="attendance-bunk-calculator.html" class="dropdown-item" role="menuitem">Attendance Bunk Calculator</a>
+          <a href="classes-needed-calculator.html" class="dropdown-item" role="menuitem">Classes Needed Calculator</a>
+          <a href="attendance-shortage-calculator.html" class="dropdown-item" role="menuitem">Attendance Shortage Calculator</a>
+          <a href="subject-wise-attendance-calculator.html" class="dropdown-item" role="menuitem">Subject-Wise Attendance Calculator</a>
+          <a href="future-attendance-calculator.html" class="dropdown-item" role="menuitem">Future Attendance Calculator</a>
+          <a href="attendance-percentage-converter.html" class="dropdown-item" role="menuitem">Attendance Percentage Converter</a>
+          </div>
+        </div>
+
+        <a href="blog/index.html" class="nav-link">Blog</a>
+        <a href="about-us.html" class="nav-link">About</a>
+        <a href="contact-us.html" class="nav-link">Contact</a>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" data-mobile-toggle>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" data-mobile-drawer hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="index.html" class="mobile-link">Home</a>
+        <p class="mobile-section-label">Other Calculators</p>
+        <a href="75-percent-attendance-calculator.html" class="mobile-sublink">75% Attendance Calculator</a>
+      <a href="80-percent-attendance-calculator.html" class="mobile-sublink">80% Attendance Calculator</a>
+      <a href="attendance-bunk-calculator.html" class="mobile-sublink">Attendance Bunk Calculator</a>
+      <a href="classes-needed-calculator.html" class="mobile-sublink">Classes Needed Calculator</a>
+      <a href="attendance-shortage-calculator.html" class="mobile-sublink">Attendance Shortage Calculator</a>
+      <a href="subject-wise-attendance-calculator.html" class="mobile-sublink">Subject-Wise Attendance Calculator</a>
+      <a href="future-attendance-calculator.html" class="mobile-sublink">Future Attendance Calculator</a>
+      <a href="attendance-percentage-converter.html" class="mobile-sublink">Attendance Percentage Converter</a>
+        <p class="mobile-section-label">Guides &amp; Pages</p>
+        <a href="blog/index.html" class="mobile-link">Blog (20 Guides)</a>
+        <a href="about-us.html" class="mobile-link">About Us</a>
+        <a href="contact-us.html" class="mobile-link">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+
+<div class="container page-pad">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li aria-current="page">Classes Needed Calculator</li>
+  </ol>
+</nav>
+
+  <header class="article-header">
+    <p class="eyebrow-warm">Specialized Attendance Utility</p>
+    <h1>Classes Needed Calculator</h1>
+    <p class="muted-text" style="max-width:780px">When your attendance dips below the required threshold, guessing how long recovery will take leads to exam-week surprises. Enter your current attendance and weekly class frequency to generate an exact consecutive attendance count, week-by-week timeline, and step milestones.</p>
+  </header>
+
+  <section class="calc-card" data-tool-calculator="classes-needed-calculator" style="margin-bottom:32px">
+    <div class="calc-card-header">
+      <div>
+        <h2>Classes Needed Calculator</h2>
+        <p class="muted-text">Generate a recovery streak count and weekly calendar estimate.</p>
+      </div>
+      <div class="calc-actions-top">
+        <button type="button" class="btn btn-outline btn-sm" data-action="reset">Reset</button>
+        <button type="button" class="btn btn-outline btn-sm" data-action="print">Print</button>
+      </div>
+    </div>
+    <div class="calc-card-body">
+      <div data-tool-mount></div>
+    </div>
+  </section>
+
+  <div class="content-card" style="margin-bottom:24px">
+    <h2>Consecutive Recovery &amp; Calendar Weeks Formula</h2>
+    <div class="formula-banner">Classes Needed = ceil((T × Total − Attended) / (1 − T))  |  Weeks = Classes Needed / Classes Per Week</div>
+    <p class="muted-text">Each attended recovery session adds +1 to both your numerator (Attended) and denominator (Total). Because both rise simultaneously, closing a large percentage gap late in the term takes noticeably more classes than closing the same gap early on.</p>
+  </div>
+
+  <div class="content-card" style="margin-bottom:24px">
+    <h2>How This Calculator Works</h2>
+    <ul>
+      <li>Enter Total Classes Held and Classes Attended from your latest attendance record.</li>
+      <li>Choose your target percentage (75%, 80%, 85%, 90%, or custom).</li>
+      <li>Optionally enter how many classes are held per week for this subject or timetable to translate classes into calendar weeks.</li>
+      <li>Inspect the milestone progression table to track your recovery checkpoints.</li>
+    </ul>
+  </div>
+
+  <div class="content-card" style="margin-bottom:24px">
+    <h2>Worked Student Examples</h2>
+    <div class="example-grid">
+      <div class="content-card" style="background:var(--bg)">
+        <p class="eyebrow-warm">Example 1</p>
+        <h3>Recovering from 60% to 75% in a 4-classes-per-week course</h3>
+        <p><strong>Inputs:</strong> Total = 40, Attended = 24, Target = 75%, Classes/Week = 4</p>
+        <p><strong>Result:</strong> 24 consecutive classes needed (~6.0 weeks)</p>
+        <p class="muted-text">At 24/40 (60%), attending 24 straight classes reaches 48/64 = 75.00%. At 4 sessions per week, recovery takes exactly 6 full weeks.</p>
+      </div>
+      <div class="content-card" style="background:var(--bg)">
+        <p class="eyebrow-warm">Example 2</p>
+        <h3>Small deficit close to an 80% threshold</h3>
+        <p><strong>Inputs:</strong> Total = 30, Attended = 23, Target = 80%, Classes/Week = 5</p>
+        <p><strong>Result:</strong> 5 consecutive classes needed (1.0 week)</p>
+        <p class="muted-text">Attending 5 consecutive classes shifts your record from 23/30 (76.67%) to 28/35 (80.00%).</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-card" style="margin-bottom:24px">
+    <h2>Common Mistakes to Avoid</h2>
+    <ul>
+      <li>Computing recovery based only on today’s denominator (e.g., thinking 75% of 40 is 30 so you only need 6 classes from 24—forgetting those 6 classes also raise the denominator to 46!).</li>
+      <li>Setting a 100% target after already missing a class—once even 1 session is missed, 100% is mathematically unreachable.</li>
+      <li>Ignoring upcoming holidays or mid-term exam weeks that reduce the number of remaining lecture days.</li>
+    </ul>
+  </div>
+
+  <section style="margin-bottom:32px">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Why does going from 60% to 75% require so many classes?</summary>
+        <p>Every class you attend raises both your attended count and total classes held. At 75% target, each attended class only reduces your deficit by 0.25 of a class, so a 6-class raw deficit at 40 sessions requires 6 / 0.25 = 24 consecutive classes.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I reach 100% attendance if I missed just one class?</summary>
+        <p>No. Because (Total − 1 + x) / (Total + x) is always strictly less than 1 for any finite x, once a single unexcused absence is recorded, 100% cannot be achieved without an administrative correction.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What if I do not have enough weeks left before exams?</summary>
+        <p>Switch to our Attendance Shortage Calculator and enter your remaining scheduled classes to verify whether recovery is mathematically possible and what maximum percentage you can still reach.</p>
+      </details>
+    </div>
+  </section>
+
+  <div class="content-card" style="margin-bottom:24px">
+    <h2>Explore Related Calculators</h2>
+    <div class="inline-links-row">
+      <a href="index.html#calculator" class="btn btn-primary btn-sm">Main Attendance Calculator</a>
+      <a href="attendance-shortage-calculator.html" class="btn btn-outline btn-sm">Attendance Shortage Calculator</a>
+      <a href="75-percent-attendance-calculator.html" class="btn btn-outline btn-sm">75% Attendance Calculator</a>
+      <a href="future-attendance-calculator.html" class="btn btn-outline btn-sm">Future Attendance Calculator</a>
+    </div>
+  </div>
+
+  <section>
+    <h2>Related Student Attendance Guides</h2>
+    <div class="card-grid card-grid-3">
+      <article class="post-card">
+        <a href="blog/how-to-increase-attendance-from-60-to-75-step-by-step-guide.html" class="post-card-img-link">
+          <img src="assets/images/blog/increase-attendance-60-to-75.webp" alt="Editorial staircase illustration of academic books ascending from 60 percent toward 75 percent graduation eligibility" width="1200" height="675" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <p class="post-meta"><span class="post-meta-cat">Attendance Recovery</span> &middot; 9 min read</p>
+          <h3><a href="blog/how-to-increase-attendance-from-60-to-75-step-by-step-guide.html">How to Increase Attendance from 60% to 75%: Step-by-Step Guide</a></h3>
+          <a href="blog/how-to-increase-attendance-from-60-to-75-step-by-step-guide.html" class="card-link-cta">Read guide &rarr;</a>
+        </div>
+      </article>
+      <article class="post-card">
+        <a href="blog/how-many-classes-do-i-need-to-attend-to-reach-75-attendance.html" class="post-card-img-link">
+          <img src="assets/images/blog/classes-needed-reach-75-attendance.webp" alt="Editorial vertical bar illustration illustrating consecutive classes needed to cross the 75 percent benchmark" width="1200" height="675" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <p class="post-meta"><span class="post-meta-cat">75% Attendance Rules</span> &middot; 8 min read</p>
+          <h3><a href="blog/how-many-classes-do-i-need-to-attend-to-reach-75-attendance.html">How Many Classes Do I Need to Attend to Reach 75% Attendance?</a></h3>
+          <a href="blog/how-many-classes-do-i-need-to-attend-to-reach-75-attendance.html" class="card-link-cta">Read guide &rarr;</a>
+        </div>
+      </article>
+      <article class="post-card">
+        <a href="blog/how-to-improve-your-attendance-before-semester-exams.html" class="post-card-img-link">
+          <img src="assets/images/blog/improve-attendance-before-semester-exams.webp" alt="Editorial ascending staircase illustration showing focused pre-exam attendance improvement toward exam eligibility" width="1200" height="675" loading="lazy">
+        </a>
+        <div class="post-card-body">
+          <p class="post-meta"><span class="post-meta-cat">Attendance Recovery</span> &middot; 9 min read</p>
+          <h3><a href="blog/how-to-improve-your-attendance-before-semester-exams.html">How to Improve Your Attendance Before Semester Exams</a></h3>
+          <a href="blog/how-to-improve-your-attendance-before-semester-exams.html" class="card-link-cta">Read guide &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-link" aria-label="Attendance Calculator Home">
+          <img src="assets/images/favicon.svg" alt="" width="34" height="34" class="brand-mark">
+          <span class="brand-wordmark"><span>Attendance</span> <span class="brand-accent">Calculator</span></span>
+        </a>
+        <p class="footer-tagline">
+          Calculate your class attendance percentage instantly at attendancescalculator.in. Free student calculators and guides with zero login required.
+        </p>
+        <p class="footer-contact">Contact: <a href="mailto:contact@attendancescalculator.in">contact@attendancescalculator.in</a></p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Attendance Calculators</h2>
+        <ul class="footer-list">
+          <li><a href="75-percent-attendance-calculator.html">75% Attendance Calculator</a></li>
+          <li><a href="80-percent-attendance-calculator.html">80% Attendance Calculator</a></li>
+          <li><a href="attendance-bunk-calculator.html">Attendance Bunk Calculator</a></li>
+          <li><a href="classes-needed-calculator.html">Classes Needed Calculator</a></li>
+          <li><a href="attendance-shortage-calculator.html">Attendance Shortage Calculator</a></li>
+          <li><a href="subject-wise-attendance-calculator.html">Subject-Wise Attendance Calculator</a></li>
+          <li><a href="future-attendance-calculator.html">Future Attendance Calculator</a></li>
+          <li><a href="attendance-percentage-converter.html">Attendance Percentage Converter</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Guides &amp; Policies</h2>
+        <ul class="footer-list">
+          <li><a href="blog/index.html" style="color:#FCF9EC;font-weight:700">All 20 Student Guides</a></li>
+          <li><a href="about-us.html">About Us</a></li>
+          <li><a href="contact-us.html">Contact Us</a></li>
+          <li><a href="editorial-policy.html">Editorial Policy</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Attendance Calculator (attendancescalculator.in). All rights reserved.</p>
+        <p><a href="sitemap.xml" style="color:#FCF9EC">Sitemap</a> &middot; <a href="privacy-policy.html" style="color:#FCF9EC">Privacy &amp; Consent</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="consent-bar" data-consent-bar hidden role="region" aria-label="Privacy and cookie preferences">
+    <p>
+      <strong>Privacy &amp; Cookie Preferences:</strong> All attendance calculations run locally in your browser. Essential storage saves your choice; optional cookies may support privacy-respecting analytics or advertising. Read our <a href="privacy-policy.html">Privacy Policy</a>.
+    </p>
+    <div class="consent-actions">
+      <button type="button" class="btn btn-outline btn-sm" data-consent-choice="essential">Essential Only</button>
+      <button type="button" class="btn btn-primary btn-sm" data-consent-choice="all">Accept Optional</button>
+    </div>
+  </aside>
+
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/calculator.js" defer></script>
+</body>
+</html>
