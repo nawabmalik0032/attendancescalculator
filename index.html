@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B2545">
+  <meta name="google-site-verification" content="Vng87w4pVmoYWGOBugtAO0oCxYnnucc6W1AOpzetC_k">
+  <meta name="msvalidate.01" content="4E4329B3F4C2D7C63181AA8919E71250">
+  <meta name="google-adsense-account" content="ca-pub-9855367655951993">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9855367655951993" crossorigin="anonymous"></script>
+
+  <title>Attendance Calculator – Percentage, Bunk &amp; Leave Plan</title>
+  <meta name="description" content="Calculate college attendance percentage, safe skips, recovery dates, and leave letters. Includes subject tracker and 15 Indian university rules.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta name="author" content="Nawab Malik">
+  <link rel="canonical" href="https://attendancescalculator.in/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="Attendance Calculator">
+  <meta property="og:title" content="Attendance Calculator – Percentage, Bunk &amp; Leave Plan">
+  <meta property="og:description" content="Calculate college attendance percentage, safe skips, recovery dates, and leave letters. Includes subject tracker and 15 Indian university rules.">
+  <meta property="og:url" content="https://attendancescalculator.in/">
+  <meta property="og:image" content="https://attendancescalculator.in/assets/images/study-banner.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Attendance Calculator – Percentage, Bunk &amp; Leave Plan">
+  <meta name="twitter:description" content="Calculate college attendance percentage, safe skips, recovery dates, and leave letters. Includes subject tracker and 15 Indian university rules.">
+  <meta name="twitter:image" content="https://attendancescalculator.in/assets/images/study-banner.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://attendancescalculator.in/about-us.html#founder","name":"Nawab Malik","url":"https://attendancescalculator.in/about-us.html","image":"https://attendancescalculator.in/assets/aistudio/487302594_2824693064382789_7065023549290031905_n_98ed5d18.jpg","jobTitle":"Founder, Developer & Editor","address":{"@type":"PostalAddress","streetAddress":"Vill - Puranpur Nangla, Post - Gohawar","addressLocality":"Bijnor","addressRegion":"Uttar Pradesh","postalCode":"246734","addressCountry":"IN"}},{"@type":"Organization","@id":"https://attendancescalculator.in/#organization","name":"Attendance Calculator","url":"https://attendancescalculator.in/","logo":"https://attendancescalculator.in/assets/images/logo.svg","email":"contact@attendancescalculator.in","founder":{"@id":"https://attendancescalculator.in/about-us.html#founder"},"address":{"@type":"PostalAddress","streetAddress":"Vill - Puranpur Nangla, Post - Gohawar","addressLocality":"Bijnor","addressRegion":"Uttar Pradesh","postalCode":"246734","addressCountry":"IN"}},{"@type":"WebSite","@id":"https://attendancescalculator.in/#website","url":"https://attendancescalculator.in/","name":"Attendance Calculator","inLanguage":"en-IN","publisher":{"@id":"https://attendancescalculator.in/#organization"}},{"@type":"WebApplication","name":"Attendance Calculator","url":"https://attendancescalculator.in/","applicationCategory":"EducationalApplication","operatingSystem":"All","inLanguage":"en-IN","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@id":"https://attendancescalculator.in/about-us.html#founder"},"description":"Free browser-based attendance calculator with projection chart, scenario strip, leave letter generator, weighted subject tracker, semester planner, and 15 Indian university rules."}]}</script>
+</head>
+<body>
+  <div class="top-accent-bar no-print"></div>
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-lockup" aria-label="Attendance Calculator Home">
+        <img src="assets/images/logo.svg" alt="Attendance Calculator logo" width="38" height="38" class="brand-logo-img">
+        <span class="brand-wordmark">Attendance<span> Calculator</span></span>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link active">Calculator</a>
+          <a href="subject-wise-attendance-calculator.html" class="nav-link">Subject Tracker</a>
+          <a href="university-rules.html" class="nav-link">University Rules</a>
+          <a href="blog/index.html" class="nav-link">Guides</a>
+          <a href="about-us.html" class="nav-link">About</a>
+      </nav>
+      <div class="header-actions">
+        <a href="future-attendance-calculator.html" class="btn btn-teal header-cta">Plan Semester</a>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="nav-mobile" class="nav-mobile" aria-label="Mobile navigation">
+      <a href="index.html" class="active">Calculator</a>
+        <a href="subject-wise-attendance-calculator.html" class="">Subject Tracker</a>
+        <a href="university-rules.html" class="">University Rules</a>
+        <a href="blog/index.html" class="">Guides</a>
+        <a href="about-us.html" class="">About</a>
+        <a href="future-attendance-calculator.html" class="">Semester Planner</a>
+    </nav>
+  </header>
+
+  <main class="main-content">
+
+  <section id="home-calculator" class="container page-header">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:26px">
+      <div style="max-width:720px">
+        <h1>College Attendance Calculator</h1>
+        <p class="page-subtitle">Calculate your exact attendance percentage, safe upcoming absences, duty-leave credit, recovery schedule, and ready-to-print college leave letters for 67%, 75%, 80%, 85%, or any custom university rule.</p>
+      </div>
+      <div class="tabs-bar no-print" role="tablist" aria-label="Calculator mode">
+        <button type="button" id="tab-standard" role="tab" aria-selected="true" class="tab-btn active">Live Calculator</button>
+        <button type="button" id="tab-converter" role="tab" aria-selected="false" class="tab-btn">% to Classes Converter</button>
+      </div>
+    </div>
+
+    <div id="panel-standard">
+      <div class="split-sandbox">
+        <div class="card-instrument">
+          <div class="instrument-head">
+            <span class="instrument-head-title">Attendance Diagnostic &amp; Projection</span>
+            <span class="instrument-head-meta">floor() / ceil() exact</span>
+          </div>
+          <div class="instrument-body">
+            <div id="calc-error" class="hidden" style="padding:40px 16px;text-align:center">
+              <h2 class="status-bad" style="font-size:1.25rem">Check Your Inputs</h2>
+              <p class="mt-2 text-muted"></p>
+            </div>
+
+            <div id="calc-stage">
+              <div class="gauge-layout">
+                <div class="gauge-box">
+                  <svg viewBox="0 0 200 200" width="204" height="204" role="img" aria-label="Attendance percentage radial gauge">
+                    <circle cx="100" cy="100" r="78" fill="none" stroke="#e2e8e6" stroke-width="14"/>
+                    <circle id="gauge-arc" cx="100" cy="100" r="78" fill="none" stroke="#0f766e" stroke-width="14" stroke-linecap="round" stroke-dasharray="490.09" stroke-dashoffset="98.02" transform="rotate(-90 100 100)" style="transition:stroke-dashoffset 200ms ease"/>
+                    <line id="gauge-marker" x1="22" y1="100" x2="22" y2="100" stroke="#0b2545" stroke-width="3" stroke-linecap="round"/>
+                  </svg>
+                  <div class="gauge-center">
+                    <span id="gauge-percent-text" class="gauge-value">80.0%</span>
+                    <span id="gauge-target-text" class="gauge-sub">Target 75%</span>
+                  </div>
+                </div>
+                <div style="flex:1">
+                  <div id="status-label-line" class="text-sm font-semibold status-ok">Eligible &middot; +5.00% above cutoff</div>
+                  <p id="status-headline" class="status-headline">You can safely miss up to 4 upcoming classes and remain at or above 75%.</p>
+                  <p id="threshold-hint" class="mt-2 text-xs text-subtle">Dark tick mark on the gauge marks your 75% institutional threshold.</p>
+                </div>
+              </div>
+
+              <div class="divider"></div>
+
+              <div>
+                <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px" class="text-xs">
+                  <strong style="color:var(--petrol)">Next 20 Classes Trajectory</strong>
+                  <span class="tabular" style="display:flex;gap:14px">
+                    <span id="chart-end-ok" class="status-ok font-semibold">Attend all &rarr; 85.0%</span>
+                    <span id="chart-end-bad" class="status-bad font-semibold">Skip all &rarr; 60.0%</span>
+                  </span>
+                </div>
+                <svg id="projection-chart-svg" viewBox="0 0 560 190" style="width:100%;height:auto" role="img" aria-label="Attendance trajectory over next 20 classes">
+                  <line x1="42" y1="14" x2="546" y2="14" stroke="#e2e8e6"/><text x="34" y="18" text-anchor="end" font-size="10" fill="#64748b" font-family="IBM Plex Mono, monospace">100%</text>
+                  <line x1="42" y1="51" x2="546" y2="51" stroke="#e2e8e6"/><text x="34" y="55" text-anchor="end" font-size="10" fill="#64748b" font-family="IBM Plex Mono, monospace">75%</text>
+                  <line x1="42" y1="88" x2="546" y2="88" stroke="#e2e8e6"/><text x="34" y="92" text-anchor="end" font-size="10" fill="#64748b" font-family="IBM Plex Mono, monospace">50%</text>
+                  <line x1="42" y1="125" x2="546" y2="125" stroke="#e2e8e6"/><text x="34" y="129" text-anchor="end" font-size="10" fill="#64748b" font-family="IBM Plex Mono, monospace">25%</text>
+                  <line x1="42" y1="162" x2="546" y2="162" stroke="#e2e8e6"/><text x="34" y="166" text-anchor="end" font-size="10" fill="#64748b" font-family="IBM Plex Mono, monospace">0%</text>
+                  <line id="chart-line-target" x1="42" y1="51" x2="546" y2="51" stroke="#0b2545" stroke-width="1.5" stroke-dasharray="5 4"/>
+                  <path id="chart-line-ok" d="" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-linejoin="round"/>
+                  <path id="chart-line-bad" d="" fill="none" stroke="#be123c" stroke-width="2.5" stroke-linejoin="round"/>
+                  <text x="42" y="182" text-anchor="middle" font-size="10" fill="#64748b" font-family="IBM Plex Mono, monospace">+0</text>
+                  <text x="168" y="182" text-anchor="middle" font-size="10" fill="#64748b" font-family="IBM Plex Mono, monospace">+5</text>
+                  <text x="294" y="182" text-anchor="middle" font-size="10" fill="#64748b" font-family="IBM Plex Mono, monospace">+10</text>
+                  <text x="420" y="182" text-anchor="middle" font-size="10" fill="#64748b" font-family="IBM Plex Mono, monospace">+15</text>
+                  <text x="546" y="182" text-anchor="middle" font-size="10" fill="#64748b" font-family="IBM Plex Mono, monospace">+20</text>
+                </svg>
+              </div>
+
+              <div class="divider"></div>
+
+              <div>
+                <div class="text-xs font-semibold mb-3" style="color:var(--petrol)">Quick 5-Class Decision Scenarios</div>
+                <div id="scenario-strip" class="scenario-strip"></div>
+              </div>
+
+              <div class="divider no-print"></div>
+
+              <div class="no-print">
+                <div class="input-row-2 mb-4">
+                  <div>
+                    <div style="display:flex;justify-content:space-between" class="text-xs mb-3">
+                      <label for="what-if-attend" class="font-semibold">If I attend next</label>
+                      <span id="what-if-attend-val" class="mono font-semibold status-ok">+4</span>
+                    </div>
+                    <input id="what-if-attend" type="range" min="0" max="30" value="4" class="range-input range-ok">
+                  </div>
+                  <div>
+                    <div style="display:flex;justify-content:space-between" class="text-xs mb-3">
+                      <label for="what-if-skip" class="font-semibold">And miss next</label>
+                      <span id="what-if-skip-val" class="mono font-semibold status-bad">2</span>
+                    </div>
+                    <input id="what-if-skip" type="range" min="0" max="20" value="2" class="range-input range-bad">
+                  </div>
+                </div>
+                <div id="what-if-summary" class="sim-banner"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="display:flex;flex-direction:column;gap:20px">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <h2 style="font-size:1.3rem">Enter Your Numbers</h2>
+            <button type="button" id="btn-reset-calc" class="btn btn-outline btn-sm no-print">Reset</button>
+          </div>
+
+          <div class="input-row-2">
+            <div>
+              <label for="total-classes" class="field-label">Total Classes Held</label>
+              <input id="total-classes" type="number" min="1" step="1" value="60" class="input input-mono">
+            </div>
+            <div>
+              <label for="attended-classes" class="field-label">Classes Attended</label>
+              <input id="attended-classes" type="number" min="0" step="1" value="48" class="input input-mono">
+            </div>
+          </div>
+
+          <div>
+            <label for="target-percent" class="field-label">Required Attendance (%)</label>
+            <div class="preset-row">
+              <button type="button" class="preset-btn" data-target-preset="67">67%</button>
+              <button type="button" class="preset-btn active" data-target-preset="75">75%</button>
+              <button type="button" class="preset-btn" data-target-preset="80">80%</button>
+              <button type="button" class="preset-btn" data-target-preset="85">85%</button>
+              <button type="button" class="preset-btn" data-target-preset="90">90%</button>
+            </div>
+            <input id="target-percent" type="number" min="1" max="99" step="0.5" value="75" class="input input-mono">
+          </div>
+
+          <div class="divider" style="margin:2px 0"></div>
+
+          <div class="input-row-3">
+            <div>
+              <label for="duty-leave" class="field-label">Duty Leave</label>
+              <input id="duty-leave" type="number" min="0" step="1" value="0" class="input input-mono">
+            </div>
+            <div>
+              <label for="remaining-classes" class="field-label">Remaining</label>
+              <input id="remaining-classes" type="number" min="0" step="1" value="24" class="input input-mono">
+            </div>
+            <div>
+              <label for="classes-week" class="field-label">Classes / Wk</label>
+              <input id="classes-week" type="number" min="1" max="50" step="1" value="6" class="input input-mono">
+            </div>
+          </div>
+
+          <p class="text-xs text-subtle" style="line-height:1.6">
+            Enter only officially conducted classes (exclude holidays and cancelled lectures). Duty leave adds to your attended count before eligibility is checked.
+          </p>
+
+          <div class="input-row-2 no-print" style="margin-top:auto;padding-top:14px;border-top:1px solid var(--line)">
+            <button type="button" id="btn-save-tracker" class="btn btn-teal btn-sm">Save to Tracker</button>
+            <button type="button" id="btn-copy-summary" class="btn btn-outline btn-sm">Copy Summary</button>
+            <button type="button" id="btn-export-home-csv" class="btn btn-outline btn-sm">Export CSV</button>
+            <button type="button" id="btn-print-page" class="btn btn-outline btn-sm">Print / PDF</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="calc-kpi-grid" class="grid-4 mt-5">
+        <div class="kpi-card">
+          <div class="kpi-label">Classes Missed</div>
+          <div id="kpi-missed" class="kpi-value">12</div>
+          <div id="kpi-missed-note" class="kpi-note">48 of 60 effective</div>
+        </div>
+        <div class="kpi-card">
+          <div id="kpi-action-label" class="kpi-label">Safe Skips Left</div>
+          <div id="kpi-action" class="kpi-value status-ok">4</div>
+          <div id="kpi-action-note" class="kpi-note">Balance ratio 3 : 1</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Max Possible Final %</div>
+          <div id="kpi-max" class="kpi-value">85.7%</div>
+          <div id="kpi-max-note" class="kpi-note">Target feasible</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Estimated Recovery Time</div>
+          <div id="kpi-weeks" class="kpi-value">0 wks</div>
+          <div id="kpi-weeks-note" class="kpi-note">At 6 classes per week</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="panel-converter" class="card hidden" style="max-width:780px">
+      <h2>Attendance Percentage to Classes Converter</h2>
+      <p class="mt-2 text-muted">Find the exact minimum classes you must attend&mdash;and maximum total absences allowed&mdash;out of any semester total.</p>
+      <div class="input-row-2 mt-5">
+        <div>
+          <label for="conv-total" class="field-label">Total Semester Classes</label>
+          <input id="conv-total" type="number" min="1" value="80" class="input input-mono">
+        </div>
+        <div>
+          <label for="conv-pct" class="field-label">Target Percentage (%)</label>
+          <input id="conv-pct" type="number" min="1" max="100" step="0.5" value="75" class="input input-mono">
+        </div>
+      </div>
+      <div id="conv-output"></div>
+    </div>
+  </section>
+
+  <section class="section-bordered">
+    <div class="container">
+      <div class="grid-3">
+        <a href="subject-wise-attendance-calculator.html" class="card-link">
+          <div>
+            <h3>Subject-Wise Tracker</h3>
+            <p class="mt-2 text-muted">Track theory lectures and weighted practical labs separately with daily +1 Present/Absent logging, Undo, CSV export, and local JSON backup.</p>
+          </div>
+          <span class="mt-4 font-semibold" style="color:var(--teal)">Open Tracker &rarr;</span>
+        </a>
+        <a href="future-attendance-calculator.html" class="card-link">
+          <div>
+            <h3>Semester Calendar Planner</h3>
+            <p class="mt-2 text-muted">Convert your Mon&ndash;Sat class timetable and exam freeze date into real calendar recovery dates and simulate planned family or festival leave.</p>
+          </div>
+          <span class="mt-4 font-semibold" style="color:var(--teal)">Open Planner &rarr;</span>
+        </a>
+        <a href="university-rules.html" class="card-link">
+          <div>
+            <h3>Indian University Rules (15)</h3>
+            <p class="mt-2 text-muted">Search official attendance cutoffs and medical condonation floors across UGC, AICTE, NMC, PCI, BCI, CBSE, CISCE, VTU, AKTU, DU, Anna, BHU, and IITs/NITs.</p>
+          </div>
+          <span class="mt-4 font-semibold" style="color:var(--teal)">Browse 15 Policies &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tinted">
+    <div class="container">
+      <div style="max-width:740px;margin-bottom:28px">
+        <h2>How Attendance Math Actually Works</h2>
+        <p class="mt-2 text-muted">Two visual diagrams explain why skipping one class feels much heavier early in the semester&mdash;and why the 75% rule enforces a strict 3-to-1 balance.</p>
+      </div>
+      <div class="grid-2">
+        <figure class="diagram-frame" style="margin:0">
+          <h3 style="font-size:1.15rem;margin-bottom:14px">The 3 : 1 Balance Rule at 75%</h3>
+          <svg viewBox="0 0 460 156" style="width:100%;height:auto" role="img" aria-label="Diagram showing 3 present classes plus 1 absent class equals 75 percent attendance">
+            <rect x="8" y="18" width="98" height="62" rx="10" fill="#0f766e"/>
+            <text x="57" y="47" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Class 1</text>
+            <text x="57" y="66" text-anchor="middle" fill="#ccfbf1" font-size="12" font-family="IBM Plex Mono, monospace">PRESENT</text>
+
+            <rect x="122" y="18" width="98" height="62" rx="10" fill="#0f766e"/>
+            <text x="171" y="47" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Class 2</text>
+            <text x="171" y="66" text-anchor="middle" fill="#ccfbf1" font-size="12" font-family="IBM Plex Mono, monospace">PRESENT</text>
+
+            <rect x="236" y="18" width="98" height="62" rx="10" fill="#0f766e"/>
+            <text x="285" y="47" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Class 3</text>
+            <text x="285" y="66" text-anchor="middle" fill="#ccfbf1" font-size="12" font-family="IBM Plex Mono, monospace">PRESENT</text>
+
+            <rect x="350" y="18" width="102" height="62" rx="10" fill="#be123c"/>
+            <text x="401" y="47" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Class 4</text>
+            <text x="401" y="66" text-anchor="middle" fill="#ffe4e6" font-size="12" font-family="IBM Plex Mono, monospace">ABSENT</text>
+
+            <line x1="8" y1="100" x2="452" y2="100" stroke="#c5cec9" stroke-width="1.5"/>
+            <text x="230" y="128" text-anchor="middle" fill="#0b2545" font-size="15" font-weight="700" font-family="IBM Plex Mono, monospace">3 Attended &divide; 4 Total = 75.00% Exact Balance</text>
+            <text x="230" y="148" text-anchor="middle" fill="#4b5c6e" font-size="12" font-family="Plus Jakarta Sans, sans-serif">At 80%, the ratio tightens to 4 : 1. At 85% (VTU), it jumps to 17 : 3.</text>
+          </svg>
+          <figcaption class="diagram-caption">Every single unexcused absence consumes the safety credit earned by 3 consecutive present marks under a 75% norm.</figcaption>
+        </figure>
+
+        <figure class="diagram-frame" style="margin:0">
+          <h3 style="font-size:1.15rem;margin-bottom:14px">Drop From Missing Just 1 Class</h3>
+          <svg viewBox="0 0 460 156" style="width:100%;height:auto" role="img" aria-label="Bar chart comparing percentage drop from one absence after 8, 20, 40, and 80 classes held">
+            <text x="10" y="34" fill="#0b2545" font-size="12.5" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">After 8 classes</text>
+            <rect x="135" y="18" width="248" height="22" rx="6" fill="#be123c"/>
+            <text x="392" y="34" fill="#be123c" font-size="12.5" font-weight="600" font-family="IBM Plex Mono, monospace">-11.1%</text>
+
+            <text x="10" y="68" fill="#0b2545" font-size="12.5" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">After 20 classes</text>
+            <rect x="135" y="52" width="106" height="22" rx="6" fill="#b45309"/>
+            <text x="250" y="68" fill="#b45309" font-size="12.5" font-weight="600" font-family="IBM Plex Mono, monospace">-4.8%</text>
+
+            <text x="10" y="102" fill="#0b2545" font-size="12.5" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">After 40 classes</text>
+            <rect x="135" y="86" width="54" height="22" rx="6" fill="#0f766e"/>
+            <text x="198" y="102" fill="#0f766e" font-size="12.5" font-weight="600" font-family="IBM Plex Mono, monospace">-2.4%</text>
+
+            <text x="10" y="136" fill="#0b2545" font-size="12.5" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">After 80 classes</text>
+            <rect x="135" y="120" width="27" height="22" rx="6" fill="#0b2545"/>
+            <text x="171" y="136" fill="#0b2545" font-size="12.5" font-weight="600" font-family="IBM Plex Mono, monospace">-1.2%</text>
+          </svg>
+          <figcaption class="diagram-caption">Starting from 100% present: one extra absent lecture (8/9 = 88.9% vs 80/81 = 98.8%). Build your buffer in Weeks 1&ndash;4.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-bordered">
+    <div class="container">
+      <div style="max-width:740px;margin-bottom:26px">
+        <h2>Real Indian Student Scenarios Worth Knowing</h2>
+        <p class="mt-2 text-muted">Attendance rules vary sharply by degree and university. Four common campus situations explain why generic calculators give misleading answers:</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>1. The Engineering Lab Double-Weight Trap</h3>
+          <p class="mt-2 text-muted">In B.Tech programs (AKTU, VTU, Anna University), a 2-hour or 3-hour practical lab block is often entered as 2 or 3 attendance units in the ERP portal. Missing one afternoon lab drops your score twice or three times harder than skipping a 50-minute theory class.</p>
+          <p class="mt-3 text-sm"><a href="subject-wise-attendance-calculator.html" class="font-semibold">Use 2x&ndash;3x weights in Subject Tracker &rarr;</a></p>
+        </article>
+        <article class="card">
+          <h3>2. MBBS (NMC CBME) Theory vs Clinical Split</h3>
+          <p class="mt-2 text-muted">Medical students under NMC Competency-Based Medical Education norms face <strong>75% in Theory</strong> and <strong>80% in Practical / Clinical postings</strong>&mdash;with zero general discretionary waiver below those floors. Falling short in ward postings bars entry to university professional exams.</p>
+          <p class="mt-3 text-sm"><a href="blog/how-to-maintain-80-attendance-throughout-the-semester.html" class="font-semibold">Read 80% &amp; 85% threshold guide &rarr;</a></p>
+        </article>
+        <article class="card">
+          <h3>3. Delhi University Internal Assessment Marks</h3>
+          <p class="mt-2 text-muted">DU enforces a 66.67% (two-thirds) minimum, yet attendance also earns direct Internal Assessment (IA) marks scaled by brackets above 67%, 70%, 75%, 80%, and 85%. Barely passing the cutoff still costs valuable CGPA marks in competitive courses.</p>
+          <p class="mt-3 text-sm"><a href="university-rules.html" class="font-semibold">Compare DU &amp; 14 other policies &rarr;</a></p>
+        </article>
+        <article class="card">
+          <h3>4. Placement Drives, Hackathons &amp; Duty Leave</h3>
+          <p class="mt-2 text-muted">Official college representation&mdash;sports, NCC/NSS camps, inter-college hackathons, or approved placement drives&mdash;qualifies for <strong>Duty Leave (DL)</strong>. Unlike medical condonation, approved DL adds directly to your attended count before hall tickets are generated.</p>
+          <p class="mt-3 text-sm"><a href="#letter-generator" class="font-semibold">Draft a Duty Leave letter below &rarr;</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-bordered">
+    <div class="container">
+      <div class="split-sandbox-rev" style="display:grid;gap:28px">
+        <div>
+          <h2>Exact Formulas Behind Every Calculation</h2>
+          <p class="mt-3 text-muted">Future attendance is dynamic because attending or missing adds 1 to the denominator. These are the closed-form equations running inside this browser tool:</p>
+          <div class="mt-5" style="display:flex;flex-direction:column;gap:14px">
+            <div class="card" style="padding:20px 22px">
+              <h3>Current Percentage</h3>
+              <p class="mono mt-1" style="font-size:0.95rem;color:var(--teal)">Percentage = (Attended &divide; Total Held) &times; 100</p>
+            </div>
+            <div class="card" style="padding:20px 22px">
+              <h3>Safe Upcoming Skips</h3>
+              <p class="mono mt-1" style="font-size:0.95rem;color:var(--ok)">Skips = floor(Attended &divide; t &minus; Total Held)</p>
+              <p class="mt-1 text-xs text-subtle">Rounded strictly downward using floor() so your score never slips under target. At 75%, t = 0.75.</p>
+            </div>
+            <div class="card" style="padding:20px 22px">
+              <h3>Consecutive Recovery Needed</h3>
+              <p class="mono mt-1" style="font-size:0.95rem;color:var(--bad)">Needed = ceil((t &times; Total &minus; Attended) &divide; (1 &minus; t))</p>
+              <p class="mt-1 text-xs text-subtle">At 75%, this simplifies directly to 3 &times; Total &minus; 4 &times; Attended.</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2>Interactive 75% Lookup Table</h2>
+          <p class="mt-2 text-sm text-subtle mb-4">Click any row below to load those numbers straight into the live calculator at the top.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Held</th><th>Attended</th><th>Current %</th><th>Action at 75%</th></tr>
+              </thead>
+              <tbody>
+                <tr class="clickable" data-load-row data-total="40" data-attended="24"><td class="mono">40</td><td class="mono">24</td><td class="mono font-semibold">60.00%</td><td class="font-semibold status-bad">Attend 24 in a row</td></tr>
+                <tr class="clickable" data-load-row data-total="45" data-attended="36"><td class="mono">45</td><td class="mono">36</td><td class="mono font-semibold">80.00%</td><td class="font-semibold status-ok">Safe to skip 3</td></tr>
+                <tr class="clickable" data-load-row data-total="50" data-attended="38"><td class="mono">50</td><td class="mono">38</td><td class="mono font-semibold">76.00%</td><td class="font-semibold status-ok">Safe to skip 0</td></tr>
+                <tr class="clickable" data-load-row data-total="60" data-attended="40"><td class="mono">60</td><td class="mono">40</td><td class="mono font-semibold">66.67%</td><td class="font-semibold status-bad">Attend 20 in a row</td></tr>
+                <tr class="clickable" data-load-row data-total="60" data-attended="48"><td class="mono">60</td><td class="mono">48</td><td class="mono font-semibold">80.00%</td><td class="font-semibold status-ok">Safe to skip 4</td></tr>
+                <tr class="clickable" data-load-row data-total="75" data-attended="57"><td class="mono">75</td><td class="mono">57</td><td class="mono font-semibold">76.00%</td><td class="font-semibold status-ok">Safe to skip 1</td></tr>
+                <tr class="clickable" data-load-row data-total="80" data-attended="68"><td class="mono">80</td><td class="mono">68</td><td class="mono font-semibold">85.00%</td><td class="font-semibold status-ok">Safe to skip 10</td></tr>
+                <tr class="clickable" data-load-row data-total="100" data-attended="72"><td class="mono">100</td><td class="mono">72</td><td class="mono font-semibold">72.00%</td><td class="font-semibold status-bad">Attend 12 in a row</td></tr>
+                <tr class="clickable" data-load-row data-total="120" data-attended="96"><td class="mono">120</td><td class="mono">96</td><td class="mono font-semibold">80.00%</td><td class="font-semibold status-ok">Safe to skip 8</td></tr>
+                <tr class="clickable" data-load-row data-total="160" data-attended="112"><td class="mono">160</td><td class="mono">112</td><td class="mono font-semibold">70.00%</td><td class="font-semibold status-bad">Attend 32 in a row</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="letter-generator" class="section-tinted">
+    <div class="container">
+      <div style="max-width:740px;margin-bottom:26px">
+        <h2>Instant Leave &amp; Condonation Letter Generator</h2>
+        <p class="mt-2 text-muted">Need to submit a formal application to your Head of Department or Principal? Fill in your details below to draft a clean Indian university format letter&mdash;runs 100% privately in your browser with zero sign-up.</p>
+      </div>
+      <div class="split-sandbox" style="align-items:start">
+        <div class="card" style="display:flex;flex-direction:column;gap:16px">
+          <div>
+            <label for="lg-type" class="field-label">Application Type</label>
+            <select id="lg-type" class="select">
+              <option value="condonation">Attendance Shortage Condonation Request</option>
+              <option value="medical">Medical Leave &amp; Attendance Credit</option>
+              <option value="duty">Duty Leave (Sports / Hackathon / NSS / NCC)</option>
+            </select>
+          </div>
+          <div class="input-row-2">
+            <div>
+              <label for="lg-name" class="field-label">Student Full Name</label>
+              <input id="lg-name" type="text" placeholder="e.g. Rohan Sharma" class="input">
+            </div>
+            <div>
+              <label for="lg-roll" class="field-label">Roll / Enrollment No.</label>
+              <input id="lg-roll" type="text" placeholder="e.g. 2201430100045" class="input input-mono">
+            </div>
+          </div>
+          <div class="input-row-2">
+            <div>
+              <label for="lg-course" class="field-label">Course &amp; Semester</label>
+              <input id="lg-course" type="text" placeholder="e.g. B.Tech CSE, 5th Sem" class="input">
+            </div>
+            <div>
+              <label for="lg-pct" class="field-label">Current Attendance %</label>
+              <input id="lg-pct" type="text" value="69%" class="input input-mono">
+            </div>
+          </div>
+          <div class="input-row-2">
+            <div>
+              <label for="lg-to" class="field-label">Addressed To</label>
+              <input id="lg-to" type="text" value="The Head of Department" class="input">
+            </div>
+            <div>
+              <label for="lg-dates" class="field-label">Missed Dates</label>
+              <input id="lg-dates" type="text" placeholder="e.g. 12 Nov to 18 Nov 2026" class="input">
+            </div>
+          </div>
+          <div>
+            <label for="lg-college" class="field-label">College / University Name</label>
+            <input id="lg-college" type="text" placeholder="e.g. ABC Institute of Technology, Bijnor" class="input">
+          </div>
+          <div>
+            <label for="lg-reason" class="field-label">Brief Reason</label>
+            <input id="lg-reason" type="text" value="viral fever and doctor-advised bed rest" class="input">
+          </div>
+        </div>
+
+        <div class="card-instrument">
+          <div class="instrument-head">
+            <span class="instrument-head-title">Live Formal Letter Preview</span>
+            <span class="instrument-head-meta">Ready to submit</span>
+          </div>
+          <div class="instrument-body">
+            <div id="lg-output" class="letter-preview"></div>
+            <div class="no-print" style="display:flex;flex-wrap:wrap;gap:10px">
+              <button type="button" id="lg-copy" class="btn btn-teal btn-sm">Copy Letter</button>
+              <button type="button" id="lg-download" class="btn btn-outline btn-sm">Download .txt</button>
+              <button type="button" id="lg-print" class="btn btn-outline btn-sm">Print Letter</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-bordered">
+    <div class="container">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:20px">
+        <div>
+          <h2>Quick Thresholds by University</h2>
+          <p class="mt-1 text-muted">Click any institution below to load its published minimum attendance percentage directly into the calculator.</p>
+        </div>
+        <a href="university-rules.html" class="font-semibold">View all 15 verified policies &rarr;</a>
+      </div>
+      <div class="grid-6">
+        <a href="index.html?target=75" class="card-link" style="padding:18px"><strong style="color:var(--petrol);font-size:0.98rem">UGC</strong><span class="mono font-semibold mt-2" style="color:var(--teal);font-size:1.35rem">75%</span><span class="text-xs text-subtle mt-1">Regulator</span></a>
+        <a href="index.html?target=75" class="card-link" style="padding:18px"><strong style="color:var(--petrol);font-size:0.98rem">AICTE</strong><span class="mono font-semibold mt-2" style="color:var(--teal);font-size:1.35rem">75%</span><span class="text-xs text-subtle mt-1">Regulator</span></a>
+        <a href="index.html?target=75" class="card-link" style="padding:18px"><strong style="color:var(--petrol);font-size:0.98rem">NMC (MBBS)</strong><span class="mono font-semibold mt-2" style="color:var(--teal);font-size:1.35rem">75%</span><span class="text-xs text-subtle mt-1">Medical / Law</span></a>
+        <a href="index.html?target=70" class="card-link" style="padding:18px"><strong style="color:var(--petrol);font-size:0.98rem">BCI (LLB)</strong><span class="mono font-semibold mt-2" style="color:var(--teal);font-size:1.35rem">70%</span><span class="text-xs text-subtle mt-1">Medical / Law</span></a>
+        <a href="index.html?target=75" class="card-link" style="padding:18px"><strong style="color:var(--petrol);font-size:0.98rem">CBSE</strong><span class="mono font-semibold mt-2" style="color:var(--teal);font-size:1.35rem">75%</span><span class="text-xs text-subtle mt-1">School Board</span></a>
+        <a href="index.html?target=75" class="card-link" style="padding:18px"><strong style="color:var(--petrol);font-size:0.98rem">CISCE (ISC)</strong><span class="mono font-semibold mt-2" style="color:var(--teal);font-size:1.35rem">75%</span><span class="text-xs text-subtle mt-1">School Board</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-bordered">
+    <div class="container">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:22px">
+        <div>
+          <h2>Featured Attendance Guides</h2>
+          <p class="mt-1 text-muted">Original, source-cited pillar guides covering attendance math, degree rules, recovery playbooks, and medical condonation.</p>
+        </div>
+        <a href="blog/index.html" class="font-semibold">View all 8 guides &rarr;</a>
+      </div>
+      <div class="grid-3">
+        <article class="card-link"><div><div class="meta-line">Core Math &middot; 9 min read</div><h3 class="mt-2"><a href="blog/how-to-calculate-attendance-percentage-complete-guide-with-examples.html" style="color:var(--petrol)">Complete Guide to College Attendance Percentage Math (Weighted Labs, Duty Leave &amp; Rounding)</a></h3><p class="mt-2 text-muted" style="font-size:1rem">Why static percentage formulas mislead students once future classes are added, how lab blocks carry 2x–3x weight, how Duty Leave differs from cancelled lectures, and why 74.6% does not always round to 75%.</p></div><a href="blog/how-to-calculate-attendance-percentage-complete-guide-with-examples.html" class="mt-4 font-semibold">Read Guide &rarr;</a></article>
+        <article class="card-link"><div><div class="meta-line">75% Rule &middot; 8 min read</div><h3 class="mt-2"><a href="blog/how-many-classes-can-i-miss-with-75-attendance.html" style="color:var(--petrol)">Understanding the 75% Attendance Rule: Safe Leaves, 3:1 Ratio &amp; Monthly Pacing</a></h3><p class="mt-2 text-muted" style="font-size:1rem">Why skipping 1 class costs you 3 future present marks at 75%, how the floor() formula prevents accidental shortage, and how to pace your 25% allowance across a full 16-week semester.</p></div><a href="blog/how-many-classes-can-i-miss-with-75-attendance.html" class="mt-4 font-semibold">Read Guide &rarr;</a></article>
+        <article class="card-link"><div><div class="meta-line">Recovery Strategy &middot; 9 min read</div><h3 class="mt-2"><a href="blog/how-to-increase-attendance-from-60-to-75-step-by-step-guide.html" style="color:var(--petrol)">How to Recover Low Attendance (50%, 60%, or 65% Back to 75%) Before Exams</a></h3><p class="mt-2 text-muted" style="font-size:1rem">Exact shortcut math for climbing from 50%, 60%, or 65% back to 75%, realistic calendar conversion tables, and a 3-tier action plan depending on how many classes remain before your freeze date.</p></div><a href="blog/how-to-increase-attendance-from-60-to-75-step-by-step-guide.html" class="mt-4 font-semibold">Read Guide &rarr;</a></article>
+      </div>
+
+      <div class="card mt-8 author-strip">
+        <img src="assets/aistudio/487302594_2824693064382789_7065023549290031905_n_98ed5d18.jpg" alt="Nawab Malik, Founder of Attendance Calculator" width="90" height="90" class="author-avatar">
+        <div style="flex:1">
+          <h3>Built &amp; Maintained by Nawab Malik</h3>
+          <p class="mt-1 text-muted" style="font-size:1.02rem">Independent developer based in Bijnor, Uttar Pradesh, India. Every formula on attendancescalculator.in is verified against strict floor and ceiling bounds, and institutional guides link directly to official government and university portals.</p>
+        </div>
+        <a href="about-us.html" class="btn btn-outline">About the Founder</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-bordered">
+    <div class="container-narrow">
+      <h2 class="mb-5">Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <details open>
+            <summary>How does this calculator find consecutive classes needed for 75%?</summary>
+            <div class="faq-answer">Attending future classes adds 1 to both numerator and denominator. Solving (A + x) &divide; (T + x) &ge; 0.75 simplifies cleanly to x = 3T &minus; 4A. With 40 attended out of 60 held, you need 3(60) &minus; 4(40) = 20 straight classes to reach exactly 75.00%.</div>
+          </details>
+        </div>
+        <div class="faq-item">
+          <details>
+            <summary>Why does missing one class hurt more early in the semester?</summary>
+            <div class="faq-answer">After only 8 classes conducted, one extra absent lecture shifts your attendance from 100% down to 88.9% (an 11.1% drop). After 80 classes, one absence changes your score by only 1.2%. Building an early buffer in Weeks 1&ndash;4 protects you all semester.</div>
+          </details>
+        </div>
+        <div class="faq-item">
+          <details>
+            <summary>Does 74.6% or 74.9% automatically round up to 75% in college?</summary>
+            <div class="faq-answer">Do not count on automatic rounding. Many automated college ERP systems enforce strict &ge; 75.00% checks when generating hall tickets. Aim for a 3%&ndash;5% safety cushion above your university cutoff.</div>
+          </details>
+        </div>
+        <div class="faq-item">
+          <details>
+            <summary>Should cancelled classes or public holidays be included in Total Classes?</summary>
+            <div class="faq-answer">No. Only count lectures, tutorials, and practical lab sessions that were officially conducted and marked in the attendance register.</div>
+          </details>
+        </div>
+        <div class="faq-item">
+          <details>
+            <summary>What is the difference between Duty Leave and Medical Condonation?</summary>
+            <div class="faq-answer">Approved Duty Leave (for official college sports, NCC/NSS, hackathons, or university events) is added directly to your attended count. Medical Condonation typically waives the exam penalty within a restricted band (such as 65%&ndash;74%) upon submitting hospital proof.</div>
+          </details>
+        </div>
+        <div class="faq-item">
+          <details>
+            <summary>Are my attendance numbers or leave letters stored on any server?</summary>
+            <div class="faq-answer">No. Every calculation, tracker course, CSV export, and leave letter runs privately inside your browser. Saved tracker courses stay solely inside your browser&rsquo;s localStorage.</div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-lockup" style="margin-bottom:14px">
+            <img src="assets/images/logo.svg" alt="Attendance Calculator logo" width="36" height="36" class="brand-logo-img" style="border:1px solid rgba(255,255,255,0.2)">
+            <span class="brand-wordmark" style="color:#ffffff">Attendance<span style="color:#5eead4"> Calculator</span></span>
+          </a>
+          <p class="text-sm" style="max-width:42ch;line-height:1.7;color:#cbd5e1">
+            Independent student utility built for exact attendance percentage calculations, subject-wise tracking, leave letters, semester planning, and verified Indian university attendance policies. Everything runs privately inside your browser.
+          </p>
+          <div class="mt-4 text-xs" style="line-height:1.75;color:#94a3b8">
+            <div>Publisher: <strong style="color:#f1f5f9">Nawab Malik</strong></div>
+            <div>Vill - Puranpur Nangla, Post - Gohawar</div>
+            <div>Distt - Bijnor - 246734, Uttar Pradesh, India</div>
+            <div>Email: <a href="mailto:contact@attendancescalculator.in">contact@attendancescalculator.in</a></div>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Tools</h3>
+          <ul class="footer-list">
+            <li><a href="index.html">Main Calculator</a></li>
+            <li><a href="subject-wise-attendance-calculator.html">Subject Tracker</a></li>
+            <li><a href="future-attendance-calculator.html">Semester Planner</a></li>
+            <li><a href="index.html#letter-generator">Leave Letter Generator</a></li>
+            <li><a href="university-rules.html">University Rules (15)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Pillar Guides</h3>
+          <ul class="footer-list">
+            <li><a href="blog/index.html">All 8 Guides</a></li>
+            <li><a href="blog/how-many-classes-can-i-miss-with-75-attendance.html">75% Rule &amp; 3:1 Ratio</a></li>
+            <li><a href="blog/how-to-increase-attendance-from-60-to-75-step-by-step-guide.html">Recovery Playbook</a></li>
+            <li><a href="blog/what-happens-if-your-college-attendance-is-below-75.html">Medical Condonation</a></li>
+            <li><a href="blog/what-is-the-minimum-attendance-required-in-college.html">Degree-Wise Minimums</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">About &amp; Policies</h3>
+          <ul class="footer-list">
+            <li><a href="about-us.html">About Nawab Malik</a></li>
+            <li><a href="contact-us.html">Contact &amp; Corrections</a></li>
+            <li><a href="editorial-policy.html">Editorial Policy</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 attendancescalculator.in &middot; Published by Nawab Malik, Bijnor, UP.</div>
+        <div>Independent educational utility &middot; <a href="sitemap.xml">Sitemap</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/engine.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B2545">
+  <meta name="google-site-verification" content="Vng87w4pVmoYWGOBugtAO0oCxYnnucc6W1AOpzetC_k">
+  <meta name="msvalidate.01" content="4E4329B3F4C2D7C63181AA8919E71250">
+  <meta name="google-adsense-account" content="ca-pub-9855367655951993">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9855367655951993" crossorigin="anonymous"></script>
+
+  <title>Subject-Wise Attendance Calculator &amp; Tracker (Labs)</title>
+  <meta name="description" content="Track theory and weighted lab attendance separately with daily +1 Present/Absent logging, Undo, CSV export, and JSON backup inside your browser.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta name="author" content="Nawab Malik">
+  <link rel="canonical" href="https://attendancescalculator.in/subject-wise-attendance-calculator.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="Attendance Calculator">
+  <meta property="og:title" content="Subject-Wise Attendance Calculator &amp; Tracker (Labs)">
+  <meta property="og:description" content="Track theory and weighted lab attendance separately with daily +1 Present/Absent logging, Undo, CSV export, and JSON backup inside your browser.">
+  <meta property="og:url" content="https://attendancescalculator.in/subject-wise-attendance-calculator.html">
+  <meta property="og:image" content="https://attendancescalculator.in/assets/images/study-banner.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Subject-Wise Attendance Calculator &amp; Tracker (Labs)">
+  <meta name="twitter:description" content="Track theory and weighted lab attendance separately with daily +1 Present/Absent logging, Undo, CSV export, and JSON backup inside your browser.">
+  <meta name="twitter:image" content="https://attendancescalculator.in/assets/images/study-banner.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://attendancescalculator.in/"},{"@type":"ListItem","position":2,"name":"Subject-Wise Attendance Tracker","item":"https://attendancescalculator.in/subject-wise-attendance-calculator.html"}]}]}</script>
+</head>
+<body>
+  <div class="top-accent-bar no-print"></div>
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-lockup" aria-label="Attendance Calculator Home">
+        <img src="assets/images/logo.svg" alt="Attendance Calculator logo" width="38" height="38" class="brand-logo-img">
+        <span class="brand-wordmark">Attendance<span> Calculator</span></span>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link">Calculator</a>
+          <a href="subject-wise-attendance-calculator.html" class="nav-link active">Subject Tracker</a>
+          <a href="university-rules.html" class="nav-link">University Rules</a>
+          <a href="blog/index.html" class="nav-link">Guides</a>
+          <a href="about-us.html" class="nav-link">About</a>
+      </nav>
+      <div class="header-actions">
+        <a href="future-attendance-calculator.html" class="btn btn-teal header-cta">Plan Semester</a>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="nav-mobile" class="nav-mobile" aria-label="Mobile navigation">
+      <a href="index.html" class="">Calculator</a>
+        <a href="subject-wise-attendance-calculator.html" class="active">Subject Tracker</a>
+        <a href="university-rules.html" class="">University Rules</a>
+        <a href="blog/index.html" class="">Guides</a>
+        <a href="about-us.html" class="">About</a>
+        <a href="future-attendance-calculator.html" class="">Semester Planner</a>
+    </nav>
+  </header>
+
+  <main class="main-content">
+
+  <section id="subject-tracker-app" class="container page-header">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:24px">
+      <div style="max-width:680px">
+        <div class="breadcrumb"><a href="index.html">Home</a> &rsaquo; Subject-Wise Attendance Tracker</div>
+        <h1>Subject-Wise Attendance Tracker</h1>
+        <p class="page-subtitle">Track theory lectures and weighted labs independently with daily +1 Present/Absent logging, duty leave credit, Undo, CSV export, and JSON backup saved privately in your browser.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px" class="no-print">
+        <button type="button" id="trk-undo" class="btn btn-outline btn-sm hidden">Undo</button>
+        <button type="button" id="trk-csv" class="btn btn-outline btn-sm">Export CSV</button>
+        <button type="button" id="trk-json" class="btn btn-outline btn-sm">Backup JSON</button>
+        <button type="button" id="trk-restore-btn" class="btn btn-outline btn-sm">Restore</button>
+        <input id="trk-restore-file" type="file" accept=".json" class="hidden">
+        <button type="button" id="trk-print" class="btn btn-primary btn-sm">Print</button>
+      </div>
+    </div>
+
+    <div class="grid-4 mb-6">
+      <div class="kpi-card">
+        <div class="kpi-label">Overall Aggregate %</div>
+        <div id="trk-agg" class="kpi-value">0.00%</div>
+        <div id="trk-agg-note" class="kpi-note">0 / 0 sessions</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Weighted (Lab-Adjusted) %</div>
+        <div id="trk-wt" class="kpi-value" style="color:var(--teal)">0.00%</div>
+        <div class="kpi-note">Uses 1x&ndash;4x weights</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Tracked Courses</div>
+        <div id="trk-count" class="kpi-value">0</div>
+        <div class="kpi-note">Stored locally</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Courses Below Target</div>
+        <div id="trk-risk" class="kpi-value status-ok">0</div>
+        <div id="trk-risk-note" class="kpi-note">All courses on track</div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px" class="mb-4 no-print">
+      <div class="tabs-bar">
+        <button type="button" class="tab-btn active" data-trk-filter="all">All</button>
+        <button type="button" class="tab-btn" data-trk-filter="risk">Below Target</button>
+        <button type="button" class="tab-btn" data-trk-filter="safe">Eligible</button>
+      </div>
+      <button type="button" id="trk-load-sample" class="btn btn-outline btn-sm">Load Sample B.Tech Semester</button>
+    </div>
+
+    <div id="tracker-feedback"></div>
+    <div id="tracker-list" style="display:flex;flex-direction:column;gap:14px"></div>
+
+    <form id="add-subject-form" class="card mt-8 no-print">
+      <h2 class="mb-4" style="font-size:1.35rem">Add New Subject or Lab</h2>
+      <div class="grid-3">
+        <div>
+          <label for="sub-name" class="field-label">Course Name</label>
+          <input id="sub-name" type="text" placeholder="e.g. Operating Systems" class="input">
+        </div>
+        <div>
+          <label for="sub-type" class="field-label">Type</label>
+          <select id="sub-type" class="select">
+            <option value="Theory">Theory</option>
+            <option value="Lab">Lab</option>
+            <option value="Tutorial">Tutorial</option>
+          </select>
+        </div>
+        <div class="input-row-2">
+          <div>
+            <label for="sub-total" class="field-label">Total Held</label>
+            <input id="sub-total" type="number" min="1" value="20" class="input input-mono">
+          </div>
+          <div>
+            <label for="sub-att" class="field-label">Attended</label>
+            <input id="sub-att" type="number" min="0" value="16" class="input input-mono">
+          </div>
+        </div>
+        <div class="input-row-2">
+          <div>
+            <label for="sub-tgt" class="field-label">Target %</label>
+            <input id="sub-tgt" type="number" min="1" max="99" value="75" class="input input-mono">
+          </div>
+          <div>
+            <label for="sub-wt" class="field-label">Weight</label>
+            <input id="sub-wt" type="number" min="1" max="4" value="1" class="input input-mono">
+          </div>
+        </div>
+      </div>
+      <button type="submit" class="btn btn-teal mt-5">Add Subject</button>
+    </form>
+
+    <section class="mt-8" style="max-width:860px">
+      <div class="prose">
+        <h2>How an 80% Aggregate Still Causes Detention</h2>
+        <p>Many Indian technical, pharmacy, and medical universities enforce separate cutoffs for every individual subject and laboratory course. Look at this realistic four-subject example:</p>
+      </div>
+      <div class="table-wrap mt-4 mb-6">
+        <table>
+          <caption>Hidden Shortage Example (75% Subject-Wise Rule)</caption>
+          <thead>
+            <tr><th>Course</th><th>Held</th><th>Attended</th><th>Course %</th><th>Hall Ticket Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="font-semibold">Engineering Math</td><td class="mono">40</td><td class="mono">36</td><td class="mono status-ok font-semibold">90.00%</td><td class="status-ok font-semibold">Eligible</td></tr>
+            <tr><td class="font-semibold">Data Structures</td><td class="mono">40</td><td class="mono">36</td><td class="mono status-ok font-semibold">90.00%</td><td class="status-ok font-semibold">Eligible</td></tr>
+            <tr><td class="font-semibold">DBMS Theory</td><td class="mono">40</td><td class="mono">36</td><td class="mono status-ok font-semibold">90.00%</td><td class="status-ok font-semibold">Eligible</td></tr>
+            <tr><td class="font-semibold">Microprocessors Lab</td><td class="mono">40</td><td class="mono">20</td><td class="mono status-bad font-semibold">50.00%</td><td class="status-bad font-semibold">Detained (need 40)</td></tr>
+            <tr><td class="font-semibold">Combined Overall</td><td class="mono">160</td><td class="mono">128</td><td class="mono font-semibold">80.00%</td><td class="text-muted">Misleading average!</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="takeaway-box">
+        <div class="takeaway-title">Credits vs Contact Hours</div>
+        <p>Set <strong>Weight = 2 or 3</strong> for practical labs whenever your university ERP counts each lab block as 2&ndash;3 lecture hours. Read the full breakdown in our <a href="blog/how-to-calculate-subject-wise-attendance-in-college.html">Subject-Wise vs Overall Attendance guide</a> or compare rules on the <a href="university-rules.html">University Rules hub</a>.</p>
+      </div>
+    </section>
+  </section>
+
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-lockup" style="margin-bottom:14px">
+            <img src="assets/images/logo.svg" alt="Attendance Calculator logo" width="36" height="36" class="brand-logo-img" style="border:1px solid rgba(255,255,255,0.2)">
+            <span class="brand-wordmark" style="color:#ffffff">Attendance<span style="color:#5eead4"> Calculator</span></span>
+          </a>
+          <p class="text-sm" style="max-width:42ch;line-height:1.7;color:#cbd5e1">
+            Independent student utility built for exact attendance percentage calculations, subject-wise tracking, leave letters, semester planning, and verified Indian university attendance policies. Everything runs privately inside your browser.
+          </p>
+          <div class="mt-4 text-xs" style="line-height:1.75;color:#94a3b8">
+            <div>Publisher: <strong style="color:#f1f5f9">Nawab Malik</strong></div>
+            <div>Vill - Puranpur Nangla, Post - Gohawar</div>
+            <div>Distt - Bijnor - 246734, Uttar Pradesh, India</div>
+            <div>Email: <a href="mailto:contact@attendancescalculator.in">contact@attendancescalculator.in</a></div>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Tools</h3>
+          <ul class="footer-list">
+            <li><a href="index.html">Main Calculator</a></li>
+            <li><a href="subject-wise-attendance-calculator.html">Subject Tracker</a></li>
+            <li><a href="future-attendance-calculator.html">Semester Planner</a></li>
+            <li><a href="index.html#letter-generator">Leave Letter Generator</a></li>
+            <li><a href="university-rules.html">University Rules (15)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Pillar Guides</h3>
+          <ul class="footer-list">
+            <li><a href="blog/index.html">All 8 Guides</a></li>
+            <li><a href="blog/how-many-classes-can-i-miss-with-75-attendance.html">75% Rule &amp; 3:1 Ratio</a></li>
+            <li><a href="blog/how-to-increase-attendance-from-60-to-75-step-by-step-guide.html">Recovery Playbook</a></li>
+            <li><a href="blog/what-happens-if-your-college-attendance-is-below-75.html">Medical Condonation</a></li>
+            <li><a href="blog/what-is-the-minimum-attendance-required-in-college.html">Degree-Wise Minimums</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">About &amp; Policies</h3>
+          <ul class="footer-list">
+            <li><a href="about-us.html">About Nawab Malik</a></li>
+            <li><a href="contact-us.html">Contact &amp; Corrections</a></li>
+            <li><a href="editorial-policy.html">Editorial Policy</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 attendancescalculator.in &middot; Published by Nawab Malik, Bijnor, UP.</div>
+        <div>Independent educational utility &middot; <a href="sitemap.xml">Sitemap</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/engine.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
